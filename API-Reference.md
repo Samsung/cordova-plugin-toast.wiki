@@ -1,0 +1,10 @@
+# API Reference
+* Namespace `toast` - [toast.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.md)
+* Constructor `toast.Media` - [toast.Media.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
+* Constructor `toast.MediaPlugin` - [toast.MediaPlugin.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
+* Namespace `toast.application` - [toast.application.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
+* Namespace `toast.drminfo` - [toast.drminfo.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
+* Namespace `toast.inputdevice` - [toast.inputdevice.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
+* Namespace `toast.tvaudiocontrol` - [toast.tvaudiocontrol.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
+* Namespace `toast.tvchannel` - [toast.tvchannel.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
+* Namespace `toast.tvwindow` - [toast.tvwindow.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
