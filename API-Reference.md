@@ -1,4 +1,3 @@
-# API Reference
 * Namespace `toast` - [toast.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.md)
 * Constructor `toast.Media` - [toast.Media.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
 * Constructor `toast.MediaPlugin` - [toast.MediaPlugin.md](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
