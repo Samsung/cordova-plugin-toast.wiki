@@ -1,5 +1,3 @@
-# Community
-
 ## Community Guidelines
 All community members must abide by rules of common sense, civility and good neighborliness. Frank discussion is welcomed and encouraged with the goal of arriving at the best technical solution possible. Discussion about the people participating in development is not welcomed and ad hominem attacks will not be tolerated. Community participants must adhere to these simple rules:
 * Respect and acknowledge all contributions, suggestions and comments from the community.
