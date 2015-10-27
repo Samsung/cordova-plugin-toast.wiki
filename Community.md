@@ -2,7 +2,7 @@
 All community members must abide by rules of common sense, civility and good neighborliness. Frank discussion is welcomed and encouraged with the goal of arriving at the best technical solution possible. Discussion about the people participating in development is not welcomed and ad hominem attacks will not be tolerated. Community participants must adhere to these simple rules:
 * Respect and acknowledge all contributions, suggestions and comments from the community.
 * Listen and be open to all opinions, which are subject to open discussion.
-* Help each other and the other [Modules](#Modules).
+* Help each other and the other [Modules](#modules).
 * Assume people mean well.
 * Keep Project communications friendly.
 
