@@ -24,6 +24,6 @@
 * `<platform>` can be one of supported platforms. If you want to build all platforms:
 
     ```sh
-    $ grunt sectv-build
+    $ grunt sectv-package
     ```
 * For more details, please refer the [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
