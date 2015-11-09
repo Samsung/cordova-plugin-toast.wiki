@@ -21,3 +21,8 @@
     ```sh
     $ grunt sectv-build:<platform>
     ```
+* `<platform>` can be one of supported platforms. If you want to build all platform:
+
+    ```sh
+    $ grunt sectv-build
+    ```
