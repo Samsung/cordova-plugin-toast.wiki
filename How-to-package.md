@@ -14,7 +14,7 @@
     ```sh
     $ npm install grunt-cordova-sectv
     ```
-* If you want to package for `sectv-tizen`:
+* Packaging for `sectv-tizen`
 
 ## How to package
 * In the cordova project's root:
