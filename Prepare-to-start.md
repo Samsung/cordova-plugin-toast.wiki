@@ -17,7 +17,7 @@ First, please install the followings.
 * For copying repositories, please create a root directory.
  
     ```sh
-    $ mkdir <root directory name>
+    $ mkdir <root directory>
     ```
 
 * In root directory, please git clone the repositories.
