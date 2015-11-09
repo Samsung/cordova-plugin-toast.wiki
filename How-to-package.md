@@ -43,7 +43,7 @@
         - In the SDK:  
             - window > Preferences > Tizen SDK > Security Profiles
             - profileName: Activated Profile name
-    - If you couldn't file `profile.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
+    - If you couldn't file `profiles.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
 
 ## How to package
 * In the cordova project's root:
