@@ -48,7 +48,7 @@ git clone and configuration.
     }
     ```
 
-## Compfile
+## Compile
 
 * In cordova-js, please compile for packaging and copy to .
 
