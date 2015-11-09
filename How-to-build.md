@@ -6,7 +6,7 @@
     * Creates application project for each platforms from your cordova project. The target must be one of sectv-orsay and sectv-tizen, or both all.
 
 ## Configuration
-* In root directory of toast project:
+* In root directory of your cordova project:
 
     ```sh
     $ npm install
