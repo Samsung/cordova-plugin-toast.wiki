@@ -1,4 +1,4 @@
-For using TOAST, please install.
+For using TOAST, please install the followings.
 
 * [nodejs](https://nodejs.org/)
 * [git](https://git-scm.com/)
