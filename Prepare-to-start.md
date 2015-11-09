@@ -1,0 +1,66 @@
+git clone and configuration.
+
+## git clone
+* For copying repositories, please create a root directory.
+ 
+    ```sh
+    $ mkdir [root directory name]
+    ```
+
+* In root directory, please git clone the repositories.
+    
+    ```sh
+    $ git clone https://github.com/apache/cordova-js.git
+    $ git clone https://github.com/apache/cordova-browser.git
+    $ git clone https://github.com/Samsung/cordova-plugin-toast.git
+    $ git clone https://github.com/Samsung/cordova-sectv-orsay.git
+    $ git clone https://github.com/Samsung/cordova-sectv-tizen.git
+    $ git clone https://github.com/Samsung/grunt-cordova-sectv.git
+    ```
+
+## Configuration
+* In cordova-js, please install modules.
+
+    ```sh
+    $ npm install
+    ```
+
+* In cordova-js/Gruntfile.js, please add compile tasks.
+
+    ```js
+    module.exports = function(grunt) {
+    grunt.initConfig({
+        pkg: grunt.file.readJSON('package.json'),
+        compile: {
+            ...
+            "sectv-orsay": {},
+            "sectv-tizen": {}
+        },
+    ```
+
+* In cordova-js/package.json, please add cordova platforms.
+
+    ```js
+    "cordova-platforms" : {
+        ...
+        "cordova-sectv-orsay"         : "../cordova-sectv-orsay",
+        "cordova-sectv-tizen"         : "../cordova-sectv-tizen"
+    }
+    ```
+
+## Compfile
+
+* In cordova-js, please compile for packaging and copy to .
+
+    ```sh
+    $ grunt compile:sectv-orsay compile:sectv-tizen
+
+    $ cp ./pkg/cordova.sectv-orsay.js ../cordova-sectv-orsay/www/cordova.js
+    $ cp ./pkg/cordova.sectv-tizen.js ../cordova-sectv-tizen/www/cordova.js
+    ```
+
+* In cordova-plugin-toast, please compile for packaging.
+
+    ```sh
+    $ grunt compile:sectv-orsay compile:sectv-tizen
+    ```
