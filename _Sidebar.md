@@ -7,6 +7,6 @@
 
 **Converting Guide**
 
-**API reference**
+**API Reference**
 
 **Tutorial**
