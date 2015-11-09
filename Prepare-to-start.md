@@ -67,9 +67,6 @@ First, please install the followings.
 
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
-
-    $ cp ./pkg/cordova.sectv-orsay.js ../cordova-sectv-orsay/www/cordova.js
-    $ cp ./pkg/cordova.sectv-tizen.js ../cordova-sectv-tizen/www/cordova.js
     ```
 
 * In cordova-plugin-toast, please compile for packaging.
