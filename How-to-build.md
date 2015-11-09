@@ -12,4 +12,12 @@
     $ npm install grunt-cordova-sectv
     ```
 
+## Supported platform
+* sectv-orsay, sectv-tizen
+
 ## How to build
+* In the cordova project's root:
+
+    ```sh
+    $ grunt sectv-build:<platform>
+    ```
