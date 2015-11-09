@@ -1,4 +1,4 @@
-**Getting started**
+**Getting Started**
 * [Precondition](https://github.com/Samsung/cordova-plugin-toast/wiki/Precondition)
 * [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * [Create empty project](https://github.com/Samsung/cordova-plugin-toast/wiki/Create-empty-project)
