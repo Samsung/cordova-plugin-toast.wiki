@@ -1,5 +1,5 @@
 ## How to create Toast project
-
+* 
     ```sh
     # create project
     $ cordova create TestApp
