@@ -1,6 +1,3 @@
-## Associated Project
-* [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
-
 ## About package
 * using `sectv-package` grunt task
     * Packages the application project into each platforms package file format like `.zip` or `.wgt`. The target must be one of supported platforms, or all.
