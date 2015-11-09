@@ -26,4 +26,4 @@
     ```sh
     $ grunt sectv-package
     ```
-* For more details, please refer the https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md
+* For more details, please refer the [README.md](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md)
