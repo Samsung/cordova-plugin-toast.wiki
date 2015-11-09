@@ -1,7 +1,7 @@
 For using all of TOAST, please refer to the followings.
 
 ## Precondition
-please install the followings.
+First, please install the followings.
 
 * [nodejs](https://nodejs.org/)
 * [git](https://git-scm.com/)
