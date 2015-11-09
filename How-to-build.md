@@ -6,5 +6,6 @@ Associated Project
 * In root directory of toast project:
 
     ```sh
+    $ npm install
     $ npm install grunt-cordova-sectv
     ```
