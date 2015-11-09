@@ -3,7 +3,7 @@
 
 ## About package
 * using `sectv-package` grunt task
-    * Packages the application project into each platforms package file format like `.zip` or `.wgt`. The target
+    * Packages the application project into each platforms package file format like `.zip` or `.wgt`. The target must be one of supported platforms, or all.
 
 ## Configuration
 * In the cordova project's root:
