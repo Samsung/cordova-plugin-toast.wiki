@@ -32,13 +32,13 @@ First, please install the followings.
     ```
 
 ## Configuration
-* In cordova-js, please install modules.
+* Please install dependency modules in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
 
     ```sh
     $ npm install
     ```
 
-* In cordova-js/Gruntfile.js, please add compile tasks.
+* In `cordova-js/Gruntfile.js`, please add compile tasks.
 
     ```js
     module.exports = function(grunt) {
@@ -51,7 +51,7 @@ First, please install the followings.
         },
     ```
 
-* In cordova-js/package.json, please add cordova platforms.
+* In `cordova-js/package.json`, please add cordova platforms.
 
     ```js
     "cordova-platforms" : {
@@ -77,3 +77,4 @@ First, please install the followings.
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
     ```
+    
