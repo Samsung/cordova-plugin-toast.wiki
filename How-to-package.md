@@ -18,6 +18,10 @@
 ## each platforms
 * Packaging for `sectv-tizen`
     - [install Tizen SDK 2.0 or higher](http://www.samsungdforum.com/TizenDevtools/SdkDownload)
+    - Set the path and environment variables
+    ```./
+    C:\tizen-sdk\tools\ide\bin
+    ```
 
 ## How to package
 * In the cordova project's root:
