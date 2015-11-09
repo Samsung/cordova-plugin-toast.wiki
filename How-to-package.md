@@ -25,7 +25,7 @@
 * In the cordova project's root/Gruntfile.js:
 
     ```js
-    // Fill out your `filePath` and `profileName`
+    // Fill out your 'filePath' and 'profileName'
     'sectv-tizen': {
         filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
         profileName: 'myprofile',
