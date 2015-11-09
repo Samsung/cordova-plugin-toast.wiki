@@ -1,1 +1,29 @@
-How to package
+## Associated Project
+* [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
+
+## About package
+* using `sectv-package` grunt task
+    * Packages the application project into each platforms package file format like `.zip` or `.wgt`. The target
+
+## Configuration
+* In the cordova project's root:
+
+    ```sh
+    $ npm install grunt-cordova-sectv
+    ```
+
+## Supported platform
+* sectv-orsay, sectv-tizen
+
+## How to build
+* In the cordova project's root:
+
+    ```sh
+    $ grunt sectv-build:<platform>
+    ```
+* `<platform>` can be one of supported platforms. If you want to build all platforms:
+
+    ```sh
+    $ grunt sectv-build
+    ```
+* For more details, please refer the [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
