@@ -3,7 +3,10 @@
 
 ## About build
 * using `sectv-build` grunt task
-    * Creates application project for each platforms from your cordova project. The target must be one of sectv-orsay and sectv-tizen, or both all.
+    * Creates application project for each platforms from your cordova project. The target must be one of supported platforms, or all.
+
+## Supported platform
+* sectv-orsay, sectv-tizen
 
 ## Configuration
 * In the cordova project's root:
@@ -11,9 +14,6 @@
     ```sh
     $ npm install grunt-cordova-sectv
     ```
-
-## Supported platform
-* sectv-orsay, sectv-tizen
 
 ## How to build
 * In the cordova project's root:
