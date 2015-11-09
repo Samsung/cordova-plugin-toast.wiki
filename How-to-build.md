@@ -9,6 +9,7 @@
 * In root directory of your cordova project:
 
     ```sh
-    $ npm install
     $ npm install grunt-cordova-sectv
     ```
+
+## How to build
