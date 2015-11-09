@@ -51,7 +51,7 @@
     ```sh
     $ grunt sectv-package:<platform>
     ```
-* `<platform>` can be one of supported platforms. If you want to build all platforms:
+* `<platform>` can be one of supported platforms. If you want to package all platforms:
 
     ```sh
     $ grunt sectv-package
