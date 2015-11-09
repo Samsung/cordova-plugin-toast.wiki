@@ -1,4 +1,4 @@
-For using TOAST, please refer to the followings.
+For using all of TOAST, please refer to the followings.
 
 ## Precondition
 please install the followings.
