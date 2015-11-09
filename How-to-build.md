@@ -1,2 +1,2 @@
-Assosciate Project
+Associated Project
 * [grunt-cordova-sectv](https://nodejs.org/)
