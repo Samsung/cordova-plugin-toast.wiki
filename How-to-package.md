@@ -17,12 +17,23 @@
 
 ## Packaging for `sectv-tizen`
 * [install Tizen SDK 2.0 or higher](http://www.samsungdforum.com/TizenDevtools/SdkDownload)
-* Set the path and environment variables
+* Set the path of environment variables
 
     ```./
     C:\tizen-sdk\tools\ide\bin
     ```
+* In the cordova project's root/Gruntfile.js:
 
+    ```js
+    // 
+    'sectv-tizen': {
+        filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
+        profileName: 'myprofile',
+        build: 'platforms/sectv-tizen/www',
+        dest: 'platforms/sectv-tizen/build'
+    }
+    ```
+Fill out your `filePath` and `profileName`
 ## How to package
 * In the cordova project's root:
 
