@@ -1,19 +1,17 @@
-For using TOAST, please install the followings.
+For using TOAST, please refer to the followings.
 
-* [nodejs](https://nodejs.org/)
-* [git](https://git-scm.com/)
-* [Samsung Tizen SDK](http://www.samsungdforum.com/)
-* npm modules(cordova, grunt)
+## Precondition
+please install the followings.
+
+* nodejs: [https://nodejs.org/](https://nodejs.org/)
+* git: [https://git-scm.com/](https://git-scm.com/)
+* Samsung Tizen SDK: [http://www.samsungdforum.com/](http://www.samsungdforum.com/)
+* npm modules: cordova, grunt
 
     ```sh
     $ npm install -g cordova
     $ npm install -g grunt-cli
     ```
-
-
-
-
-git clone and configuration.
 
 ## git clone
 * For copying repositories, please create a root directory.
@@ -65,7 +63,7 @@ git clone and configuration.
 
 ## Compile
 
-* In cordova-js, please compile for packaging and copy to .
+* In cordova-js, please compile for packaging and copy to cordova-sectv-orsay/tizen.
 
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
