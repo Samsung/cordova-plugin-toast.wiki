@@ -5,7 +5,7 @@ please install the followings.
 
 * [nodejs](https://nodejs.org/)
 * [git](https://git-scm.com/)
-* [Samsung Tizen SDK](http://www.samsungdforum.com/) (It is for Tizen packaging, please refer to [How to package](https://github.com/Samsung/cordova-plugin-toast/wiki/How-to-package))
+* [Samsung Tizen SDK](http://www.samsungdforum.com/) (It is only for Tizen packaging, please refer to [How to package](https://github.com/Samsung/cordova-plugin-toast/wiki/How-to-package))
 * npm modules: cordova, grunt
 
     ```sh
