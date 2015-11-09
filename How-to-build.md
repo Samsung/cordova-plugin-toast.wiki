@@ -26,3 +26,4 @@
     ```sh
     $ grunt sectv-build
     ```
+* For more details, please refer the [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
