@@ -5,15 +5,16 @@
 * using `sectv-package` grunt task
     * Packages the application project into each platforms package file format like `.zip` or `.wgt`. The target must be one of supported platforms, or all.
 
+## Supported platform
+* sectv-orsay, sectv-tizen
+
+
 ## Configuration
 * In the cordova project's root:
 
     ```sh
     $ npm install grunt-cordova-sectv
     ```
-
-## Supported platform
-* sectv-orsay, sectv-tizen
 
 ## How to build
 * In the cordova project's root:
