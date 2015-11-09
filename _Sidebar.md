@@ -5,6 +5,8 @@
 * [How to build](https://github.com/Samsung/cordova-plugin-toast/wiki/How-to-build)
 * [How to package](https://github.com/Samsung/cordova-plugin-toast/wiki/How-to-package)
 
+**Converting Guide**
+
 **API reference**
 
 **Tutorial**
