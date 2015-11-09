@@ -33,6 +33,17 @@
             dest: 'platforms/sectv-tizen/build'
         }
         ```
+    - filePath
+        - In the SDK workspace:
+
+        ```./
+        <yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml
+        ```
+    - profileName
+        - In the SDK:  
+            - window > Preferences > Tizen SDK > Security Profiles
+            - profileName: Activated Profile name
+    - If you couldn't file `profile.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
 
 ## How to package
 * In the cordova project's root:
