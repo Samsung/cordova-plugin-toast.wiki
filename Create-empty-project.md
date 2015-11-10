@@ -9,6 +9,7 @@
     # Grunt task for build and package
     $ npm install ../grunt-cordova-sectv
     $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    # Beware of hidden file
 
     # Install dependency modules
     $ npm install
