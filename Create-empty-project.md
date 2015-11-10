@@ -2,13 +2,22 @@
 * 
 
     ```sh
-    # create project
+    # Create cordova project
     $ cordova create TestApp
     $ cd TestApp
+
+    # Grunt task for build and package
     $ npm install ../grunt-cordova-sectv
     $ cp -rf ../grunt-cordova-sectv/sample/* ./
+
+    # Install dependency modules
     $ npm install
+
+    # For toast simulator
     $ cordova platform add browser
+    $ cordova plugin add cordova-plugin-console
+
+    # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
 
     # Test on browser platform
