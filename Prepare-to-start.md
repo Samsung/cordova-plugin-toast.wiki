@@ -63,13 +63,13 @@ First, TOAST needs the followings. Please install these.
 
 ## Compile
 
-* In cordova-js, please compile for packaging and copy to cordova-sectv-orsay/tizen.
+* In `cordova-js`, please `grunt compile` for packaging.
 
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
     ```
 
-* In cordova-plugin-toast, please compile for packaging.
+* In `cordova-plugin-toast`, please `grunt compile` for packaging.
 
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
