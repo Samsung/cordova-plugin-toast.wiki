@@ -1,13 +1,13 @@
-**[Home](https://github.com/Samsung/cordova-plugin-toast/wiki/Home)**
+# cordova-plugin-toast
 
-**Getting Started**
+## Getting Started
 * [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * [Create empty project](https://github.com/Samsung/cordova-plugin-toast/wiki/Create-empty-project)
 * [Build and Package](https://github.com/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
-**Converting Guide**
+## Converting Guide
 
-**API Reference**
+## API Reference
 * [toast.Media](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
 * [toast.MediaPlugin](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
 * [toast.application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
@@ -17,4 +17,4 @@
 * [toast.tvchannel](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 * [toast.tvwindow](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 
-**Tutorial**
+## Tutorial
