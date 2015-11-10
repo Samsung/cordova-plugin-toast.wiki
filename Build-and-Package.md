@@ -5,10 +5,38 @@
 
 ## How to build
 * browser
+
+    ```sh
+    $ cordova build browser
+    ```
 * sectv-orsay
+
+    ```sh
+    $ grunt sectv-build:sectv-orsay
+    ```
 * sectv-tizen
+    ```sh
+    $ grunt sectv-build:sectv-tizen
+    ```
 
 ## How to package
 * browser
+
+    ```sh
+    # Test on browser platform
+    $ cordova emulate browser
+    ```
 * sectv-orsay
+    
+    ```sh
+    # Test on sectv-orsay platform
+    $ grunt sectv-package:sectv-orsay
+    # Run the application on target by using SDK
+    ```
 * sectv-tizen
+
+    ```sh
+    # Test on sectv-tizen platform
+    $ grunt sectv-package:sectv-tizen
+    # Run the application on target by using SDK
+    ```
