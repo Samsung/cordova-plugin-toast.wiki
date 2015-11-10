@@ -51,7 +51,7 @@ First, TOAST needs the followings. Please install these.
         },
     ```
 
-* In `cordova-js/package.json`, please add theses to cordova platforms.
+* In `cordova-js/package.json`, please add these to cordova platforms.
 
     ```js
     "cordova-platforms" : {
