@@ -1,4 +1,4 @@
-** [Home](https://github.com/Samsung/cordova-plugin-toast/wiki/Home)
+**[Home](https://github.com/Samsung/cordova-plugin-toast/wiki/Home)**
 
 **Getting Started**
 * [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
