@@ -1,7 +1,7 @@
 For using all of TOAST, please refer to the followings.
 
 ## Precondition
-First, please install the followings.
+First, TOAST needs the followings. Please install these.
 
 * [nodejs](https://nodejs.org/)
 * [git](https://git-scm.com/)
@@ -14,13 +14,13 @@ First, please install the followings.
     ```
 
 ## git clone
-* For copying repositories, please create a root directory.
+* For copying repositories, please `mkdir` a root directory.
  
     ```sh
     $ mkdir <root directory>
     ```
 
-* In root directory, please git clone the repositories.
+* In the root directory, please `git clone` the following repositories.
     
     ```sh
     $ git clone https://github.com/apache/cordova-js.git
@@ -32,7 +32,7 @@ First, please install the followings.
     ```
 
 ## Configuration
-* Please install dependency modules in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
+* Please `npm install` dependency modules in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
 
     ```sh
     $ npm install
@@ -51,7 +51,7 @@ First, please install the followings.
         },
     ```
 
-* In `cordova-js/package.json`, please add cordova platforms.
+* In `cordova-js/package.json`, please add theses to cordova platforms.
 
     ```js
     "cordova-platforms" : {
@@ -74,4 +74,3 @@ First, please install the followings.
     ```sh
     $ grunt compile:sectv-orsay compile:sectv-tizen
     ```
-    
