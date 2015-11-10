@@ -15,6 +15,7 @@
     $ grunt sectv-build:sectv-orsay
     ```
 * sectv-tizen
+
     ```sh
     $ grunt sectv-build:sectv-tizen
     ```
