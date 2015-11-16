@@ -20,4 +20,4 @@
 **Tutorial**
 
 **Contribution**
-* [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)**
+* [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
