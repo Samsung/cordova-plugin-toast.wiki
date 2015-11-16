@@ -31,6 +31,7 @@ $ grunt precommit
 
 Several major rules are listed below:
 * Requires 4 spaces for indentation.
+* No trailing whitespace, blank lines should have no whitespace.
 * Disallows newline before opening curly brace of all block statements.
 
 	Code like this:
