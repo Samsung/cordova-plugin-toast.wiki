@@ -1,4 +1,3 @@
-# Contribution Guideline
 ## Report a bug
 If you find a bug, Please report it by making an issue on GitHub issues of each projects. It will be discussed and fixed by our contributors. If you want, you can fix the bug by making a Pull Request with your patch.
 
