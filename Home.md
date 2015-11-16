@@ -18,3 +18,6 @@
 * [toast.tvwindow](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 
 ## Tutorial
+
+## Contribution
+* [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
