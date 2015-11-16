@@ -21,7 +21,8 @@ When you make a PR:
 * Reference the issue you made for explaining your idea.
 
 ## Coding Style
-Basically, every code submission should pass the [JSHint](http://jshint.com/) and [JSCS](http://jscs.info/) rules that is defined at `.jshintrc` and `.jscsrc` which is located at root of each projects. You can test it by using below command.
+Basically, every code submission should pass the [JSHint](http://jshint.com/) and [JSCS](http://jscs.info/) rules that is defined at `.jshintrc` and `.jscsrc` which is located at root of each projects. You can test it by using running below command on your project's root.
+
 ```sh
 $ grunt precommit
 ```
