@@ -5,7 +5,7 @@ If you find a bug, Please report it by making an issue on GitHub issues of each 
 Please provide as much information as possible so that anyone could reproduce the bug with your report.
 It would be very helpful if the report includes these information:
 * Device information what you've tested. Vendor, Model code, Firmware version and so on.
-* TOAST or collaborated library's version.
+* Versions of TOAST and collaborated libraries.
 * Step-by-step instructions on how to reproduce the issue, including any required system configuration changes.
 
 ## Pull Request
