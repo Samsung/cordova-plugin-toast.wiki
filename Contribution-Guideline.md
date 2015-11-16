@@ -11,6 +11,7 @@ It would be very helpful if the report includes these information:
 Before you make a PR:
 * Explain your idea by making an issue on GitHub issues of each projects, especially when introducing new features.
 * Run the `precommit` task by running below command on the project's root:
+
 	```sh
 	$ grunt precommit
 	```
