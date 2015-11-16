@@ -1,7 +1,7 @@
 ## Report a bug
 If you find a bug, Please report it by making an issue on GitHub issues of each projects. It will be discussed and fixed by our contributors. If you want, you can fix the bug by making a Pull Request with your patch.
 
-Before you report a bug, please search for existing issues. Your question or bug may have already been answered or fixed, be sure to search the issues first before putting in a duplicate issue.
+Your question or bug may have already been answered or fixed, be sure to search the issues first before putting in a duplicate issue.
 
 Please provide as much information as possible so that anyone could reproduce the bug with your report.
 It would be very helpful if the report includes these information:
