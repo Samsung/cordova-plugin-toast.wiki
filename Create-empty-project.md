@@ -21,6 +21,7 @@
     ```
 
 * www/index.html
+
     ```HTML
     <script type="text/javascript" src="toast.js"></script>
     ```
