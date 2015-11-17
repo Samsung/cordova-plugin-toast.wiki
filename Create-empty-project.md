@@ -21,7 +21,6 @@
 
     # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
-    ```
 
 * www/index.html
 
