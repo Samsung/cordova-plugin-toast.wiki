@@ -1,7 +1,5 @@
 ## How to create Toast project
 
-*
-
     ```sh
     # Create cordova project
     $ cordova create TestApp
@@ -21,6 +19,7 @@
 
     # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
+    ```
 
 * www/index.html
 
