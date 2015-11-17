@@ -35,7 +35,7 @@
     # Run the application on target by using SDK
     ```
 * sectv-tizen
-
+[how to package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
     ```sh
     # Test on sectv-tizen platform
     $ grunt sectv-package:sectv-tizen
