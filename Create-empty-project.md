@@ -28,7 +28,7 @@
     # Install dependency modules
     $ npm install
 
-    # For toast simulator
+    # For toast browser simulator
     $ cordova platform add browser
     $ cordova plugin add cordova-plugin-console
 
