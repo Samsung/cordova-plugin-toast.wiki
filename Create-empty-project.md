@@ -1,6 +1,6 @@
 ## How to create Toast project
 
-* recommended
+* recommended workspace
 
    ```
   ./
