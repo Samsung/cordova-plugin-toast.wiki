@@ -1,5 +1,18 @@
 ## How to create Toast project
 
+* recommended
+
+   ```
+  ./
+     |-cordova-js/ ............
+     |-cordova-browser/ .......
+     |-cordova-plugin-toast/ ..
+     |-cordova-sectv-orsay/ ...
+     |-cordova-sectv-tizen/ ...
+     |-grunt-cordova-sectv/ ...
+     '-TestApp/ ...........
+   ```
+
 * create empty project
 
     ```sh
@@ -26,5 +39,8 @@
 * www/index.html
 
     ```HTML
+    ...
+    <script type="text/javascript" src="cordova.js"></script>
     <script type="text/javascript" src="toast.js"></script>
+    ...
     ```
