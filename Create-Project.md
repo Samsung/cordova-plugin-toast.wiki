@@ -13,6 +13,15 @@
      '-TestApp/ ...........
    ```
 
+* www/index.html
+
+    ```HTML
+    ...
+    <script type="text/javascript" src="cordova.js"></script>
+    <script type="text/javascript" src="toast.js"></script>
+    ...
+    ```
+
 * create empty project
 
     ```sh
@@ -36,13 +45,25 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
-* create project with template
+* create project with template (ex. media sample in cordova-plugin-toast)
 
-* www/index.html
+    ```sh
+    # Create cordova project
+    $ cordova create tmplApp --src=cordova-plugin-toast/sample/media
+    $ cd tmplApp
 
-    ```HTML
-    ...
-    <script type="text/javascript" src="cordova.js"></script>
-    <script type="text/javascript" src="toast.js"></script>
-    ...
+    # Grunt task for build and package
+    $ npm install ../grunt-cordova-sectv
+    $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    # Beware of hidden file
+
+    # Install dependency modules
+    $ npm install
+
+    # For toast browser simulator
+    $ cordova platform add browser
+    $ cordova plugin add cordova-plugin-console
+
+    # Add toast plugin
+    $ cordova plugin add ../cordova-plugin-toast
     ```
