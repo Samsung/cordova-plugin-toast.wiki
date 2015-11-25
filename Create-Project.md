@@ -45,7 +45,7 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
-* create project with template (ex. media sample in cordova-plugin-toast)
+* create project with template (ex. media sample in [cordova-plugin-toast](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample))
 
     ```sh
     # Create cordova project
