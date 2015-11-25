@@ -36,6 +36,8 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
+* create project with template
+
 * www/index.html
 
     ```HTML
