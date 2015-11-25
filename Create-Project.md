@@ -18,6 +18,8 @@
     ```HTML
     ...
     <script type="text/javascript" src="cordova.js"></script>
+
+    <!-- Add toast.js to use toast api -->
     <script type="text/javascript" src="toast.js"></script>
     ...
     ```
