@@ -18,9 +18,9 @@
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 
 **Tutorial**
-* TvWindow(/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
+* [TvWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
-* DrmMedia(/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
+* [DrmMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 
 **Contribution**
 * [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
