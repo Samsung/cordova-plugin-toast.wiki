@@ -6,7 +6,7 @@
 * [Build and Package](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
 **Converting Guide**
-* [Prepare to start](/Samsung/cordova-plugin-toast/wiki/Prepare-to-start-2)
+* [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
 * [Converting to TOAST API](/Samsung/cordova-plugin-toast/wiki/Converting-to-TOAST-API)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 
