@@ -6,6 +6,9 @@
 * [Build and Package](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
 **Converting Guide**
+* [Precondition](/Samsung/cordova-plugin-toast/wiki/Precondition)
+* [Converting Tizen API to TOAST API](Samsung/cordova-plugin-toast/wiki/Converting-Tizen-API-to-TOAST-API)
+* [Some situation to not supported by TOAST API](https://github.com/Samsung/cordova-plugin-toast/wiki/Some-situation-to-not-supported-by-TOAST-API)
 
 **API Reference**
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
