@@ -157,7 +157,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
 
 ####listener
-Replace the listener events media.setListener.
 * Before
 
     ```js
