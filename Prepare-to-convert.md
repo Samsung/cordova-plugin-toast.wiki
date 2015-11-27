@@ -12,7 +12,7 @@ First, Include `toast.js` `cordova.js`.
 
 ## deviceready event
 
-* Insert APIs your function in onLoad().
+* The toast object is not available until after the `deviceready` event which is provided by Cordova.
 
     ```js
     document.addEventListener("deviceready", onDeviceReady, false);
