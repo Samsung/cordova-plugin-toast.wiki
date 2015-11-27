@@ -28,6 +28,7 @@
 
 **Tutorial**
 * [TvWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
+* [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
 * [DrmMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 
