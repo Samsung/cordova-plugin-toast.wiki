@@ -14,6 +14,7 @@
 * [TVWindow API](/Samsung/cordova-plugin-toast/wiki/TVWindow API)
 * [AVPlay API](/Samsung/cordova-plugin-toast/wiki/AVPlay API)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
+* [Package](/Samsung/cordova-plugin-toast/wiki/Package)
 
 **API Reference**
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
