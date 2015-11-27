@@ -7,16 +7,16 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     imeReady(); //imeShell ready callback function
 
     IME.addEventListener("keydown", function (e) {
-    if(e.keyCode == 65376){
-        // when you press the Done button in OSK
-        EnterCallback();
-        IME.blur();
-      } else if (e.keyCode == 65385) {
-        // when you press the Cancel button in OSK
-        // or return key in remote control
-        IME.blur();
-    }
-    e.stopPropagation();
+        if(e.keyCode == 65376){
+            // when you press the Done button in OSK
+            EnterCallback();
+            IME.blur();
+          } else if (e.keyCode == 65385) {
+            // when you press the Cancel button in OSK
+            // or return key in remote control
+            IME.blur();
+        }
+        e.stopPropagation();
     });
     ```
 * After
