@@ -1,1 +1,44 @@
-IME
+For converting IME of tizen to TOAST API, please refer to the followings.
+
+* Before
+    ```js
+    var IME = document.getElementById(id of input tag);
+    IME.focus();
+    imeReady(); //imeShell ready callback function
+
+    IME.addEventListener("keydown", function (e) {
+    if(e.keyCode == 65376){
+        // when you press the Done button in OSK
+        EnterCallback();
+        IME.blur();
+      } else if (e.keyCode == 65385) {
+        // when you press the Cancel button in OSK
+        // or return key in remote control
+        IME.blur();
+    }
+    e.stopPropagation();
+    });
+    ```
+* After
+
+    ```js
+    imeEle = document.getElementById(id); // input element
+
+    window.addEventListener('submit', function (e) {
+	console.log("The DONE button of IME is pushed");
+    });
+
+    window.addEventListener('cancel', function (e) {
+        console.log("The CANCEL button of IME is pushed");
+    });
+
+    imeEle.addEventListener('blur', function (e) {
+        console.log("The INPUT element loses focus");
+
+        if(imeEle.getAttribute('data-toast-ime-shown') == 'false'){
+            console.log("The IME is closed");
+        }
+
+    });
+    imeEle.focus();
+    ```
