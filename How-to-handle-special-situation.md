@@ -1,4 +1,4 @@
-This is a Tip for using to not supported APIs by TOAST APIs
+This is a tip for using to not supported APIs by TOAST APIs
 
 * Make a new file. (ex. test.js)
 * Insert device apis as you want in self-invoking function.
