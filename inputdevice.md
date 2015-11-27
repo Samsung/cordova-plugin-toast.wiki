@@ -1,6 +1,5 @@
-
 ###[inputdevice](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
-For converting inputdevice to TOAST API, please refer to the followings.
+For converting TVInputDevice API of tizen to TOAST API, please refer to the followings.
 
 ####registerKey
 * Before
