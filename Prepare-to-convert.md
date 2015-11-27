@@ -10,7 +10,7 @@ First, Include `toast.js` `cordova.js`.
     <script src="toast.js"></script>
     ```
 
-* `webapi.js` will be added by cordova in index.html. So remove the below code.
+* `webapi.js` will be added by Cordova in index.html. So remove the below code.
 
     ```js
     <script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
