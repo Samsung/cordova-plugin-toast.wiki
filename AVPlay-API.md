@@ -1,0 +1,226 @@
+For converting AVPlay API of tizen to TOAST API, please refer to the followings.
+
+If you want more information, please refer to [toast.Media](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md) and [toast.MediaPlugin](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
+
+####open
+* Before
+
+    ```js
+    webapis.avplay.open(url);
+    ```
+
+* After
+    
+    ```js
+    var media = toast.Media.getInstance();
+    media.open(url);
+    ```
+
+####play
+* Before
+
+    ```js
+    webapis.avplay.play();
+    ```
+
+* After
+    
+    ```js
+    media.play();
+    ```
+
+####stop
+* Before
+
+    ```js
+    webapis.avplay.stop();
+    ```
+
+* After
+    
+    ```js
+    media.stop();
+    ```
+
+####pause
+* Before
+
+    ```js
+    webapis.avplay.pause();
+    ```
+
+* After
+    
+    ```js
+    media.pause();
+    ```
+
+####jumpForward
+* Before
+
+    ```js
+    webapis.avplay.jumpForward(10000); // The number of milliseconds to be forwarded
+    ```
+
+* After
+    
+    ```js
+    var curPos = media.getCurrentPosition();
+    media.seekTo(curPos + 10000);   // The position to seek in milliseconds
+    ```
+
+####jumpBackward
+* Before
+
+    ```js
+    webapis.avplay.jumpBackward(10000); // The number of milliseconds to be backwarded
+    ```
+
+* After
+    
+    ```js
+    var curPos = media.getCurrentPosition();
+    media.seekTo(curPos - 10000);   // The position to seek in milliseconds
+    ```
+
+####setStreamingProperty
+##### MediaPluginHLS
+* Before
+
+    ```js
+    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    ```
+
+* After
+
+    ```js
+    var HLSData = {
+        BITRATES : 'yourBitRates',
+        STARTBITRATE : "yourStartBitRate",
+        SKIPBITRATE : "yourSkipBitRate"
+    };
+    var mediaPlugin = new toast.MediaPluginHLS(HLSData); 
+    ```
+
+##### MediaPluginPlayReady
+* Before
+
+    ```js
+    webapis.avplay.setDrm(DRMType type, DRMOperation operation, DOMStringjsonParam);
+    ```
+
+* After
+
+    ```js
+    var playReadyData = {
+        LicenseServer  : 'myLicenseServer',
+        CustomData  : 'myCustomData'
+    };
+    var mediaPlugin = new toast.MediaPluginPlayReady(playReadyData); 
+    ```
+
+
+##### MediaPluginUHD
+* Before
+
+    ```js
+    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    ```
+
+* After
+
+    ```js
+    var mediaPlugin = new toast.MediaPluginUHD();
+    ```
+
+##### MediaPluginWideVine
+* Before
+
+    ```js
+    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    ```
+
+* After
+
+    ```js
+    var wideVineData = {
+        DEVICE_ID : 'myDeviceId', 
+        DEVICET_TYPE_ID : 'myDeviceTypeId', // ex) '60'
+        STREAM_ID : 'myStreamId',
+        DRM_URL : 'http://myDrmUrl.com',
+        I_SEEK : 'myI\_SEEK', // ex) 'TIME'
+        CUR_TIME : 'myCurTime', // ex) 'PTS'
+        PORTAL : 'myPortal',
+        USER_DATA : 'myUserData',
+    };
+    var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
+    ```
+
+####listener
+Replace the listener events media.setListener.
+* Before
+
+    ```js
+    var listener = {
+        onbufferingstart: function() {
+            console.log("Buffering start.");
+        },
+        onbufferingprogress: function(percent) {
+            console.log("Buffering progress data : " + data1);
+        },
+        onbufferingcomplete: function() {
+            console.log("Buffering complete.");
+        },
+        oncurrentplaytime: function(currentTime) {
+            console.log("Current Playtime : " + data1);
+        },
+        onbufferingcomplete: function() {
+            console.log("Buffering complete.");
+        },
+        onevent: function(eventType, eventData) {
+            console.log("event type error : " + eventType + ", data: " + eventData);
+        },
+        onerror: function(eventType) {
+            console.log("event type error : " + eventType);
+        },
+        onsubtitlechange: function(duration, text, data3, data4) {
+            console.log("Subtitle Changed.");
+        },  
+        ondrmevent: function(drmEvent, drmData) {
+            console.log("DRM callback: " + drmEvent + ", data: " + drmData);
+        },
+        onstreamcompleted: function() {
+            console.log("Stream Completed");
+        }
+     }
+    webapis.avplay.setListener(listener);
+    ```
+
+* After
+    
+    ```js
+     media.setListener({
+        onevent: function (evt) {
+            switch(evt.type) {
+                case "STATE":
+                    console.log("Media State changed: " + evt.data.oldState + " -> " + evt.data.state);
+                    break;
+                case "DURATION":
+                    console.log("Media duration updated: " + evt.data.duration + "ms");
+                    break;
+                case "POSITION":
+                    console.log("Media position updated: " + evt.data.position + "ms");
+                    break;
+                case "BUFFERINGPROGRESS":
+                    console.log("Media buffering in progress: " + evt.data.bufferingPercentage + "%");
+                    if(evt.data.bufferingPercentage >= 100) {
+                        console.log("Buffering completed");
+                    }
+                    break;
+            }
+        },
+        onerror: function (err) {
+            console.error("MediaError occured: " + JSON.stringify(err));
+        }
+    });
+    ```
