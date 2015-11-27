@@ -1,4 +1,3 @@
-## Package
 Package the application by platforms.
 
 * For making the `toast.js` `cordova.js`, Please refer the [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
