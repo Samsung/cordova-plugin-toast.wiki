@@ -15,11 +15,13 @@ This is a tip for using to not supported APIs by TOAST APIs
                 };
 
                 // Multi-App
-                window.onPause = function () {
+                window.onPause = function (event) {
+                    console.log("Event type = " + event.type);  // deliver to "onPause"
                 };
-                window.onResume = function() {
+                window.onResume = function(event) {
+                    console.log("Event type = " + event.type); // deliver to "onResume"
+                    console.log("Parameter = " + event.data);  // deliver to same form as window.location.search
                 };
-
                 break;
             case 'sectv-tizen':
                 window.getMACAddr = function () {
