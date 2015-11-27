@@ -7,7 +7,11 @@
 
 **Converting Guide**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
-* [Converting to TOAST API](/Samsung/cordova-plugin-toast/wiki/Converting-to-TOAST-API)
+* [Application API](/Samsung/cordova-plugin-toast/wiki/Application API)
+* [DrmInfo API](/Samsung/cordova-plugin-toast/wiki/DrmInfo API)
+* [TVInputDevice API](/Samsung/cordova-plugin-toast/wiki/TVInputDevice API)
+* [TVAudioControl API](/Samsung/cordova-plugin-toast/wiki/TVAudioControl API)
+* [tvwindow](/Samsung/cordova-plugin-toast/wiki/TVWindow API)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 
 **API Reference**
