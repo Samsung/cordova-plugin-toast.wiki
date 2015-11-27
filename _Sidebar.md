@@ -12,6 +12,7 @@
 * [TVInputDevice API](/Samsung/cordova-plugin-toast/wiki/TVInputDevice API)
 * [TVAudioControl API](/Samsung/cordova-plugin-toast/wiki/TVAudioControl API)
 * [TVWindow API](/Samsung/cordova-plugin-toast/wiki/TVWindow API)
+* [AVPlay API](/Samsung/cordova-plugin-toast/wiki/AVPlay API)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 
 **API Reference**
