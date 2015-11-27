@@ -3,19 +3,25 @@
 * [Create Project](/Samsung/cordova-plugin-toast/wiki/Create-Project)
 * [Build and Package](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
-## Converting Guide
+**Converting Guide**
+* [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
+* [Converting to TOAST API](/Samsung/cordova-plugin-toast/wiki/Converting-to-TOAST-API)
+* [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 
-## API Reference
+**API Reference**
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
 * [toast.MediaPlugin](/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
 * [toast.application](/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 * [toast.drminfo](/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 * [toast.inputdevice](/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
 * [toast.tvaudiocontrol](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
-* [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
+* [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
-## Tutorial
+**Tutorial**
+* [TvWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
+* [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
+* [DrmMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 
 ## Contribution
 * [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
