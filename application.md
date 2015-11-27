@@ -1,5 +1,5 @@
 ###[application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
-For converting application to TOAST API, please refer to the followings.
+For converting application  to TOAST API, please refer to the followings.
 
 ####getCurrentApplication
 * Before
