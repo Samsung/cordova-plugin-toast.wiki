@@ -17,8 +17,8 @@
 * [toast.drminfo](/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 * [toast.inputdevice](/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
 * [toast.tvaudiocontrol](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
-* [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
+* [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
 **Tutorial**
 * [TvWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
