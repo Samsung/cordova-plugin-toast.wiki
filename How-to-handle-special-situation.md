@@ -1,1 +1,54 @@
-How to handle special situation
+This is a Tip for using to not supported APIs by TOAST APIs
+
+* Make a new file. (ex. test.js)
+* Insert device apis as you want in self-invoking function.
+
+    ```js
+    (function (window) {
+        var platform = cordova.require('cordova/platform'); 
+        switch(platform.id) {
+            case 'sectv-orsay':
+                var SEF = cordova.require('cordova-plugin-toast.SEF');
+                var sefNetwork = SEF.get('Network');
+                window.getMACAddr = function () {
+                    return sefNetwork.Execute('GetMACAddress');
+                };
+
+                // Multi-App
+                window.onPause = function () {
+                };
+                window.onResume = function() {
+                };
+
+                break;
+            case 'sectv-tizen':
+                window.getMACAddr = function () {
+                    return webapis.network.getMac();
+                };
+
+                // Multi-App
+                document.addEventListener("visibilitychange", function() {
+                    if(document.hidden) {
+                        webapis.avplay.suspend();
+                    }
+                    else {
+                        webapis.avplay.restore();
+                    }
+                });
+                break;
+        }
+    })(this);
+    ```
+
+* Include the new file in index.html.
+
+    ```js
+    <script src="test.js"></script>
+    ```
+* Use the API.
+
+    ```js
+    if(typeof window.getMACAddr === 'function') {
+        TV_MAC = window.getMACAddr();
+    }
+    ```
