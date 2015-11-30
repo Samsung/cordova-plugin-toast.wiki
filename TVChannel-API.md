@@ -6,15 +6,14 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    tizen.tvchannel.getChannelList(function(channels) {
-        tizen.tvchannel.tune({
-            major: channels[0].major
-        },{
-            onsuccess: function() {},
-            onnosignal: function() {},
-            onprograminforeceived: function () {}
-        });
-    }, function() {}, 'ALL', 0, 10);
+    tizen.tvchannel.tune({
+        major: 7,
+        minor: 1
+    },{
+        onsuccess: function() {},
+        onnosignal: function() {},
+        onprograminforeceived: function() {}
+    }, function() {}, 'MAIN');
     ```
 
 * After
@@ -38,7 +37,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
         onsuccess: function() {},
         onnosignal: function() {},
         onprograminforeceived: function() {}
-    }, function() {}, 'ALL');
+    }, function() {}, 'ALL', 'MAIN');
     ```
 
 * After
@@ -60,7 +59,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
         onsuccess: function() {},
         onnosignal: function() {},
         onprograminforeceived: function() {}
-    }, function() {}, 'ALL');
+    }, function() {}, 'ALL', 'MAIN');
     ```
 
 * After
@@ -104,7 +103,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    var channelInfo = tizen.tvchannel.getCurrentChannel();
+    var channelInfo = tizen.tvchannel.getCurrentChannel('MAIN');
     ```
 
 * After
@@ -116,7 +115,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 ####getProgramList
 * Before
     ```js
-    var channelInfo = tizen.tvchannel.getCurrentChannel();
+    var channelInfo = tizen.tvchannel.getCurrentChannel('MAIN');
     tizen.tvchannel.getProgramList(channelInfo, tizen.time.getCurrentDateTime(), function() {}, function() {}, 3);
     ```
 
@@ -132,7 +131,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    var programInfo = tizen.tvchannel.getCurrentProgram();
+    var programInfo = tizen.tvchannel.getCurrentProgram('MAIN');
     ```
 
 * After
@@ -145,7 +144,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    var channelListenerID = tizen.tvchannel.addChannelChangeListener(function() {});
+    var channelListenerID = tizen.tvchannel.addChannelChangeListener(function() {}, 'MAIN');
     ```
 
 * After
