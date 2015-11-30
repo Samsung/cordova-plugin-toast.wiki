@@ -5,13 +5,13 @@
 
 **Converting Guide**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
-* [API: Application](/Samsung/cordova-plugin-toast/wiki/Application API)
+* [API: AVPlay](/Samsung/cordova-plugin-toast/wiki/AVPlay API)
 * [API: DrmInfo](/Samsung/cordova-plugin-toast/wiki/DrmInfo API)
+* [API: Application](/Samsung/cordova-plugin-toast/wiki/Application API)
 * [API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/TVInputDevice API)
 * [API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/TVAudioControl API)
 * [API: TVWindow](/Samsung/cordova-plugin-toast/wiki/TVWindow API)
 * [API: TVChannel](/Samsung/cordova-plugin-toast/wiki/TVChannel API)
-* [API: AVPlay](/Samsung/cordova-plugin-toast/wiki/AVPlay API)
 * [API: IME](/Samsung/cordova-plugin-toast/wiki/IME)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 * [Package](/Samsung/cordova-plugin-toast/wiki/Package)
