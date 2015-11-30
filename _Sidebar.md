@@ -29,10 +29,10 @@
 * [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
 **Tutorial**
-* [TVWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
-* [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
 * [DrmMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
+* [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
+* [TVWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
 
 **Contribution**
 * [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
