@@ -24,11 +24,11 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     ```js
     imeEle = document.getElementById(id of input tag);
 
-    window.addEventListener('submit', function (e) {
+    imeEle.addEventListener('submit', function (e) {
         console.log("The DONE button of IME is pushed");
     });
 
-    window.addEventListener('cancel', function (e) {
+    imeEle.addEventListener('cancel', function (e) {
         console.log("The CANCEL button of IME is pushed");
     });
 
