@@ -35,7 +35,7 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     imeEle.addEventListener('blur', function (e) {
         console.log("The INPUT element loses focus");
 
-        if(imeEle.getAttribute('data-toast-ime-shown') == 'false'){
+        if(imeEle.getAttribute('data-toast-ime-shown') == 'false') {
             console.log("The IME is closed");
         }
 
