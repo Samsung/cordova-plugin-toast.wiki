@@ -26,7 +26,7 @@
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 * [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
-**Tutorial**
+**Sample App**
 * [TvWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
 * [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
