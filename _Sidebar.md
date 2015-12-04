@@ -33,6 +33,7 @@
 * [DRMMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 * [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
 * [TVWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
+* [DeviceInfo](/Samsung/cordova-plugin-toast/tree/master/sample/deviceinfo)
 
 **Contribution**
 * [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
