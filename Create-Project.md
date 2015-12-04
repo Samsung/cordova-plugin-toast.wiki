@@ -30,7 +30,11 @@
 
     # For toast browser simulator
     $ cordova platform add browser
-    $ cordova plugin add cordova-plugin-console
+
+    # Mandatory plugins for using browser simulator (not for other platforms)
+    $ cordova plugin add cordova-plugin-device
+    $ cordova plugin add cordova-plugin-network-information
+    $ cordova plugin add cordova-plugin-globalization
 
     # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
@@ -53,7 +57,11 @@
 
     # For toast browser simulator
     $ cordova platform add browser
-    $ cordova plugin add cordova-plugin-console
+
+    # Mandatory plugins for using browser simulator (not for other platforms)
+    $ cordova plugin add cordova-plugin-device
+    $ cordova plugin add cordova-plugin-network-information
+    $ cordova plugin add cordova-plugin-globalization
 
     # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
