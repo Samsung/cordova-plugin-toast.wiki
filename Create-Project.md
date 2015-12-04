@@ -13,17 +13,6 @@
      '-TestApp/ ...........
    ```
 
-* www/index.html
-
-    ```HTML
-    ...
-    <script type="text/javascript" src="cordova.js"></script>
-
-    <!-- Add toast.js to use toast api -->
-    <script type="text/javascript" src="toast.js"></script>
-    ...
-    ```
-
 * create empty project
 
     ```sh
@@ -68,4 +57,15 @@
 
     # Add toast plugin
     $ cordova plugin add ../cordova-plugin-toast
+    ```
+
+* www/index.html
+
+    ```HTML
+    ...
+    <script type="text/javascript" src="cordova.js"></script>
+
+    <!-- Add toast.js to use toast api -->
+    <script type="text/javascript" src="toast.js"></script>
+    ...
     ```
