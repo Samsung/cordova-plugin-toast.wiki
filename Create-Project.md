@@ -71,7 +71,7 @@
 
     ```HTML
 <!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
 -->
     ...
     <script type="text/javascript" src="cordova.js"></script>
