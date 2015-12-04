@@ -84,6 +84,77 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.seekTo(curPos - 10000);   // The position to seek in milliseconds
     ```
 
+####listener
+* Before
+
+    ```js
+    var listener = {
+        onbufferingstart: function() {
+            console.log("Buffering start.");
+        },
+        onbufferingprogress: function(percent) {
+            console.log("Buffering progress data : " + data1);
+        },
+        onbufferingcomplete: function() {
+            console.log("Buffering complete.");
+        },
+        oncurrentplaytime: function(currentTime) {
+            console.log("Current Playtime : " + data1);
+        },
+        onbufferingcomplete: function() {
+            console.log("Buffering complete.");
+        },
+        onevent: function(eventType, eventData) {
+            console.log("event type error : " + eventType + ", data: " + eventData);
+        },
+        onerror: function(eventType) {
+            console.log("event type error : " + eventType);
+        },
+        onsubtitlechange: function(duration, text, data3, data4) {
+            console.log("Subtitle Changed.");
+        },  
+        ondrmevent: function(drmEvent, drmData) {
+            console.log("DRM callback: " + drmEvent + ", data: " + drmData);
+        },
+        onstreamcompleted: function() {
+            console.log("Stream Completed");
+        }
+     }
+    webapis.avplay.setListener(listener);
+    ```
+
+* After
+    
+    ```js
+     media.setListener({
+        onevent: function (evt) {
+            switch(evt.type) {
+                case "STATE":
+                    console.log("Media State changed: " + evt.data.oldState + " -> " + evt.data.state);
+                    break;
+                case "DURATION":
+                    console.log("Media duration updated: " + evt.data.duration + "ms");
+                    break;
+                case "POSITION":
+                    console.log("Media position updated: " + evt.data.position + "ms");
+                    break;
+                case "BUFFERINGPROGRESS":
+                    console.log("Media buffering in progress: " + evt.data.bufferingPercentage + "%");
+                    if(evt.data.bufferingPercentage >= 100) {
+                        console.log("Buffering completed");
+                    }
+                    break;
+                 case "ENDED":
+                    console.log("Media ended");
+                    break;
+            }
+        },
+        onerror: function (err) {
+            console.error("MediaError occured: " + JSON.stringify(err));
+        }
+    });
+    ```
+
 ####setStreamingProperty / setDrm
 ##### MediaPluginHLS
 * Before
@@ -160,75 +231,4 @@ If you want more information, please refer to [toast.Media](https://github.com/S
         USER_DATA : 'yourUserData',
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
-    ```
-
-####listener
-* Before
-
-    ```js
-    var listener = {
-        onbufferingstart: function() {
-            console.log("Buffering start.");
-        },
-        onbufferingprogress: function(percent) {
-            console.log("Buffering progress data : " + data1);
-        },
-        onbufferingcomplete: function() {
-            console.log("Buffering complete.");
-        },
-        oncurrentplaytime: function(currentTime) {
-            console.log("Current Playtime : " + data1);
-        },
-        onbufferingcomplete: function() {
-            console.log("Buffering complete.");
-        },
-        onevent: function(eventType, eventData) {
-            console.log("event type error : " + eventType + ", data: " + eventData);
-        },
-        onerror: function(eventType) {
-            console.log("event type error : " + eventType);
-        },
-        onsubtitlechange: function(duration, text, data3, data4) {
-            console.log("Subtitle Changed.");
-        },  
-        ondrmevent: function(drmEvent, drmData) {
-            console.log("DRM callback: " + drmEvent + ", data: " + drmData);
-        },
-        onstreamcompleted: function() {
-            console.log("Stream Completed");
-        }
-     }
-    webapis.avplay.setListener(listener);
-    ```
-
-* After
-    
-    ```js
-     media.setListener({
-        onevent: function (evt) {
-            switch(evt.type) {
-                case "STATE":
-                    console.log("Media State changed: " + evt.data.oldState + " -> " + evt.data.state);
-                    break;
-                case "DURATION":
-                    console.log("Media duration updated: " + evt.data.duration + "ms");
-                    break;
-                case "POSITION":
-                    console.log("Media position updated: " + evt.data.position + "ms");
-                    break;
-                case "BUFFERINGPROGRESS":
-                    console.log("Media buffering in progress: " + evt.data.bufferingPercentage + "%");
-                    if(evt.data.bufferingPercentage >= 100) {
-                        console.log("Buffering completed");
-                    }
-                    break;
-                 case "ENDED":
-                    console.log("Media ended");
-                    break;
-            }
-        },
-        onerror: function (err) {
-            console.error("MediaError occured: " + JSON.stringify(err));
-        }
-    });
     ```
