@@ -20,6 +20,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
+    webapis.avplay.prepare()
     webapis.avplay.play();
     ```
 
@@ -83,12 +84,12 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.seekTo(curPos - 10000);   // The position to seek in milliseconds
     ```
 
-####setStreamingProperty
+####setStreamingProperty / setDrm
 ##### MediaPluginHLS
 * Before
 
     ```js
-    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    webapis.avplay.setStreamingProperty("ADAPTIVE_INFO", "BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate");
     ```
 
 * After
@@ -106,7 +107,11 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
-    webapis.avplay.setDrm(DRMType type, DRMOperation operation, DOMStringjsonParam);
+    var playReadyData = {
+        LicenseServer  : 'myLicenseServer',
+        CustomData  : 'myCustomData'
+    };
+    webapis.avplay.setDrm('PLAYREADY', 'SetProperties', playReadyData);
     ```
 
 * After
@@ -124,7 +129,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
-    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    webapis.avplay.setStreamingProperty('SET_MODE_4K', 'TRUE');
     ```
 
 * After
@@ -137,21 +142,22 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
-    webapis.avplay.setStreamingProperty(StreamingPropertyTypepropertyType, any PropertyParam);
+    var wideVineData = 'DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData'
+    webapis.avplay.setStreamingProperty('WIDEVINE', wideVineData);
     ```
 
 * After
 
     ```js
     var wideVineData = {
-        DEVICE_ID : 'myDeviceId', 
-        DEVICET_TYPE_ID : 'myDeviceTypeId', // ex) '60'
-        STREAM_ID : 'myStreamId',
-        DRM_URL : 'http://myDrmUrl.com',
-        I_SEEK : 'myI\_SEEK', // ex) 'TIME'
-        CUR_TIME : 'myCurTime', // ex) 'PTS'
-        PORTAL : 'myPortal',
-        USER_DATA : 'myUserData',
+        DEVICE_ID : 'yourDeviceId', 
+        DEVICET_TYPE_ID : 'yourDeviceTypeId', // ex) '60'
+        STREAM_ID : 'yourStreamId',
+        DRM_URL : 'http://yourDrmUrl.com',
+        I_SEEK : 'yourI\_SEEK', // ex) 'TIME'
+        CUR_TIME : 'yourCurTime', // ex) 'PTS'
+        PORTAL : 'yourPortal',
+        USER_DATA : 'yourUserData',
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
     ```
@@ -215,6 +221,9 @@ If you want more information, please refer to [toast.Media](https://github.com/S
                     if(evt.data.bufferingPercentage >= 100) {
                         console.log("Buffering completed");
                     }
+                    break;
+                 case "ENDED":
+                    console.log("Media ended");
                     break;
             }
         },
