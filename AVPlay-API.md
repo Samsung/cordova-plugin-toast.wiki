@@ -155,7 +155,20 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     });
     ```
 
-####setStreamingProperty / setDrm
+####Playback special content(setStreaming / setDRM)
+toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
+
+```js
+
+    var media = toast.Media.getInstance();
+    var mediaPlugin = new toast.MediaPluginHLS();
+    media.resetPlugin();
+    media.attachPlugin(mediaPlugin);
+    mediaIns.open('http://mydomain.com/video.m3u8');
+
+```
+ 
+##### setStreamingProperty
 ##### MediaPluginHLS
 * Before
 
@@ -173,28 +186,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     };
     var mediaPlugin = new toast.MediaPluginHLS(HLSData); 
     ```
-
-##### MediaPluginPlayReady
-* Before
-
-    ```js
-    var playReadyData = {
-        LicenseServer  : 'myLicenseServer',
-        CustomData  : 'myCustomData'
-    };
-    webapis.avplay.setDrm('PLAYREADY', 'SetProperties', playReadyData);
-    ```
-
-* After
-
-    ```js
-    var playReadyData = {
-        LicenseServer  : 'myLicenseServer',
-        CustomData  : 'myCustomData'
-    };
-    var mediaPlugin = new toast.MediaPluginPlayReady(playReadyData); 
-    ```
-
 
 ##### MediaPluginUHD
 * Before
@@ -232,3 +223,26 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
     ```
+##### setDrm
+##### MediaPluginPlayReady
+* Before
+
+    ```js
+    var playReadyData = {
+        LicenseServer  : 'myLicenseServer',
+        CustomData  : 'myCustomData'
+    };
+    webapis.avplay.setDrm('PLAYREADY', 'SetProperties', playReadyData);
+    ```
+
+* After
+
+    ```js
+    var playReadyData = {
+        LicenseServer  : 'myLicenseServer',
+        CustomData  : 'myCustomData'
+    };
+    var mediaPlugin = new toast.MediaPluginPlayReady(playReadyData); 
+    ```
+
+
