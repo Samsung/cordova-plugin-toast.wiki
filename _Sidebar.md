@@ -16,7 +16,6 @@
 * [API: TVChannel](/Samsung/cordova-plugin-toast/wiki/TVChannel API)
 * [API: IME](/Samsung/cordova-plugin-toast/wiki/IME)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
-* [Package](/Samsung/cordova-plugin-toast/wiki/Package)
 
 **API Reference**
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
