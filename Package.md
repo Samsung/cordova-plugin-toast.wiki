@@ -5,8 +5,8 @@ Package the application by platforms.
 
     ```sh
     # Create TOASTApp cordova application using your project
-    cordova create MyTOASTApp --src=../../MyTOASTApp
-    cd MyTOASTApp
+    cordova create MyTOASTApp --src=../../MyTizenApp
+    cd MyTOASTApp 
     npm install ../grunt-cordova-sectv
     cp -rf ../grunt-cordova-sectv/sample/* ./
     npm install
