@@ -50,7 +50,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * After
     
     ```js
-    toast.tvwindow.show(['0px', '0px', '50%', '50%'], function() {}, function() {});   
+    toast.tvwindow.show(['0', '0', '960', '540'], function() {}, function() {});   
     ```
 
 ####hide
