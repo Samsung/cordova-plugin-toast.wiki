@@ -7,7 +7,7 @@ Package the application by platforms.
 * For package the app, Please refer the [Build and Package](https://github.com/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
     ```sh
-    # Create TOASTApp cordova application using your project
+    # Create TOASTApp cordova application using your tizen project
     cordova create MyTOASTApp --src=../../MyTizenApp
     cd MyTOASTApp 
     npm install ../grunt-cordova-sectv
