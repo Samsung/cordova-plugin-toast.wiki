@@ -2,6 +2,7 @@ For converting DrmInfo API of tizen to TOAST API, please refer to the followings
 
 If you want more information, please refer to [toast.drminfo](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 
+
 ####getEsn
 * Before
 
@@ -12,7 +13,6 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 * After
     
     ```js
-    // void getEsn(DOMString component, DOMStringCallback successCallback, optional ErrorCallback? errorCallback)
     toast.drminfo.getEsn(name of component, function(value) {
         console.log('Success: ' + value);
     }, function(err) {
@@ -20,7 +20,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     });
     ```
 
-####getSdiId
+####getSdi
 * Before
 
     ```js
