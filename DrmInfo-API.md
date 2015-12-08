@@ -4,9 +4,9 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
 ####privilege
 
-    ```XML
+    `
     <tizen:privilege name="http://developer.samsung.com/privilege/drminfo"/>
-    ```
+    `
 
 ####getEsn
 * Before
