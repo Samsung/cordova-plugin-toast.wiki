@@ -2,6 +2,9 @@ For converting TVAudioControl API of tizen to TOAST API, please refer to the fol
 
 If you want more information, please refer to [toast.tvaoudiocontrol](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaoudiocontrol.md)
 
+####privilege
+`<tizen:privilege name="http://tizen.org/privilege/tv.audio"/>`
+
 ####setMute
 * Before
 
@@ -36,6 +39,7 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
     
     ```js
     toast.tvaudiocontrol.isMute(function(value) {
+        // value : state of mute
         console.log('Success: ' + value);
     }, function(err) {
         console.log('Error: ' + err.message);
@@ -106,6 +110,7 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
     
     ```js
     toast.tvaudiocontrol.getVolume(function(value) {
+        // value : current volume
         console.log('Success: ' + value);
     }, function(err) {
         console.log('Error: ' + err.message);
