@@ -4,7 +4,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
 ####privilege
 
-    ```xml
+    ```XML
     <tizen:privilege name="http://developer.samsung.com/privilege/drminfo"/>
     ```
 
