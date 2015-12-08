@@ -12,6 +12,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 * After
     
     ```js
+    // void getEsn(DOMString component, DOMStringCallback successCallback, optional ErrorCallback? errorCallback)
     toast.drminfo.getEsn(name of component, function(value) {
         console.log('Success: ' + value);
     }, function(err) {
