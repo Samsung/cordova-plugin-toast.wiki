@@ -5,7 +5,7 @@
 * [Create Project](/Samsung/cordova-plugin-toast/wiki/Create-Project)
 * [Build and Package](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
-**Converting Tizen to Toast**
+**Converting Guide Tizen to Toast**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
 * [API: AVPlay](/Samsung/cordova-plugin-toast/wiki/AVPlay API)
 * [API: DrmInfo](/Samsung/cordova-plugin-toast/wiki/DrmInfo API)
@@ -17,7 +17,7 @@
 * [API: IME](/Samsung/cordova-plugin-toast/wiki/IME)
 * [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
 
-**Converting Orsay to Toast**
+**Converting Guide Orsay to Toast**
 * Under construction
 
 **API Reference**
