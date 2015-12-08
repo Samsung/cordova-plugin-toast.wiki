@@ -16,6 +16,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     
     ```js
     toast.drminfo.getEsn(name of component, function(value) {
+        // value : Esn data of given component name
         console.log('Success: ' + value);
     }, function(err) {
         console.log('Error: ' + err.message);
@@ -33,6 +34,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     
     ```js
     toast.drminfo.getSdi(function(value) {
+        // value : SDI(Samsung Device Identifier)
         console.log('Success: ' + value);
     }, function(err) {
         console.log('Error: ' + err.message);
