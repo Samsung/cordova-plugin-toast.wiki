@@ -3,7 +3,7 @@
 * sectv-orsay
 * sectv-tizen
 
-## How to build
+## How to prepare
 * browser
 
     ```sh
@@ -12,15 +12,15 @@
 * sectv-orsay
 
     ```sh
-    $ grunt sectv-build:sectv-orsay
+    $ grunt sectv-prepare:sectv-orsay
     ```
 * sectv-tizen
 
     ```sh
-    $ grunt sectv-build:sectv-tizen
+    $ grunt sectv-prepare:sectv-tizen
     ```
 
-## How to package
+## How to build and package
 * browser
 
     ```sh
@@ -31,14 +31,14 @@
     
     ```sh
     # Test on sectv-orsay platform
-    $ grunt sectv-package:sectv-orsay
+    $ grunt sectv-build:sectv-orsay
     # Run the application on target by using SDK
     ```
 * sectv-tizen
 
     ```sh
     # Test on sectv-tizen platform
-    $ grunt sectv-package:sectv-tizen
+    $ grunt sectv-build:sectv-tizen
     # Run the application on target by using SDK
     ```
 
