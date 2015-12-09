@@ -3,7 +3,7 @@
 **Getting Started**
 * [Prepare to start](/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * [Create Project](/Samsung/cordova-plugin-toast/wiki/Create-Project)
-* [Build and Package](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
+* [Prepare and Build](/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
 **Converting Tizen to Toast**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
