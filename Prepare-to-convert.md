@@ -23,11 +23,11 @@ You can get Toast app by platform as the following.
     cordova build browser
     cordova emulate browser
 
-    # Build for sectv-orsay platform
-    grunt sectv-build:sectv-orsay
+    # Prepare for sectv-orsay platform
+    grunt sectv-prepare:sectv-orsay
 
-    # Build for sectv-tizen platform
-    grunt sectv-build:sectv-tizen
+    # Prepare for sectv-tizen platform
+    grunt sectv-prepare:sectv-tizen
     ```
 
 ## Precondition
