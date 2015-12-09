@@ -1,4 +1,5 @@
-This is a tip for using to not supported APIs by TOAST APIs
+This is a tip for using to not supported APIs by TOAST APIs.
+When you need to realize by platform, You can use the following.
 
 * Make a new file. (ex. test.js)
 * Insert device apis as you want in self-invoking function.
