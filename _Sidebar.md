@@ -15,7 +15,7 @@
 * [API: TVWindow](/Samsung/cordova-plugin-toast/wiki/TVWindow API)
 * [API: TVChannel](/Samsung/cordova-plugin-toast/wiki/TVChannel API)
 * [API: IME](/Samsung/cordova-plugin-toast/wiki/IME)
-* [How to handle special situation](/Samsung/cordova-plugin-toast/wiki/How-to-handle-special-situation)
+* [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **Converting Orsay to Toast**
 * Under construction
