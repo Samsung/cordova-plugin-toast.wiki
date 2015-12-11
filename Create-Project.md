@@ -20,10 +20,10 @@
     $ cordova create TestApp
     $ cd TestApp
 
-    # Grunt task for build and package
-    $ npm install ../grunt-cordova-sectv
-    $ cp -rf ../grunt-cordova-sectv/sample/* ./
     # Beware of hidden file
+    $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    $ npm install ../grunt-cordova-sectv
+    # Grunt task for build and package
 
     # Install dependency modules
     $ npm install
@@ -47,10 +47,10 @@
     $ cordova create tmplApp --src=cordova-plugin-toast/sample/media
     $ cd tmplApp
 
-    # Grunt task for build and package
-    $ npm install ../grunt-cordova-sectv
-    $ cp -rf ../grunt-cordova-sectv/sample/* ./
     # Beware of hidden file
+    $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    $ npm install ../grunt-cordova-sectv
+    # Grunt task for build and package
 
     # Install dependency modules
     $ npm install
