@@ -1,4 +1,4 @@
-## Getting Started
+**Getting Started**
 * [Prepare to start](/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * [Create Project](/Samsung/cordova-plugin-toast/wiki/Create-Project)
 * [Prepare and Build](/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
@@ -35,5 +35,5 @@
 * [DrmMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 * [DeviceInfo](/Samsung/cordova-plugin-toast/tree/master/sample/deviceinfo)
 
-## Contribution
+**Contribution**
 * [Contribution Guideline](/Samsung/cordova-plugin-toast/wiki/contribution-guideline)
