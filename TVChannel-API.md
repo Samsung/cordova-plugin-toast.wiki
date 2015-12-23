@@ -17,7 +17,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.tune({
         major: 7,
@@ -41,7 +41,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.tuneUp({
         onsuccess: function() {},
@@ -62,7 +62,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.tuneDown({
         onsuccess: function() {},
@@ -80,7 +80,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.findChannel(7, 1, function() {}, function() {});
     ```
@@ -93,7 +93,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.getChannelList(function() {}, function() {}, 'ALL', 0, 10);
     ```
@@ -106,7 +106,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.getCurrentChannel(function() {}, function() {});
     ```
@@ -119,7 +119,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.getCurrentChannel(function(channelInfo) {
         toast.tvchannel.getProgramList(channelInfo, new Date(), function() {}, function() {}, 3);
@@ -134,7 +134,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     toast.tvchannel.getCurrentProgram(function() {}, function() {});
     ```
@@ -147,7 +147,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     var testFunc = function() {};
     toast.tvchannel.addChannelChangeListener(testFunc);   
@@ -162,7 +162,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 * After
-    
+
     ```js
     var testFunc = function() {};
     toast.tvchannel.addChannelChangeListener(testFunc);
