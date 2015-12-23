@@ -51,7 +51,6 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
 
 ####tuneDown
-
 * Before
 
     ```js
