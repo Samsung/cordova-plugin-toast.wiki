@@ -44,7 +44,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    tizen.tvwindow.show(function() {}, function() {}, ['0px', '0px', '50%', '50%'], 'MAIN');
+    tizen.tvwindow.show(function() {}, function() {}, ['0px', '0px', '960px', '540px'], 'MAIN');
     ```
 
 * After
