@@ -70,11 +70,11 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    tizen.tvwindow.getRect(function() {}, function() {}, 'px','MAIN');    
+    tizen.tvwindow.getRect(function() {}, function() {}, 'px','MAIN');
     ```
 
 * After
     
     ```js
-    toast.tvwindow.getRect(function() {}, function() {});    
+    toast.tvwindow.getRect(function() {}, function() {});
     ```
