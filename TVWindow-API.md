@@ -40,7 +40,6 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```
 
 ####show
-
 * Before
 
     ```js
@@ -74,7 +73,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```
 
 * After
-    
+
     ```js
     toast.tvwindow.getRect(function() {}, function() {});
     ```
