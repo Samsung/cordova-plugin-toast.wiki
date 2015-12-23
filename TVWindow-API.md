@@ -8,7 +8,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```js
     tizen.systeminfo.getPropertyValue('VIDEOSOURCE', function(videoSource) {
         connectedVideoSources = videoSource.connected;
-        for (var i = 0; i < connectedVideoSources.length; i++) {
+        for(var i = 0; i < connectedVideoSources.length; i++) {
             if (connectedVideoSources[i].type === 'TV') {
                 tizen.tvwindow.setSource(connectedVideoSources[i], function() {}, function() {}, 'MAIN');
                 break;
