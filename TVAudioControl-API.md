@@ -117,7 +117,7 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
     });
     ```
 
-####onVolumeChanged
+####setVolumeChangeListener
 * Before
 
     ```js
