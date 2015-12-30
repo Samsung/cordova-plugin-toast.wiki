@@ -4,7 +4,7 @@
 * [Prepare and Build](/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
 
 **Converting Tizen to Toast**
-* [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert)
+* [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Tizen)
 * [API: AVPlay](/Samsung/cordova-plugin-toast/wiki/Tizen API: AVPlay)
 * [API: DrmInfo](/Samsung/cordova-plugin-toast/wiki/Tizen API: DrmInfo)
 * [API: Application](/Samsung/cordova-plugin-toast/wiki/Tizen API: Application)
