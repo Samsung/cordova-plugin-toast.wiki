@@ -16,17 +16,16 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     var sefVideoElem = document.getElementById("sefPlayer");
     sefVideoElem.Open(“Player”, “1.0”, “Player”);
     sefVideoElem.Execute('InitPlayer', url);
-    sefVideoElem.Execute("SetDisplayArea", x, y, width, height);
     sefVideoElem.Execute(StartPlayback, start time);
     ```
     ```js
     /* webapis */
     webapis.avplay.getAVPlay(successCB, errorCB);
 
-    function successCB(webapisAvplayObj) {
-        webapisAvplayObj.init();
-        webapisAvplayObj.open(url);
-        webapisAvplayObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+    function successCB(webapisVideoObj) {
+        webapisVideoObj.init();
+        webapisVideoObj.open(url);
+        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
     ```
 
@@ -60,7 +59,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* webapis */
-    webapisAvplayObj.stop();
+    webapisVideoObj.stop();
     ```
 
 * After
@@ -82,7 +81,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* webapis */
-    webapisAvplayObj.pause();
+    webapisVideoObj.pause();
     ```
 
 * After
@@ -104,7 +103,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* webapis */
-    webapisAvplayObj.jumpForward(number of seconds to be forwarded);
+    webapisVideoObj.jumpForward(number of seconds to be forwarded);
     ```
 
 * After
@@ -127,7 +126,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* webapis */
-    webapisAvplayObj.jumpBackward(number of seconds to be forwarded);
+    webapisVideoObj.jumpBackward(number of seconds to be forwarded);
     ```
 
 * After
@@ -147,8 +146,8 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     pluginVideoElem.OnBufferingComplete = Player.OnBufferingComplete;
     pluginVideoElem.OnRenderingComplete = Player.OnRenderingComplete;     
     pluginVideoElem.OnConnectionFailed = Player.OnConnectionFailed;
-    ...
-
+    ```
+    ```js
     /* SEF */
     VideoElem.OnEvent = function (evet1,data1,data2) {
         switch (evet1) {
@@ -200,7 +199,8 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
 ####Playback special content(setStreaming / setDRM)
 toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
-    
+
+
 ```js
     var media = toast.Media.getInstance();
     var mediaPlugin = new toast.MediaPluginHLS();
@@ -208,7 +208,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     media.attachPlugin(mediaPlugin);
     mediaIns.open('http://mydomain.com/video.m3u8');
 ```
-
+ 
 ##### setStreamingProperty
 ##### MediaPluginHLS
 * Before
@@ -228,14 +228,14 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     /* webapis */    
     webapis.avplay.getAVPlay(successCB, errorCB);
 
-    function successCB(webapisAvplayObj) {
-        webapisAvplayObj.init();
-        webapisAvplayObj.open(url,{
+    function successCB(webapisVideoObj) {
+        webapisVideoObj.init();
+        webapisVideoObj.open(url,{
             adaptive : {
                 type : 'HLS',
             }
         });
-        webapisAvplayObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
     ```
 
@@ -266,11 +266,11 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     /* webapis */
     webapis.avplay.getAVPlay(successCB, errorCB);
 
-    function successCB(webapisAvplayObj) {
-        webapisAvplayObj.init();
-        webapisAvplayObj.open(url);
-        webapisAvplayObj.setUHDResolution(true);
-        webapisAvplayObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+    function successCB(webapisVideoObj) {
+        webapisVideoObj.init();
+        webapisVideoObj.open(url);
+        webapisVideoObj.setUHDResolution(true);
+        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
     ```
 
@@ -298,14 +298,14 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     /* webapis */    
     webapis.avplay.getAVPlay(successCB, errorCB);
 
-    function successCB(webapisAvplayObj) {
-        webapisAvplayObj.init();
-        webapisAvplayObj.open(url,{
+    function successCB(webapisVideoObj) {
+        webapisVideoObj.init();
+        webapisVideoObj.open(url,{
             adaptive : {
                 type : 'WideVine',
             }
         });
-        webapisAvplayObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
     ```
 
@@ -349,15 +349,15 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     /* webapis */
     webapis.avplay.getAVPlay(successCB, errorCB);
 
-    function successCB(webapisAvplayObj) {
-        webapisAvplayObj.init();
-        webapisAvplayObj.open(url,{
+    function successCB(webapisVideoObj) {
+        webapisVideoObj.init();
+        webapisVideoObj.open(url,{
             HEVC : {
                 'customData' : myCustomData, 
                 'licenseURL' : myLicenseServer
             }
         });
-        webapisAvplayObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
     ```
 
