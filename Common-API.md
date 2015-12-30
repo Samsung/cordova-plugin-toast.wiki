@@ -2,7 +2,7 @@ For converting Application API of orsay to TOAST API, please refer to the follow
 
 If you want more information, please refer to [toast.application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 
-####getCurrentApplication
+####exit
 * Before
 
     ```js
