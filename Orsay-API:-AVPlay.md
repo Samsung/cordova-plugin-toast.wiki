@@ -16,6 +16,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     var sefVideoElem = document.getElementById("sefPlayer");
     sefVideoElem.Open(“Player”, “1.0”, “Player”);
     sefVideoElem.Execute('InitPlayer', url);
+    sefVideoElem.Execute("SetDisplayArea", x, y, width, height);
     sefVideoElem.Execute(StartPlayback, start time);
     ```
     ```js
