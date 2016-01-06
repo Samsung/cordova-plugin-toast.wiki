@@ -7,6 +7,7 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 
     ```js 
     /* SEF */
+    var sef = document.getElementById("sef");
     var userMute = true;
     sef.Execute('SetUserMute', userMute);
     ```
