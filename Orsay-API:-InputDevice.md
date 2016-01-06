@@ -7,10 +7,13 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 
     ```js
     /* plugin */
+    var TVMWPlugin= document.getElementById("TVMWPlugin");
     TVMWPlugin.RegisterKey(keycode);
     ```
     ```js   
     /* SEF */
+    var sef= document.getElementById("sef");
+    sef.Open(“TVMW”, “1.0”, “TVMW”);
     sef.Execute('RegisterKey',keycode);
     ```
 
