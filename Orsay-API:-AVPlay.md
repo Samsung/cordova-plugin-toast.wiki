@@ -13,7 +13,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    var sefVideoObj = document.getElementById("sefPlayer");
+    var sef = document.getElementById("sef");
     sefVideoObj.Open(“Player”, “1.0”, “Player”);
     sefVideoObj.Execute('InitPlayer', url);
     sefVideoObj.Execute("SetDisplayArea", x, y, width, height);
@@ -56,7 +56,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sefVideoObj.Execute("Stop");
+    sef.Execute("Stop");
     ```
     ```js
     /* webapis */
@@ -78,7 +78,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sefVideoObj.Execute("Pause");
+    sef.Execute("Pause");
     ```
     ```js
     /* webapis */
@@ -100,7 +100,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sefVideoObj.Execute("JumpForward", number of seconds to be forwarded);
+    sef.Execute("JumpForward", number of seconds to be forwarded);
     ```
     ```js
     /* webapis */
@@ -123,7 +123,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sefVideoObj.Execute("JumpBackward", number of seconds to be forwarded);
+    sef.Execute("JumpBackward", number of seconds to be forwarded);
     ```
     ```js
     /* webapis */
@@ -221,9 +221,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
     ```js
     /* SEF */
-    var sefVideoObj = document.getElementById("sefPlayer");
-    sefVideoObj.Open(“Player”, “1.0”, “Player”);
-    sefVideoObj.Execute("InitPlayer", url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS);
+    sef.Open(“Player”, “1.0”, “Player”);
+    sef.Execute("InitPlayer", url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS);
     ```
     ```js
     /* webapis */    
@@ -256,11 +255,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     ```js
     /* SEF */
-    var sefVideoObj = document.getElementById("sefPlayer");
-    sefVideoObj.Open(“Player”, “1.0”, “Player”);
-    sefVideoObj.Execute('InitPlayer', url);
-    sefVideoObj.Execute('SetUHDResolution', true);
-    sefVideoObj.Execute(StartPlayback, start time);
+    sef.Open(“Player”, “1.0”, “Player”);
+    sef.Execute('InitPlayer', url);
+    sef.Execute('SetUHDResolution', true);
+    sef.Execute(StartPlayback, start time);
     ```
 
     ```js
@@ -291,9 +289,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
     ```js
     /* SEF */
-    var sefVideoObj = document.getElementById("sefPlayer");
-    sefVideoObj.Open(“Player”, “1.0”, “Player”);
-    sefVideoObj.Execute("InitPlayer", "url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
+    sef.Open(“Player”, “1.0”, “Player”);
+    sef.Execute("InitPlayer", "url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
     ```
     ```js
     /* webapis */    
@@ -340,11 +337,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
     ```js
     /* SEF */
-    var sefVideoObj = document.getElementById("sefPlayer");
-    sefVideoObj.Execute('InitPlayer', url);
-    sefVideoObj.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
-    sefVideoObj.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER,myLicenseServer,myLicenseServer.length);
-    sefVideoObj.Execute('playbackstart');
+    sef.Execute('InitPlayer', url);
+    sef.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
+    sef.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER,myLicenseServer,myLicenseServer.length);
+    sef.Execute('playbackstart');
     ```
     ```js
     /* webapis */
