@@ -1,4 +1,4 @@
-For converting TVAudioControl API of tizen to TOAST API, please refer to the followings.
+   For converting TVAudioControl API of tizen to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.tvaoudiocontrol](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaoudiocontrol.md)
 
@@ -6,8 +6,15 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 * Before
 
     ```js 
+    /* plugin */
+    var audioPlugin = document.getElementById("audioPlugin");
+    var userMute = true;
+    audioPlugin.SetMute(userMute);
+    ```
+    ```js 
     /* SEF */
     var sef = document.getElementById("sef");
+    sef.Open(“Audio”, “1.0”, “Audio”);
     var userMute = true;
     sef.Execute('SetUserMute', userMute);
     ```
@@ -33,6 +40,10 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 ####isMute
 * Before
 
+    ```js 
+    /* plugin */
+    audioPlugin.GetMute();
+    ```
     ```js
     /* SEF */
     sef.Execute('GetUserMute');
@@ -56,6 +67,11 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 ####setVolume
 * Before
 
+    ```js 
+    /* plugin */
+    var volume = 5;
+    audioPlugin.SetVolume(volume);
+    ```
     ```js
     /* SEF */
     var volume = 5;
@@ -81,6 +97,10 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 ####setVolumeUp
 * Before
 
+    ```js 
+    /* plugin */
+    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_UP); // PL_AUDIO_VOLUME_KEY_UP : increment volume level
+    ```
     ```js  
     /* SEF */
     sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_UP); // PL_AUDIO_VOLUME_KEY_UP : increment volume level
@@ -104,6 +124,10 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 * Before
 
     ```js
+    /* plugin */
+    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_DOWN); // // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
+    ```
+    ```js
     /* SEF */
     sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_DOWN); // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
     ```
@@ -125,6 +149,10 @@ If you want more information, please refer to [toast.tvaoudiocontrol](https://gi
 ####getVolume
 * Before
 
+    ```js
+    /* plugin */
+    audioPlugin.GetVolume();
+    ```
     ```js
     /* SEF */
     sef.Execute('GetVolume');
