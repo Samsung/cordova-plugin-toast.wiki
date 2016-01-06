@@ -9,15 +9,16 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     /* plugin */
     var pluginVideoObj = document.getElementById("pluginPlayer");
+    pluginVideoObj.SetDisplayArea(x, y, width, height);
     pluginVideoObj.Play(url);
     ```
     ```js
     /* SEF */
     var sef = document.getElementById("sef");
-    sefVideoObj.Open(“Player”, “1.0”, “Player”);
-    sefVideoObj.Execute('InitPlayer', url);
-    sefVideoObj.Execute("SetDisplayArea", x, y, width, height);
-    sefVideoObj.Execute(StartPlayback, start time);
+    sef .Open(“Player”, “1.0”, “Player”);
+    sef .Execute('InitPlayer', url);
+    sef .Execute("SetDisplayArea", x, y, width, height);
+    sef .Execute(StartPlayback, start time);
     ```
     ```js
     /* webapis */
