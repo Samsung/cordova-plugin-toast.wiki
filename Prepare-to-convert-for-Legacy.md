@@ -1,16 +1,16 @@
-Describes how to convert applications from Orsay app to TOAST app.
+Describes how to convert applications from Legacy app to TOAST app.
 
 ## Package
 You can get Toast app by platform as the following.
 
-* You should delete `config.xml` in your Orsay project.
+* You should delete `config.xml` in your Legacy app project.
 
 * For making the `toast.js` `cordova.js`, Please refer the [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * For package the app, Please refer the [Build and Package](https://github.com/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
 
 
     ```sh
-    # Create TOASTApp cordova application using your orsay project
+    # Create TOASTApp cordova application using your Legacy project
     cordova create MyTOASTApp --src=../../MyOrsayApp
     cd MyTOASTApp 
     npm install ../grunt-cordova-sectv
@@ -40,8 +40,8 @@ First, Include `toast.js` `cordova.js`.
     <script src="toast.js"></script>
     ```
 
-* For conversion to TOAST App from Orsay App, you should remove which has dependency of Orsay platform.
-* You can convert with reference to the following index of [converting guide](http://www.samsungdforum.com/TizenGuide/tizen61/index.html)(Orsay App to Tizen App).
+* For conversion to TOAST App from Legacy App, you should remove it which has dependency of Legacy platform.
+* You can convert with reference to the following index of [converting guide](http://www.samsungdforum.com/TizenGuide/tizen61/index.html)(Legacy App to Tizen App).
 * The part of converting Orsay API to Tizen API in the guide will be convert to TOAST API.
 
     * 3.1 Object Tag and Plugin APIs
