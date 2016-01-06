@@ -14,6 +14,8 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```
     ```js
     /* SEF */
+    var sef= document.getElementById("sef");
+    sef.open("Window", "1.0", "Window");
     sef.Execute('SetSource', 0);
     ```
 
