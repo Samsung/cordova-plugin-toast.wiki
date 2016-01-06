@@ -246,13 +246,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 * Before
 
     ```js
-    /* plugin */
-    var pluginVideoObj = document.getElementById("pluginPlayer");
-    pluginVideoObj.Play('url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS');
+    /* plugin */    pluginVideoObj.Play('url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS');
     ```
     ```js
     /* SEF */
-    sef.Open(“Player”, “1.0”, “Player”);
     sef.Execute("InitPlayer", url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS);
     ```
     ```js
@@ -286,7 +283,6 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     ```js
     /* SEF */
-    sef.Open(“Player”, “1.0”, “Player”);
     sef.Execute('InitPlayer', url);
     sef.Execute('SetUHDResolution', true);
     sef.Execute(StartPlayback, start time);
@@ -314,13 +310,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 * Before
 
     ```js
-    /* plugin */
-    var pluginVideoObj = document.getElementById("pluginPlayer");
-    pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
+    /* plugin */    pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
     ```
     ```js
     /* SEF */
-    sef.Open(“Player”, “1.0”, “Player”);
     sef.Execute("InitPlayer", "url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
     ```
     ```js
@@ -360,7 +353,6 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     ```js
     /* plugin */
-    var pluginVideoObj = document.getElementById("pluginPlayer");
     var PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA = 3;
 
     pluginVideoObj.SetPlayerProperty(PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
