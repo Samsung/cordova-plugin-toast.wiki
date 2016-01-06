@@ -25,7 +25,15 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     webapis.avplay.getAVPlay(successCB, errorCB);
 
     function successCB(webapisVideoObj) {
-        webapisVideoObj.init();
+        var options = {
+            displayRect: { // SRect instance [init()]
+                top: 100,
+                left : 100,
+                width : 200,
+                height : 200
+            }
+        };
+        webapisVideoObj.init(options);
         webapisVideoObj.open(url);
         webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
     }
@@ -165,6 +173,28 @@ If you want more information, please refer to [toast.Media](https://github.com/S
                 break;
         }
     }       
+    ```
+    ```js
+    /* webapi */
+    webapis.avplay.getAVPlay(successCB, errorCB);
+
+    function successCB(webapisVideoObj) {
+        var options = {
+            bufferingCallback: {
+                onbufferingstart : onBufferingStart,
+                onbufferingprogress : onBufferingProgress,
+                onbufferingcomplete : onBufferingComplete
+            },
+            playCallback: {
+                oncurrentplaytime : onCurrentPlayTime,
+                onresolutionchanged : onResolutionChange,
+                onstreamcompleted : onStreamComplete,
+                onerror : onRederingError
+            }
+        };
+        webapisVideoObj.init(options);
+        ...
+    }
     ```
 
 * After
