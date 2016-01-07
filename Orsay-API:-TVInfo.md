@@ -12,13 +12,14 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
     ```js
     /* webapis */
-    var ESNCode = webapis.tv.info.getESN("Samsung");
+    var result = webapis.tv.info.getESN('Samsung');
     ```
 
 * After
 
     ```js
-    toast.drminfo.getEsn(name of component, function(value) {
+    toast.drminfo.getEsn('YourComponentName', function(value) {
+        // YourComponentName : name of component what you want to get Esn Code.
         // value : Esn data of given component name
         console.log('Success: ' + value);
     }, function(err) {
