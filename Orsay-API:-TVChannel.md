@@ -1,4 +1,4 @@
-For converting TVChannel API of tizen to TOAST API, please refer to the followings.
+For converting TVChannel API of orsay to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.tvchannel](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
@@ -6,7 +6,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.channel.tune({
         major: 7,
         minor: 1
@@ -14,8 +14,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```
     ```js
     /* SEF */
-    var sef = document.getElementById("sef");
-    sef.open("Window", "1.0", "Window");
+    var sef = document.getElementById('sef');
+    sef.open('Window, "1.0", "Window");
     sef.Execute('SetChannel', 7, 1);
     ```
 
@@ -36,7 +36,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.channel.tuneUp(function() {}, function() {}, 0, 0);
     ```
     ```js
@@ -59,7 +59,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.channel.tuneDown(function() {}, function() {}, 0, 0);
     ```
     ```js
@@ -82,7 +82,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.channel.findChannel(7, 1, function() {}, function() {});
     ```
     ```js
@@ -103,7 +103,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.channel.getChannelList(function() {}, function() {}, 0, 0, 10);
     ```
     ```js
@@ -126,7 +126,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     var channelInfo = webapis.tv.channel.getCurrentChannel(0);
     ```
     ```js
@@ -146,7 +146,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     var channelInfo = webapis.tv.channel.getCurrentChannel(0);
     webapis.tv.channel.getProgramList(channelInfo, new Date(), function() {}, function() {}, 3);
     ```
@@ -179,7 +179,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     var programInfo = webapis.tv.channel.getCurrentProgram(0);
     ```
     ```js
