@@ -19,7 +19,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
     ```js
     toast.drminfo.getEsn('YourComponentName', function(value) {
-        // YourComponentName : name of component what you want to get Esn Code.
+        // YourComponentName : Name of component what you want to get Esn data.
         // value : Esn data of given component name
         console.log('Success: ' + value);
     }, function(err) {
