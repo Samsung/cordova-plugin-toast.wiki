@@ -31,7 +31,6 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
     ```js
     /* SEF */
-    ** da_y.kim
     var result = sef.Execute('GetSDI_ID');
     ```
 
