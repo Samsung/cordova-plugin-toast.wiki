@@ -1,6 +1,6 @@
-For converting TVAudioControl API of tizen to TOAST API, please refer to the followings.
+For converting TVAudioControl API of orsay to TOAST API, please refer to the followings.
 
-If you want more information, please refer to [toast.tvaoudiocontrol](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaoudiocontrol.md)
+If you want more information, please refer to [toast.tvaudiocontrol](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
 
 ####privilege
 `<tizen:privilege name="http://tizen.org/privilege/tv.audio"/>`
