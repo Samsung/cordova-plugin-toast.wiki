@@ -6,7 +6,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.window.setSource({
         type: 'TV',
         number: 1
@@ -32,7 +32,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     var sourceInfo = webapis.tv.window.getSource(0);
     ```
     ```js
@@ -51,7 +51,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.window.setRect({
             left: 0,
             top: 0,
@@ -79,7 +79,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 * Before
 
     ```js
-    /* plugin */
+    /* webapis */
     webapis.tv.window.setSource({
         type: 'MEDIA',
         number: 1
