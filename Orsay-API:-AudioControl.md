@@ -99,11 +99,13 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 
     ```js 
     /* plugin */
-    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_UP); // PL_AUDIO_VOLUME_KEY_UP : increment volume level
+    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_UP); 
+    // PL_AUDIO_VOLUME_KEY_UP : increment volume level
     ```
     ```js  
     /* SEF */
-    sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_UP); // PL_AUDIO_VOLUME_KEY_UP : increment volume level
+    sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_UP); 
+    // PL_AUDIO_VOLUME_KEY_UP : increment volume level
     ```
     ```js
     /* webapis */
@@ -125,11 +127,13 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 
     ```js
     /* plugin */
-    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_DOWN); // // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
+    audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_DOWN); 
+    // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
     ```
     ```js
     /* SEF */
-    sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_DOWN); // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
+    sef.Execute('SetVolumeWithKey', PL_AUDIO_VOLUME_KEY_DOWN); 
+    // PL_AUDIO_VOLUME_KEY_DOWN : decrement volume level
     ```
     ```js
     /* webapis */
