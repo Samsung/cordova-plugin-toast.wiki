@@ -4,19 +4,23 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 
 ####setMute
 * Before
-
+    
     ```js 
     /* plugin */
+    var PLR_TRUE = 1;
+    var PLR_FALSE = 0;
+
     var audioPlugin = document.getElementById('audioPlugin');
-    var userMute = true;
-    audioPlugin.SetMute(userMute);
+    audioPlugin.SetMute(PLR_TRUE);
     ```
     ```js 
     /* SEF */
+    var PLR_TRUE = 1;
+    var PLR_FALSE = 0;
+
     var sef = document.getElementById('sef');
     sef.Open('Audio', '1.0', 'Audio');
-    var userMute = true;
-    sef.Execute('SetUserMute', userMute);
+    sef.Execute('SetUserMute', PLR_TRUE);
     ```
     ```js
     /* webapis */
@@ -97,7 +101,11 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 ####setVolumeUp
 * Before
 
-    ```js 
+    ```js
+    var PL_AUDIO_VOLUME_KEY_UP = 0;
+    var PL_AUDIO_VOLUME_KEY_DOWN = 1;
+    ```
+    ```js
     /* plugin */
     audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_UP); 
     // PL_AUDIO_VOLUME_KEY_UP : increment volume level
@@ -125,6 +133,10 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 ####setVolumeDown
 * Before
 
+    ```js
+    var PL_AUDIO_VOLUME_KEY_UP = 0;
+    var PL_AUDIO_VOLUME_KEY_DOWN = 1;
+    ```
     ```js
     /* plugin */
     audioPlugin.SetVolumeWithKey(PL_AUDIO_VOLUME_KEY_DOWN); 
