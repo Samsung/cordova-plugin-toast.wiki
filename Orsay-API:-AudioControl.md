@@ -7,14 +7,14 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
 
     ```js 
     /* plugin */
-    var audioPlugin = document.getElementById("audioPlugin");
+    var audioPlugin = document.getElementById('audioPlugin');
     var userMute = true;
     audioPlugin.SetMute(userMute);
     ```
     ```js 
     /* SEF */
-    var sef = document.getElementById("sef");
-    sef.Open(“Audio”, “1.0”, “Audio”);
+    var sef = document.getElementById('sef');
+    sef.Open('Audio', '1.0', 'Audio');
     var userMute = true;
     sef.Execute('SetUserMute', userMute);
     ```
