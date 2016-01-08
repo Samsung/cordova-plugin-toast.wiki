@@ -1,4 +1,4 @@
-For converting Application API of orsay to TOAST API, please refer to the followings.
+For converting Application API of Legacy to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 
