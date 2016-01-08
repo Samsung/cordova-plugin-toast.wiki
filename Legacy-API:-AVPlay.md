@@ -9,23 +9,23 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     /* plugin */
     var pluginVideoObj = document.getElementById('pluginPlayer');
-    var x = 0;
-    var y = 0;
+    var top = 0;
+    var left = 0;
     var width = 100;
     var height = 100;
-    pluginVideoObj.SetDisplayArea(x, y, width, height);
+    pluginVideoObj.SetDisplayArea(top, left, width, height);
     pluginVideoObj.Play('url'); // 
     ```
     ```js
     /* SEF */
     var sef = document.getElementById('sef');
-    var x = 0;
-    var y = 0;
+    var top = 0;
+    var left = 0;
     var width = 100;
     var height = 100;
     sef .Open('Player', '1.0', 'Player');
     sef .Execute('InitPlayer', url);
-    sef .Execute('SetDisplayArea', x, y, width, height);
+    sef .Execute('SetDisplayArea', top, left, width, height);
     sef .Execute(StartPlayback, 0); // Seconds at which playback has to be started
     ```
     ```js
