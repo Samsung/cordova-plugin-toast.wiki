@@ -365,15 +365,17 @@ pluginVideoObj.Play('url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
     ```js
     /* plugin */
     var PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA = 3;
-
+    var PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER = 4;
     pluginVideoObj.SetPlayerProperty(PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA, myCustomData, myCustomData.length);
-    pluginVideoObj.SetPlayerProperty(4, myCustomData, myCustomData.length);
+    pluginVideoObj.SetPlayerProperty(PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER , myLicenseServer, myLicenseServer.length);
     ```
     ```js
     /* SEF */
-    sef.Execute('InitPlayer', url);
-    sef.Execute('SetPlayerProperty', webapis.avplay.PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
-    sef.Execute('SetPlayerProperty', webapis.avplay.PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER,myLicenseServer,myLicenseServer.length);
+    var PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA = 3;
+    var PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER = 4;
+    sef.Execute('InitPlayer', 'url');
+    sef.Execute('SetPlayerProperty', PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA, myCustomData, myCustomData.length);
+    sef.Execute('SetPlayerProperty', PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER, myLicenseServer, myLicenseServer.length);
     sef.Execute('playbackstart');
     ```
     ```js
@@ -382,14 +384,14 @@ pluginVideoObj.Play('url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
 
     function successCB(webapisVideoObj) {
         webapisVideoObj.init();
-        webapisVideoObj.open("url", {
+        webapisVideoObj.open('url', {
             HEVC : {
                 'customData' : myCustomData, 
                 'licenseURL' : myLicenseServer
             }
         });
         webapisVideoObj.play(successCallback, errorCallback, 0);
-        // 0 : Seconds at which playback has to be started
+        // Seconds at which playback has to be started
     }
     ```
 
