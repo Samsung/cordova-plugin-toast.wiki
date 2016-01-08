@@ -15,6 +15,10 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     /* SEF */
     var sef = document.getElementById("sef");
+    var x = 0;
+    var y = 0;
+    var width = 100;
+    var height = 100;
     sef .Open(“Player”, “1.0”, “Player”);
     sef .Execute('InitPlayer', url);
     sef .Execute("SetDisplayArea", x, y, width, height);
@@ -35,7 +39,8 @@ If you want more information, please refer to [toast.Media](https://github.com/S
         };
         webapisVideoObj.init(options);
         webapisVideoObj.open(url);
-        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, 0);
+        // 0 : Seconds at which playback has to be started
     }
     ```
 
@@ -43,7 +48,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     
     ```js
     var media = toast.Media.getInstance();
-    media.open(url);
+    media.open("url");
 
     var elContainer = media.getContainerElement();
     elContainer.style.position = 'fixed';
@@ -105,15 +110,15 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     /* plugin */
-    pluginVideoObj.JumpForward(number of seconds to be forwarded);
+    pluginVideoObj.JumpForward(10); // number of seconds to be forwarded
     ```
     ```js
     /* SEF */
-    sef.Execute("JumpForward", number of seconds to be forwarded);
+    sef.Execute("JumpForward", 10); // number of seconds to be forwarded
     ```
     ```js
     /* webapis */
-    webapisVideoObj.jumpForward(number of seconds to be forwarded);
+    webapisVideoObj.jumpForward(10); // number of seconds to be forwarded
     ```
 
 * After
@@ -128,15 +133,15 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     /* plugin */
-    pluginVideoObj.JumpBackward(number of seconds to be forwarded);
+    pluginVideoObj.JumpBackward(10); // number of seconds to be forwarded
     ```
     ```js
     /* SEF */
-    sef.Execute("JumpBackward", number of seconds to be forwarded);
+    sef.Execute("JumpBackward", 10); // number of seconds to be forwarded
     ```
     ```js
     /* webapis */
-    webapisVideoObj.jumpBackward(number of seconds to be forwarded);
+    webapisVideoObj.jumpBackward(10); // number of seconds to be forwarded
     ```
 
 * After
@@ -241,7 +246,6 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     mediaIns.open('http://mydomain.com/video.m3u8');
 ```
  
-##### setStreamingProperty
 ##### MediaPluginHLS
 * Before
 
@@ -263,7 +267,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
                 type : 'HLS',
             }
         });
-        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, 0);
+        // 0 : Seconds at which playback has to be started
     }
     ```
 
@@ -275,7 +280,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         STARTBITRATE : "yourStartBitRate",
         SKIPBITRATE : "yourSkipBitRate"
     };
-    var mediaPlugin = new toast.MediaPluginHLS(HLSData); 
+    var mediaPlugin = new toast.MediaPluginHLS(HLSData);
     ```
 
 ##### MediaPluginUHD
@@ -348,7 +353,6 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
     ```
 
-##### setDrm
 ##### MediaPluginPlayReady
 * Before
 
