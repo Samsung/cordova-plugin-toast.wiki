@@ -11,7 +11,7 @@ You can get Toast app by platform as the following.
 
     ```sh
     # Create TOASTApp cordova application using your Legacy project
-    cordova create MyTOASTApp --src=../../MyOrsayApp
+    cordova create MyTOASTApp --src=../../MyLegacyApp
     cd MyTOASTApp 
     npm install ../grunt-cordova-sectv
     cp -rf ../grunt-cordova-sectv/sample/* ./
@@ -42,7 +42,7 @@ First, Include `toast.js` `cordova.js`.
 
 * For conversion to TOAST App from Legacy App, you should remove it which has dependency of Legacy platform.
 * You can convert with reference to the following index of [converting guide](http://www.samsungdforum.com/TizenGuide/tizen61/index.html)(Legacy App to Tizen App).
-* The part of converting Orsay API to Tizen API in the guide will be convert to TOAST API.
+* The part of converting Legacy API to Tizen API in the guide will be convert to TOAST API.
 
     * 3.1 Object Tag and Plugin APIs
     * 3.2 Common API
