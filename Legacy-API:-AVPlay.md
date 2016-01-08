@@ -8,21 +8,25 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     /* plugin */
-    var pluginVideoObj = document.getElementById("pluginPlayer");
-    pluginVideoObj.SetDisplayArea(x, y, width, height);
-    pluginVideoObj.Play(url);
-    ```
-    ```js
-    /* SEF */
-    var sef = document.getElementById("sef");
+    var pluginVideoObj = document.getElementById('pluginPlayer');
     var x = 0;
     var y = 0;
     var width = 100;
     var height = 100;
-    sef .Open(“Player”, “1.0”, “Player”);
+    pluginVideoObj.SetDisplayArea(x, y, width, height);
+    pluginVideoObj.Play('url'); // 
+    ```
+    ```js
+    /* SEF */
+    var sef = document.getElementById('sef');
+    var x = 0;
+    var y = 0;
+    var width = 100;
+    var height = 100;
+    sef .Open('Player', '1.0', 'Player');
     sef .Execute('InitPlayer', url);
-    sef .Execute("SetDisplayArea", x, y, width, height);
-    sef .Execute(StartPlayback, start time);
+    sef .Execute('SetDisplayArea', x, y, width, height);
+    sef .Execute(StartPlayback, 0); // Seconds at which playback has to be started
     ```
     ```js
     /* webapis */
@@ -38,9 +42,9 @@ If you want more information, please refer to [toast.Media](https://github.com/S
             }
         };
         webapisVideoObj.init(options);
-        webapisVideoObj.open(url);
+        webapisVideoObj.open('url');
         webapisVideoObj.play(successCallback, errorCallback, 0);
-        // 0 : Seconds at which playback has to be started
+        // Seconds at which playback has to be started
     }
     ```
 
@@ -48,7 +52,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     
     ```js
     var media = toast.Media.getInstance();
-    media.open("url");
+    media.open('url');
 
     var elContainer = media.getContainerElement();
     elContainer.style.position = 'fixed';
@@ -70,7 +74,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sef.Execute("Stop");
+    sef.Execute('Stop');
     ```
     ```js
     /* webapis */
@@ -92,7 +96,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sef.Execute("Pause");
+    sef.Execute('Pause');
     ```
     ```js
     /* webapis */
@@ -114,7 +118,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sef.Execute("JumpForward", 10); // number of seconds to be forwarded
+    sef.Execute('JumpForward', 10); // number of seconds to be forwarded
     ```
     ```js
     /* webapis */
@@ -137,7 +141,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
     ```js
     /* SEF */
-    sef.Execute("JumpBackward", 10); // number of seconds to be forwarded
+    sef.Execute('JumpBackward', 10); // number of seconds to be forwarded
     ```
     ```js
     /* webapis */
@@ -234,7 +238,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     });
     ```
 
-####Playback special content(setStreaming / setDRM)
+####Playback special content
 toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
 
 
@@ -254,7 +258,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
     ```js
     /* SEF */
-    sef.Execute("InitPlayer", url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS);
+    sef.Execute('InitPlayer', url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS);
     ```
     ```js
     /* webapis */    
@@ -262,13 +266,13 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     function successCB(webapisVideoObj) {
         webapisVideoObj.init();
-        webapisVideoObj.open(url,{
+        webapisVideoObj.open("url", {
             adaptive : {
                 type : 'HLS',
             }
         });
         webapisVideoObj.play(successCallback, errorCallback, 0);
-        // 0 : Seconds at which playback has to be started
+        // Seconds at which playback has to be started
     }
     ```
 
@@ -288,9 +292,9 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     ```js
     /* SEF */
-    sef.Execute('InitPlayer', url);
+    sef.Execute('InitPlayer', 'url');
     sef.Execute('SetUHDResolution', true);
-    sef.Execute(StartPlayback, start time);
+    sef.Execute(StartPlayback, 0); // Seconds at which playback has to be started
     ```
 
     ```js
@@ -299,10 +303,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     function successCB(webapisVideoObj) {
         webapisVideoObj.init();
-        webapisVideoObj.open(url);
+        webapisVideoObj.open('url');
         webapisVideoObj.setUHDResolution(true);
         webapisVideoObj.play(successCallback, errorCallback, 0);
-        // 0 : Seconds at which playback has to be started
+        // Seconds at which playback has to be started
     }
     ```
 
@@ -316,12 +320,12 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 * Before
 
     ```js
-    /* plugin */  
-pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
+    /* plugin */
+pluginVideoObj.Play('url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WV');
     ```
     ```js
     /* SEF */
-    sef.Execute("InitPlayer", "url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WideVine");
+    sef.Execute('InitPlayer', 'url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData|COMPONENT=WV');
     ```
     ```js
     /* webapis */    
@@ -329,13 +333,13 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
 
     function successCB(webapisVideoObj) {
         webapisVideoObj.init();
-        webapisVideoObj.open(url,{
+        webapisVideoObj.open('url', {
             adaptive : {
-                type : 'WideVine',
+                type : 'WV',
             }
         });
         webapisVideoObj.play(successCallback, errorCallback, 0);
-        // 0 : Seconds at which playback has to be started
+        // Seconds at which playback has to be started
     }
     ```
 
@@ -362,14 +366,14 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
     /* plugin */
     var PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA = 3;
 
-    pluginVideoObj.SetPlayerProperty(PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
-    pluginVideoObj.SetPlayerProperty(4,myCustomData,myCustomData.length);
+    pluginVideoObj.SetPlayerProperty(PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA, myCustomData, myCustomData.length);
+    pluginVideoObj.SetPlayerProperty(4, myCustomData, myCustomData.length);
     ```
     ```js
     /* SEF */
     sef.Execute('InitPlayer', url);
-    sef.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
-    sef.Execute('SetPlayerProperty',webapis.avplay.PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER,myLicenseServer,myLicenseServer.length);
+    sef.Execute('SetPlayerProperty', webapis.avplay.PROPERTY_TYPE_PLAY_READY_CUSTOM_DATA,myCustomData,myCustomData.length);
+    sef.Execute('SetPlayerProperty', webapis.avplay.PROPERTY_TYPE_PLAY_READY_LICENSE_SERVER,myLicenseServer,myLicenseServer.length);
     sef.Execute('playbackstart');
     ```
     ```js
@@ -378,7 +382,7 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
 
     function successCB(webapisVideoObj) {
         webapisVideoObj.init();
-        webapisVideoObj.open(url,{
+        webapisVideoObj.open("url", {
             HEVC : {
                 'customData' : myCustomData, 
                 'licenseURL' : myLicenseServer
