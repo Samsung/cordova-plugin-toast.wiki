@@ -6,14 +6,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
-    webapis.avplay.open(url);
+    webapis.avplay.open('url');
     ```
 
 * After
     
     ```js
     var media = toast.Media.getInstance();
-    media.open(url);
+    media.open('url');
     ```
 
 ####play
