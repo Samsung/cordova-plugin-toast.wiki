@@ -17,7 +17,7 @@
 * [Tizen API: IME](/Samsung/cordova-plugin-toast/wiki/Tizen API: IME)
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
-**Converting Orsay to Toast**
+**Converting Legacy to Toast**
 * Under construction
 
 **API Reference**
