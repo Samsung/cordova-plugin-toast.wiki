@@ -1,4 +1,4 @@
-For converting TVInfo API of orsay to TOAST API, please refer to the followings.
+For converting TVInfo API of Legacy to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.drminfo](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 
