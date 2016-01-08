@@ -254,7 +254,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 * Before
 
     ```js
-    /* plugin */    pluginVideoObj.Play('url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS');
+    /* plugin */
+    pluginVideoObj.Play('url|BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate|COMPONENT=HLS');
     ```
     ```js
     /* SEF */
