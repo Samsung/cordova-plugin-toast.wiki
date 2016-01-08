@@ -1,4 +1,4 @@
-For converting AVPlay API of tizen to TOAST API, please refer to the followings.
+For converting AVPlay API of Legacy to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.Media](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md) and [toast.MediaPlugin](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
 
