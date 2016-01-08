@@ -1,4 +1,4 @@
-For converting IME of tizen to TOAST API, please refer to the followings.
+For converting IME of Legacy to TOAST API, please refer to the followings.
 
 * Before
     ```js
