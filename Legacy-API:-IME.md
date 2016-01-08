@@ -17,20 +17,20 @@ For converting IME of Legacy to TOAST API, please refer to the followings.
     }
 
     var imeBox = new IMEShell_Common();
-    imeBox.inputboxID = "searchText1";
-    imeBox.inputTitle = "Common Input Title1";
+    imeBox.inputboxID = 'searchText1';
+    imeBox.inputTitle = 'Common Input Title1';
     imeBox.onCompleteFunc = onCompleteText;
     imeBox.onKeyPressFunc = onKeyCallback;
     imeBox.context = this;
     imeBox.setBlockSpace(true);
 
-    document.getElementById("searchText").focus(); // "serchText" : id of input tag
+    document.getElementById('searchText').focus(); // 'serchText' : id of input tag
     imeBox.onShow();
     ```
 * After
 
     ```js
-    imeEle = document.getElementById(id of input tag);
+    imeEle = document.getElementById('searchText'); // 'serchText' : id of input tag
 
     imeEle.addEventListener('submit', function (e) {
         console.log("The DONE button of IME is pushed");
