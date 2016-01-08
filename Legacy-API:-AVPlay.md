@@ -301,7 +301,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         webapisVideoObj.init();
         webapisVideoObj.open(url);
         webapisVideoObj.setUHDResolution(true);
-        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, 0);
+        // 0 : Seconds at which playback has to be started
     }
     ```
 
@@ -333,7 +334,8 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
                 type : 'WideVine',
             }
         });
-        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, 0);
+        // 0 : Seconds at which playback has to be started
     }
     ```
 
@@ -382,7 +384,8 @@ pluginVideoObj.Play("url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
                 'licenseURL' : myLicenseServer
             }
         });
-        webapisVideoObj.play(successCallback, errorCallback, Seconds at which playback has to be started);
+        webapisVideoObj.play(successCallback, errorCallback, 0);
+        // 0 : Seconds at which playback has to be started
     }
     ```
 
