@@ -36,3 +36,41 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
         console.log('Error: ' + err.message);
     });
     ```
+
+####getSupportedKeys
+* Before
+
+    ```js
+    /* not supported */
+    ```
+
+* After
+    
+    ```js
+    var i, keyCode = {};
+    toast.inputdevice.getSupportedKeys(function (supportedKeys) {
+        console.log("Success");
+        for(i = 0; i < supportedKeys.length; i++) {
+            console.log(supportedKeys[i].name + "  " + supportedKeys[i].code);
+        }
+    }, function(err){
+        console.log("Error : " + err.message);
+    });
+    ```
+
+####getKey
+* Before
+
+    ```js
+    /* Not supported */
+    ```
+
+* After
+    
+    ```js
+    toast.inputdevice.getKey("ColorF0Red", function (key) {
+        console.log("RED button code: " + key.code);
+    }, function(err){
+        console.log("Error : " + err.message);
+    });
+    ```
