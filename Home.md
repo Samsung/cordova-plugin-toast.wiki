@@ -15,7 +15,7 @@
 * [Tizen API: IME](/Samsung/cordova-plugin-toast/wiki/Tizen API: IME)
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
-**Converting Orsay to Toast**
+**Converting Legacy to Toast**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Legacy (A.K.A. Orsay))
 * [Legacy API: AVPlay](/Samsung/cordova-plugin-toast/wiki/Legacy API: AVPlay)
 * [Legacy API: TVInfo](/Samsung/cordova-plugin-toast/wiki/Legacy API: TVInfo)
