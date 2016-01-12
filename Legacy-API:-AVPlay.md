@@ -14,7 +14,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     var width = 100;
     var height = 100;
     pluginVideoObj.SetDisplayArea(top, left, width, height);
-    pluginVideoObj.Play('url'); // 
+    pluginVideoObj.Play('url');
     ```
     ```js
     /* SEF */
