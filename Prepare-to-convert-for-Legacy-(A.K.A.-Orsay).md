@@ -41,7 +41,7 @@ First, Include `toast.js` `cordova.js`.
     ```
 
 * For conversion to TOAST App from Legacy App, you should remove it which has dependency of Legacy platform.
-* You can convert with reference to the following index of [converting guide](http://www.samsungdforum.com/guide_static/tizenguide/_downloads/Tizen_AppConverting_Guide_1_10.pdf)(Legacy App to Tizen App).
+* You can convert with reference to the following index of [Converting Guide](http://www.samsungdforum.com/guide_static/tizenguide/_downloads/Tizen_AppConverting_Guide_1_10.pdf)(Legacy App to Tizen App).
 * The part of converting Legacy API to Tizen API in the guide will be convert to TOAST API.
 
     * 3.1 Object Tag and Plugin APIs
