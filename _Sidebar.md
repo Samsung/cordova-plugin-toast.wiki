@@ -18,7 +18,16 @@
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **Converting Legacy to Toast**
-* Under construction
+* [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Legacy)
+* [Legacy API: AVPlay](/Samsung/cordova-plugin-toast/wiki/Legacy API: AVPlay)
+* [Legacy API: DrmInfo](/Samsung/cordova-plugin-toast/wiki/Legacy API: TVInfo)
+* [Legacy API: Application](/Samsung/cordova-plugin-toast/wiki/Legacy API: Common)
+* [Legacy API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/Legacy API: InputDevice)
+* [Legacy API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/Legacy API: AudioControl)
+* [Legacy API: TVWindow](/Samsung/cordova-plugin-toast/wiki/Legacy API: TVWindow)
+* [Legacy API: TVChannel](/Samsung/cordova-plugin-toast/wiki/Legacy API: TVChannel)
+* [Legacy API: IME](/Samsung/cordova-plugin-toast/wiki/Legacy API: IME)
+* [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **API Reference**
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
