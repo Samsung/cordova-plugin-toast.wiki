@@ -57,8 +57,8 @@ First, TOAST needs the followings. Please install these.
     ```js
     "cordova-platforms" : {
         ...
-        "cordova-sectv-orsay"         : "../cordova-sectv-orsay",
-        "cordova-sectv-tizen"         : "../cordova-sectv-tizen"
+    "cordova-sectv-orsay"   : "../cordova-sectv-orsay",
+    "cordova-sectv-tizen"   : "../cordova-sectv-tizen"
     }
     ```
 
