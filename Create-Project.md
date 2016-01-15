@@ -73,10 +73,14 @@
 <!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
 -->
+
+<!-- Please add below codes to body tag (not head tag) -->
+    <body>
     ...
     <script type="text/javascript" src="cordova.js"></script>
 
     <!-- Add toast.js to use toast api -->
     <script type="text/javascript" src="toast.js"></script>
     ...
+    </body>
     ```
