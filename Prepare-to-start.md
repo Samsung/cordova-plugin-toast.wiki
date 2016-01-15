@@ -54,13 +54,13 @@ First, TOAST needs the followings. Please install these.
 
 * In `cordova-js/package.json`, please add these to cordova platforms.
 
-    ```js
-    "cordova-platforms" : {
+  ```js
+  "cordova-platforms" : {
         ...
     "cordova-sectv-orsay"   : "../cordova-sectv-orsay",
     "cordova-sectv-tizen"   : "../cordova-sectv-tizen"
-    }
-    ```
+  }
+  ```
 
 ## Compile
 
