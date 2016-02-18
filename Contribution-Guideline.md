@@ -22,6 +22,15 @@ Before you make a PR:
 When you make a PR:
 * Reference the issue you made for explaining your idea.
 
+## Commit Message
+When you leave commit message:
+The most important thing is simple but needs to contain primary summary what you did.
+And It is also recommended to start with capitalized verb the subject line.
+For example:
+  - Remove deprecated methods
+Instead of:
+  - methods are removed
+
 ## Coding Style
 Basically, every code submission should pass the [JSHint](http://jshint.com/) and [JSCS](http://jscs.info/) rules that is defined at `.jshintrc` and `.jscsrc` which is located at root of each projects. You can test it by using running below command on your project's root.
 
