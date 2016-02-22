@@ -21,7 +21,7 @@
     $ cd TestApp
 
     # Beware of hidden file
-    $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    $ cp -rf ../grunt-cordova-sectv/sample/. ./
     $ npm install ../grunt-cordova-sectv
     # Grunt task for build and package
 
@@ -48,7 +48,7 @@
     $ cd tmplApp
 
     # Beware of hidden file
-    $ cp -rf ../grunt-cordova-sectv/sample/* ./
+    $ cp -rf ../grunt-cordova-sectv/sample/. ./
     $ npm install ../grunt-cordova-sectv
     # Grunt task for build and package
 
