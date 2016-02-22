@@ -33,7 +33,7 @@ First, TOAST needs the followings. Please install these.
     ```
 
 ## Configuration
-* Please `npm install` dependency modules in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
+* Please `npm install` to install dependencies in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
 
     ```sh
     $ npm install
@@ -52,7 +52,7 @@ First, TOAST needs the followings. Please install these.
         },
     ```
 
-* In `cordova-js/package.json`, please add these to cordova platforms.
+* In `cordova-js/package.json`, please add the platforms to `cordova-platforms` like below.
 
   ```js
   "cordova-platforms" : {
