@@ -295,7 +295,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     /* SEF */
     sef.Execute('InitPlayer', 'url');
     sef.Execute('SetUHDResolution', true);
-    sef.Execute(StartPlayback, 0); // Seconds at which playback has to be started
+    sef.Execute('StartPlayback', 0); // Seconds at which playback has to be started
     ```
 
     ```js
