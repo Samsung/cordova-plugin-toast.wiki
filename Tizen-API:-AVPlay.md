@@ -56,19 +56,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.pause();
     ```
 
-####appcommon.setScreenSaver
-* Before
-
-    ```js
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
-    ```
-
-* After
-    
-    ```text
-    You don't have to anything. TOAST automatically operates.
-    ```
-
 ####jumpForward
 * Before
 
@@ -258,4 +245,17 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     var mediaPlugin = new toast.MediaPluginPlayReady(playReadyData); 
     ```
 
+####*appcommon.setScreenSaver
+* Before
 
+    ```js
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
+
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
+    ```
+
+* After
+    
+    ```text
+    You don't have to anything. TOAST automatically operates.
+    ```
