@@ -155,6 +155,19 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     });
     ```
 
+####appcommon.setScreenSaver
+* Before
+
+    ```js
+    webapis.appcommon.setScreenSaver(SCREEN_SAVER_OFF, function() {}, function() {});
+    ```
+
+* After
+    
+    ```text
+    You don't have to anything. toast automatically operates.
+    ```
+
 ####Playback special content(setStreaming / setDRM)
 toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
 
