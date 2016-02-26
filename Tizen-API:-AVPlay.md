@@ -165,7 +165,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * After
     
     ```text
-    You don't have to anything. toast automatically operates.
+    You don't have to anything. TOAST automatically operates.
     ```
 
 ####Playback special content(setStreaming / setDRM)
