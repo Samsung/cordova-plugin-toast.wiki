@@ -40,32 +40,6 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
-* How to Test with TestRunner
-* You can test on each platforms with Test Runner cordova application which is located at 'cordova-test-runner' directory of this project.
-* Please refer to below for running the tests: (Assuming that the [grunt-cordova-sectv](http://github.com/Samsung/grunt-cordova-sectv) project is cloned at the same level with this project)
-
-    ```sh
-    $ cordova create TestRunner --src=cordova-plugin-toast/cordova-test-runner
-    $ cd TestRunner
-    $ npm install ../grunt-cordova-sectv
-    $ cp -rf ../grunt-cordova-sectv/sample/. ./
-    $ npm install
-    $ cordova platform add browser
-    $ cordova plugin add ../cordova-plugin-toast
-    
-    # Test on browser platform
-    $ cordova build browser
-    $ cordova emulate browser
-    
-    # Test on sectv-orsay platform
-    $ grunt sectv-prepare:sectv-orsay sectv-build:sectv-orsay
-    # Run the application on target by using SDK
-    
-    # Test on sectv-tizen platform
-    $ grunt sectv-prepare:sectv-tizen sectv-build:sectv-tizen
-    # Run the application on target by using SDK
-    ```
-
 * create project with template (ex. [media sample](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample) in cordova-plugin-toast)
 
     ```sh
