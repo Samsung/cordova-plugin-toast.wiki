@@ -22,14 +22,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     webapis.avplay.prepare()
     webapis.avplay.play();
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
+    webapis.appcommon.setScreenSaver(0, function() {}, function() {});
     ```
 
 * After
     
     ```js
     media.play();
-    //You don't have to call setScreenAver Method. TOAST automatically operates.
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####stop
@@ -37,13 +37,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.stop();
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
+    webapis.appcommon.setScreenSaver(1, function() {}, function() {});
     ```
 
 * After
     
     ```js
     media.stop();
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####pause
@@ -51,13 +52,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.pause();
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
+    webapis.appcommon.setScreenSaver(1, function() {}, function() {});
     ```
 
 * After
     
     ```js
     media.pause();
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####jumpForward
