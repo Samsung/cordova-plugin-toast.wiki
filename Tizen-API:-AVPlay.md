@@ -73,7 +73,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     
     ```js
     var curPos = media.getCurrentPosition();
-    media.seekTo(curPos + 10000);   //The position to seek in milliseconds
+    media.seekTo(curPos + 10000); //The position to seek in milliseconds
     ```
 
 ####jumpBackward
