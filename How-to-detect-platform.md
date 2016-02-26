@@ -17,11 +17,11 @@ When you need to realize by platform, You can use the following.
 
                 // Multi-App
                 window.onPause = function (event) {
-                    console.log("Event type = " + event.type);  // deliver to "onPause"
+                    console.log('Event type = ' + event.type);  // deliver to 'onPause'
                 };
                 window.onResume = function(event) {
-                    console.log("Event type = " + event.type); // deliver to "onResume"
-                    console.log("Parameter = " + event.data);  // deliver to same form as window.location.search
+                    console.log('Event type = ' + event.type); // deliver to 'onResume'
+                    console.log('Parameter = ' + event.data);  // deliver to same form as window.location.search
                 };
                 break;
             case 'sectv-tizen':
@@ -30,7 +30,7 @@ When you need to realize by platform, You can use the following.
                 };
 
                 // Multi-App
-                document.addEventListener("visibilitychange", function() {
+                document.addEventListener('visibilitychange', function() {
                     if(document.hidden) {
                         webapis.avplay.suspend();
                     }
@@ -46,7 +46,7 @@ When you need to realize by platform, You can use the following.
 * Include the new file in index.html.
 
     ```js
-    <script src="test.js"></script>
+    <script src='test.js'></script>
     ```
 * Use the API.
 
