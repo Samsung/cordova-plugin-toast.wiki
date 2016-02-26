@@ -63,6 +63,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     document.body.appendChild(elContainer);
 
     media.play();
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####stop
@@ -85,6 +86,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     
     ```js
     media.stop();
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####pause
@@ -107,6 +109,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     
     ```js
     media.pause();
+    //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
 ####jumpForward
