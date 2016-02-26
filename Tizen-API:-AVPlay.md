@@ -219,11 +219,11 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```js
     var wideVineData = {
         DEVICE_ID : 'yourDeviceId', 
-        DEVICET_TYPE_ID : 'yourDeviceTypeId', // ex) '60'
+        DEVICET_TYPE_ID : 'yourDeviceTypeId', //ex) '60'
         STREAM_ID : 'yourStreamId',
         DRM_URL : 'http://yourDrmUrl.com',
-        I_SEEK : 'yourI\_SEEK', // ex) 'TIME'
-        CUR_TIME : 'yourCurTime', // ex) 'PTS'
+        I_SEEK : 'yourI\_SEEK', //ex) 'TIME'
+        CUR_TIME : 'yourCurTime', //ex) 'PTS'
         PORTAL : 'yourPortal',
         USER_DATA : 'yourUserData',
     };
