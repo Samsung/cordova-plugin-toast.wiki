@@ -26,7 +26,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     sef.Open('Player', '1.0', 'Player');
     sef.Execute('InitPlayer', url);
     sef.Execute('SetDisplayArea', top, left, width, height);
-    sef.Execute(StartPlayback, 0); // Seconds at which playback has to be started
+    sef.Execute('StartPlayback', 0); // Seconds at which playback has to be started
     ```
     ```js
     /* webapis */
