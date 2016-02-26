@@ -22,12 +22,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     webapis.avplay.prepare()
     webapis.avplay.play();
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
     ```
 
 * After
     
     ```js
     media.play();
+    //You don't have to call setScreenAver Method. TOAST automatically operates.
     ```
 
 ####stop
@@ -35,6 +37,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.stop();
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
     ```
 
 * After
@@ -48,6 +51,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.pause();
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
     ```
 
 * After
@@ -243,19 +247,4 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         CustomData  : 'myCustomData'
     };
     var mediaPlugin = new toast.MediaPluginPlayReady(playReadyData); 
-    ```
-
-####*appcommon.setScreenSaver
-* Before
-
-    ```js
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
-
-    webapis.appcommon.setScreenSaver("SCREEN_SAVER_ON", function() {}, function() {});
-    ```
-
-* After
-    
-    ```text
-    You don't have to anything. TOAST automatically operates.
     ```
