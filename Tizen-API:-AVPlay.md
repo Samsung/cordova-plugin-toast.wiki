@@ -147,7 +147,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
                 case 'BUFFERINGPROGRESS':
                     console.log('Media buffering in progress: ' + evt.data.bufferingPercentage + '%');
                     if(evt.data.bufferingPercentage >= 100) {
-                        console.log("Buffering completed");
+                        console.log('Buffering completed');
                     }
                     break;
                  case 'ENDED':
