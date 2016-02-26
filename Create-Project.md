@@ -40,7 +40,7 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
-# How to Test with TestRunner
+* How to Test with TestRunner
 * You can test on each platforms with Test Runner cordova application which is located at 'cordova-test-runner' directory of this project.
 * Please refer to below for running the tests: (Assuming that the [grunt-cordova-sectv](http://github.com/Samsung/grunt-cordova-sectv) project is cloned at the same level with this project)
 
