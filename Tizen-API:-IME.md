@@ -6,7 +6,7 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     IME.focus();
     imeReady(); //imeShell ready callback function
 
-    IME.addEventListener("keydown", function (e) {
+    IME.addEventListener('keydown', function (e) {
         if(e.keyCode == 65376){
             // when you press the Done button in OSK
             EnterCallback();
@@ -25,18 +25,18 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     imeEle = document.getElementById('searchText'); // 'serchText' : id of input tag
 
     imeEle.addEventListener('submit', function (e) {
-        console.log("The DONE button of IME is pushed");
+        console.log('The DONE button of IME is pushed');
     });
 
     imeEle.addEventListener('cancel', function (e) {
-        console.log("The CANCEL button of IME is pushed");
+        console.log('The CANCEL button of IME is pushed');
     });
 
     imeEle.addEventListener('blur', function (e) {
-        console.log("The INPUT element loses focus");
+        console.log('The INPUT element loses focus');
 
         if(imeEle.getAttribute('data-ime-show') == 'false') {
-            console.log("The IME is closed");
+            console.log('The IME is closed');
         }
 
     });
