@@ -56,6 +56,19 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.pause();
     ```
 
+####appcommon.setScreenSaver
+* Before
+
+    ```js
+    webapis.appcommon.setScreenSaver("SCREEN_SAVER_OFF", function() {}, function() {});
+    ```
+
+* After
+    
+    ```text
+    You don't have to anything. TOAST automatically operates.
+    ```
+
 ####jumpForward
 * Before
 
@@ -153,19 +166,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
             console.error("MediaError occured: " + JSON.stringify(err));
         }
     });
-    ```
-
-####appcommon.setScreenSaver
-* Before
-
-    ```js
-    webapis.appcommon.setScreenSaver(SCREEN_SAVER_OFF, function() {}, function() {});
-    ```
-
-* After
-    
-    ```text
-    You don't have to anything. TOAST automatically operates.
     ```
 
 ####Playback special content(setStreaming / setDRM)
