@@ -22,7 +22,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```js
     webapis.avplay.prepare()
     webapis.avplay.play();
-    webapis.appcommon.setScreenSaver(0, function() {}, function() {});
+    webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF, function() {}, function() {});
     ```
 
 * After
@@ -37,7 +37,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.stop();
-    webapis.appcommon.setScreenSaver(1, function() {}, function() {});
+    webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_ON, function() {}, function() {});
     ```
 
 * After
@@ -52,7 +52,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     ```js
     webapis.avplay.pause();
-    webapis.appcommon.setScreenSaver(1, function() {}, function() {});
+    webapis.appcommon.setScreenSaver(webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_ON, function() {}, function() {});
     ```
 
 * After
