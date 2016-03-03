@@ -61,7 +61,7 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 * Before
 
     ```js
-    var key = tizen.tvinputdevice.getKey();
+    var key = tizen.tvinputdevice.getKey('ColorF0Red');
     ```
 
 * After
