@@ -233,6 +233,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
     ```
 ##### setDrm
+##### privilege
+`<tizen:privilege name="http://developer.samsung.com/privilege/drmplay"/>`
 ##### MediaPluginPlayReady
 * Before
 
