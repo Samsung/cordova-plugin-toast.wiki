@@ -40,7 +40,7 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 * Before
 
     ```js
-    /* not supported */
+    var supportedKeys = tizen.tvinputdevice.getSupportedKeys();
     ```
 
 * After
@@ -61,7 +61,7 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 * Before
 
     ```js
-    /* Not supported */
+    var key =tizen.tvinputdevice.getKey();
     ```
 
 * After
