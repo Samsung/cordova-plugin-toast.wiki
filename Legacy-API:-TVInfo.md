@@ -7,18 +7,18 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 
     ```js
     /* SEF */
-    var result = sef.Execute('GetESN', args[0]);
+    var result = sef.Execute('GetESN', 'YourServiceName');
     ```
 
     ```js
     /* webapis */
-    var result = webapis.tv.info.getESN('Samsung');
+    var result = webapis.tv.info.getESN('YourServiceName');
     ```
 
 * After
 
     ```js
-    toast.drminfo.getEsn('YourComponentName', function(value) {
+    toast.drminfo.getEsn('YourServiceName', function(value) {
         // YourComponentName : Name of component what you want to get Esn data.
         // value : Esn data of given component name
         console.log('Success: ' + value);
