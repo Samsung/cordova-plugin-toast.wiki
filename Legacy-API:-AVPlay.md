@@ -35,10 +35,10 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     function successCB(webapisVideoObj) {
         var options = {
             displayRect: { // SRect instance [init()]
-                top: 100,
-                left : 100,
-                width : 200,
-                height : 200
+                top: 0,
+                left : 0,
+                width : 100,
+                height : 100
             }
         };
         webapisVideoObj.init(options);
@@ -58,8 +58,8 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     elContainer.style.position = 'fixed';
     elContainer.style.left = 0;
     elContainer.style.top = 0;
-    elContainer.style.width = window.innerWidth;
-    elContainer.style.height = window.innerHeight;
+    elContainer.style.width = 100;
+    elContainer.style.height = 100;
     document.body.appendChild(elContainer);
 
     media.play();
