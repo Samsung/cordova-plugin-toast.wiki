@@ -12,7 +12,7 @@ When you need to realize by platform, You can use the following.
                 var SEF = cordova.require('cordova-plugin-toast.SEF');
                 var sefNetwork = SEF.get('Network');
                 window.getMACAddr = function () {
-                    return sefNetwork.Execute('GetMACAddress');
+                    return sefNetwork.Execute('GetMAC');
                 };
 
                 // Multi-App
