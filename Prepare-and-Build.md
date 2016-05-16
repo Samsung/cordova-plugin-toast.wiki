@@ -40,33 +40,26 @@
         ```./
         C:\tizen-sdk\tools\ide\bin
         ```
-    - In the cordova project's root/Gruntfile.js:
+    - Modify Gruntfile.js
 
         ```js
         // Fill out your 'filePath' and 'profileName'
         'sectv-tizen': {
-            filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
-            profileName: 'myprofile',
+            filePath: '/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
+            profileName: '<yourprofileName>',
             www: 'platforms/sectv-tizen/www',
             dest: 'platforms/sectv-tizen/build'
         }
         ```
-    - filePath
-        - In the SDK workspace:
+    - Refer profileName in your SDK IDE
+        - window > Preferences > Tizen SDK > Security Profiles
+    - For more details
+        - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
 
-        ```./
-        <yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml
-        ```
-    - profileName
-        - In the SDK:  
-            - window > Preferences > Tizen SDK > Security Profiles
-            - `profileName`: Activated Profile name
-        - If you couldn't find `profiles.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
     ```sh
     # Test on sectv-tizen platform
     $ grunt sectv-build:sectv-tizen
     # Run the application on target by using SDK
     ```
 
-* For more details, please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
 * For more details, please refer the [README.md](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md)
