@@ -35,7 +35,7 @@
     # Run the application on target by using SDK
     ```
 * sectv-tizen
-    Packaging for `sectv-tizen`
+    - Packaging for `sectv-tizen`
         - Set the path of environment variables
 
             ```./
