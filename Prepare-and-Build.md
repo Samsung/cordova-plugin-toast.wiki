@@ -35,35 +35,33 @@
     # Run the application on target by using SDK
     ```
 * sectv-tizen
-    - Packaging for `sectv-tizen`
-        - Set the path of environment variables
+    - Set the path of environment variables
 
-            ```./
-            C:\tizen-sdk\tools\ide\bin
-            ```
-        - In the cordova project's root/Gruntfile.js:
+        ```./
+        C:\tizen-sdk\tools\ide\bin
+        ```
+    - In the cordova project's root/Gruntfile.js:
 
-            ```js
-            // Fill out your 'filePath' and 'profileName'
-            'sectv-tizen': {
-                filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
-                profileName: 'myprofile',
-                www: 'platforms/sectv-tizen/www',
-                dest: 'platforms/sectv-tizen/build'
-            }
-            ```
-        - filePath
-            - In the SDK workspace:
+        ```js
+        // Fill out your 'filePath' and 'profileName'
+        'sectv-tizen': {
+            filePath: '/home/TizenSDK/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
+            profileName: 'myprofile',
+            www: 'platforms/sectv-tizen/www',
+            dest: 'platforms/sectv-tizen/build'
+        }
+        ```
+    - filePath
+        - In the SDK workspace:
 
-            ```./
-            <yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml
-            ```
-        - profileName
-            - In the SDK:  
-                - window > Preferences > Tizen SDK > Security Profiles
-                - `profileName`: Activated Profile name
-            - If you couldn't find `profiles.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
-
+        ```./
+        <yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml
+        ```
+    - profileName
+        - In the SDK:  
+            - window > Preferences > Tizen SDK > Security Profiles
+            - `profileName`: Activated Profile name
+        - If you couldn't find `profiles.xml`, please refer [How to share Author Certificate](http://www.samsungdforum.com/TizenGuide/?FolderName=tizen3531&FileName=index.html)
     ```sh
     # Test on sectv-tizen platform
     $ grunt sectv-build:sectv-tizen
