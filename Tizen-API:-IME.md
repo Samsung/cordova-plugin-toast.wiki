@@ -22,7 +22,7 @@ For converting IME of tizen to TOAST API, please refer to the followings.
 * After
 
     ```js
-    imeEle = document.getElementById('searchText'); // 'serchText' : id of input tag
+    imeEle = document.getElementById('searchText'); // 'searchText' : id of input tag
 
     imeEle.addEventListener('submit', function (e) {
         console.log('The DONE button of IME is pushed');
