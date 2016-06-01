@@ -24,13 +24,13 @@ For converting IME of Legacy to TOAST API, please refer to the followings.
     imeBox.context = this;
     imeBox.setBlockSpace(true);
 
-    document.getElementById('searchText').focus(); // 'serchText' : id of input tag
+    document.getElementById('searchText').focus(); // 'searchText' : id of input tag
     imeBox.onShow();
     ```
 * After
 
     ```js
-    imeEle = document.getElementById('searchText'); // 'serchText' : id of input tag
+    imeEle = document.getElementById('searchText'); // 'searchText' : id of input tag
 
     imeEle.addEventListener('submit', function (e) {
         console.log("The DONE button of IME is pushed");
