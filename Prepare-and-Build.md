@@ -60,7 +60,7 @@
     - Refer profileName in your SDK IDE
         - window > Preferences > Tizen SDK > Security Profiles
     - For more details
-        - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
+        - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-build-package-the-application-by-platforms)
 
     ```sh
     # Test on sectv-tizen platform
@@ -74,7 +74,7 @@
         C:\webOS_TV_SDK\CLI
         ```
     - For more details
-        - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
+        - please refer the [webos package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-build-package-the-application-by-platforms)
     ```sh
     # Test on tv-webos platform
     $ grunt sectv-build:tv-webos
