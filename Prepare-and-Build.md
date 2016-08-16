@@ -2,6 +2,7 @@
 * browser
 * sectv-orsay
 * sectv-tizen
+* tv-webos
 
 ## How to prepare
 * browser
@@ -18,6 +19,11 @@
 
     ```sh
     $ grunt sectv-prepare:sectv-tizen
+    ```
+* tv-webos
+
+    ```sh
+    $ grunt sectv-prepare:tv-webos
     ```
 
 ## How to build and package
@@ -59,6 +65,17 @@
     ```sh
     # Test on sectv-tizen platform
     $ grunt sectv-build:sectv-tizen
+    # Run the application on target by using SDK
+    ```
+* tv-webos
+    - Set the path of environment variables
+
+        ```./
+        C:\webOS_TV_SDK\CLI
+        ```
+    ```sh
+    # Test on tv-webos platform
+    $ grunt sectv-build:tv-webos
     # Run the application on target by using SDK
     ```
 
