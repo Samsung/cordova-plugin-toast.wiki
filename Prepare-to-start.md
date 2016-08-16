@@ -7,6 +7,7 @@ First, TOAST needs the followings. Please install these.
 * [git](https://git-scm.com/)
 * [Chrome Browser](https://www.google.co.kr/chrome/browser/desktop/)
 * [Samsung Tizen SDK](http://www.samsungdforum.com/) (It is only for Tizen packaging, please refer to [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md), [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
+* [LG Webos SDK](http://developer.lge.com/webOSTV/) (It is only for Webos packaging, please refer to [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md), [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
 * npm modules: cordova, grunt
 
     ```sh
