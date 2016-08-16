@@ -61,7 +61,7 @@ First, TOAST needs the followings. Please install these.
         ...
     "cordova-sectv-orsay"   : "../cordova-sectv-orsay",
     "cordova-sectv-tizen"   : "../cordova-sectv-tizen",
-    "cordova-tv-webos"   : "../cordova-tv-webos"
+    "cordova-tv-webos"      : "../cordova-tv-webos"
   }
   ```
 
