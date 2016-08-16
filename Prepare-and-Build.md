@@ -73,6 +73,8 @@
         ```./
         C:\webOS_TV_SDK\CLI
         ```
+    - For more details
+        - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-package-the-application-by-platforms)
     ```sh
     # Test on tv-webos platform
     $ grunt sectv-build:tv-webos
