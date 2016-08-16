@@ -29,11 +29,12 @@ First, TOAST needs the followings. Please install these.
     $ git clone https://github.com/Samsung/cordova-plugin-toast.git
     $ git clone https://github.com/Samsung/cordova-sectv-orsay.git
     $ git clone https://github.com/Samsung/cordova-sectv-tizen.git
+    $ git clone https://github.com/Samsung/cordova-tv-webos.git
     $ git clone https://github.com/Samsung/grunt-cordova-sectv.git
     ```
 
 ## Configuration
-* Please `npm install` to install dependencies in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `grunt-cordova-sectv`.
+* Please `npm install` to install dependencies in `cordova-js`, `cordova-plugin-toast`, `cordova-sectv-orsay`, `cordova-sectv-tizen`, `cordova-tv-webos`, `grunt-cordova-sectv`.
 
     ```sh
     $ npm install
@@ -48,7 +49,8 @@ First, TOAST needs the followings. Please install these.
         compile: {
             ...
             "sectv-orsay": {},
-            "sectv-tizen": {}
+            "sectv-tizen": {},
+            "tv-webos": {}
         },
     ```
 
@@ -58,7 +60,8 @@ First, TOAST needs the followings. Please install these.
   "cordova-platforms" : {
         ...
     "cordova-sectv-orsay"   : "../cordova-sectv-orsay",
-    "cordova-sectv-tizen"   : "../cordova-sectv-tizen"
+    "cordova-sectv-tizen"   : "../cordova-sectv-tizen",
+    "cordova-tv-webos"   : "../cordova-tv-webos"
   }
   ```
 
@@ -67,11 +70,11 @@ First, TOAST needs the followings. Please install these.
 * In `cordova-js`, please `grunt compile` for packaging.
 
     ```sh
-    $ grunt compile:sectv-orsay compile:sectv-tizen
+    $ grunt compile:sectv-orsay compile:sectv-tizen compile:tv-webos
     ```
 
 * In `cordova-plugin-toast`, please `grunt compile` for packaging.
 
     ```sh
-    $ grunt compile:sectv-orsay compile:sectv-tizen
+    $ grunt compile:sectv-orsay compile:sectv-tizen compile:tv-webos
     ```
