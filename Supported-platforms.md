@@ -56,7 +56,7 @@
   <tr align="center"><td>syncVideoRect</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td>resetPlugin</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td>attachPlugin</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
-  <tr align="center"><td rowspan="2">toast.MediaPlugin</td><td>setOption</td><td>X</td><td>X</td><td>O</td><td>X</td><td>O</td><td>X</td><td>O</td><td>MPEG-DASH is not recommended on webOS.<br>Smooth Streaming is not recommended on webOS.<br>Please refer to the following URL for detail.<br>Orsay / Tizen : https://www.samsungdforum.com/Tizen/Spec#2016TVSpec<br>WebOS : http://developer.lge.com/webOSTV/discover/specifications/webos-tv-platform/supported-media-formats/
+  <tr align="center"><td rowspan="2">toast.MediaPlugin</td><td>setOption</td><td>X</td><td>X</td><td>O</td><td>X</td><td>O</td><td>X</td><td>O</td><td>MPEG-DASH is not recommended on webOS.<br>Smooth Streaming is not recommended on webOS.<br>Please refer to the following URL for detail.<br>[Orsay / Tizen](https://www.samsungdforum.com/Tizen/Spec#2016TVSpec)<br>[WebOS](http://developer.lge.com/webOSTV/discover/specifications/webos-tv-platform/supported-media-formats/)
 </td></tr>
   <tr align="center"><td>unsetOption</td><td>X</td><td>X</td><td>O</td><td>X</td><td>O</td><td>X</td><td>O</td><td></td></tr>
   <tr align="center"><td rowspan="2">toast.drminfo</td><td>getEsn</td><td>O</td><td>X</td><td>O</td><td>O</td><td>O</td><td>X</td><td>X</td><td></td></tr>
