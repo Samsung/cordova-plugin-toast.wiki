@@ -49,9 +49,9 @@
     - Modify Gruntfile.js
 
         ```js
-        // Fill out your 'filePath' and 'profileName'
+        // Fill out your 'profilePath' and 'profileName'
         'sectv-tizen': {
-            filePath: '/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
+            profilePath: '/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml',
             profileName: '<yourprofileName>',
             www: 'platforms/sectv-tizen/www',
             dest: 'platforms/sectv-tizen/build'
