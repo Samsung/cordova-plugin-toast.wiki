@@ -39,6 +39,9 @@
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 * [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
+**Supported platforms**
+* [Supported platforms](/Samsung/cordova-plugin-toast/wiki/Supported-platforms)
+
 **Sample App**
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
 * [DRMMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
