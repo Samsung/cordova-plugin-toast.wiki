@@ -2,7 +2,7 @@
 
 <table>
   <tr align="center">
-    <td rowspan="2"">Module Name</td>
+    <td rowspan="2">Module Name</td>
     <td rowspan="2">Method Name</td>
     <td rowspan="2">Browser</td>
     <td colspan="2">Legacy Samsung Smart TV</td>
