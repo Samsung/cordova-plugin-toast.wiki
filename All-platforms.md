@@ -17,7 +17,7 @@
   <tr align="center"><td>getRequestedAppInfo</td><td>X</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td rowspan="4">toast.inputdevice</td><td>getSupportedKeys</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td>getKey</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
-  <tr align="center"><td>registerKey</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td rowspan="2">This API is not supported on webos platform. It might not work as real operation. It is supported to avoid error on webos platform.
+  <tr align="center"><td>registerKey</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td rowspan="2">This API is not supported on webos platform. It might not work as real operation. It is supported to avoid error on webos platform.</tr>
   <tr align="center"><td>unregisterKey</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></td></tr>
   <tr align="center"><td rowspan="8">toast.tvaudiocontrol</td><td>setMute</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td>isMute</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
