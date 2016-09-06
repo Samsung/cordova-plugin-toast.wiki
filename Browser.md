@@ -1,4 +1,4 @@
-## Supported platforms
+## Browser
 
 <table>
   <tr align="center">
@@ -8,7 +8,7 @@
   </tr>
   <tr align="center"><td>IME</td><td></td><td>X</td></tr>
   <tr align="center"><td rowspan="3">toast.application</td><td>exit</td><td>O</td></tr>
-  <tr align="center"><td>launchApp</td><td>X</td>tr>
+  <tr align="center"><td>launchApp</td><td>X</td></tr>
   <tr align="center"><td>getRequestedAppInfo</td><td>X</td></tr>
   <tr align="center"><td rowspan="4">toast.inputdevice</td><td>getSupportedKeys</td><td>O</td></tr>
   <tr align="center"><td>getKey</td><td>O</td></tr>
