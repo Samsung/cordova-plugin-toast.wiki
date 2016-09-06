@@ -40,7 +40,7 @@
 * [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
 **Supported platforms**
-* [Supported platforms](/Samsung/cordova-plugin-toast/wiki/Supported-platforms)
+* [All platforms](/Samsung/cordova-plugin-toast/wiki/All-platforms)
 
 **Sample App**
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
