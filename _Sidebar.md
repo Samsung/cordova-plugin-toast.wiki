@@ -44,6 +44,7 @@
 * [Browser](/Samsung/cordova-plugin-toast/wiki/Browser)
 * [Legacy Samsung Smart TV](/Samsung/cordova-plugin-toast/wiki/Legacy-Samsung-Smart-TV)
 * [Tizen Samsung Smart TV](/Samsung/cordova-plugin-toast/wiki/Tizen-Samsung-Smart-TV)
+* [WebOS LG Smart TV](/Samsung/cordova-plugin-toast/wiki/WebOS-LG-Smart-TV)
 
 **Sample App**
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
