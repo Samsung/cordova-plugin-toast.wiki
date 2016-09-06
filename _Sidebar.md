@@ -42,6 +42,7 @@
 **Supported platforms**
 * [All platforms](/Samsung/cordova-plugin-toast/wiki/All-platforms)
 * [Browser](/Samsung/cordova-plugin-toast/wiki/Browser)
+* [Legacy Samsung Smart TV](/Samsung/cordova-plugin-toast/wiki/Legacy-Samsung-Smart-TV)
 
 **Sample App**
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
