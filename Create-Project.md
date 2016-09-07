@@ -40,12 +40,12 @@
     $ cordova plugin add ../cordova-plugin-toast
     ```
 
-* create project with template (ex. [media sample](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample) in cordova-plugin-toast)
+* create project with sample media template (ex. [media sample](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample) in cordova-plugin-toast)
 
     ```sh
     # Create cordova project
-    $ cordova create tmplApp --template=cordova-plugin-toast/sample/media
-    $ cd tmplApp
+    $ cordova create sampleMedia --template=cordova-plugin-toast/sample/media
+    $ cd sampleMedia
 
     # Beware of hidden file
     $ cp -rf ../grunt-cordova-sectv/sample/. ./
