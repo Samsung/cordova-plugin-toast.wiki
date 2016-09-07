@@ -45,7 +45,7 @@
 
     ```sh
     # Create cordova project
-    $ cordova create tmplApp --src=cordova-plugin-toast/sample/media
+    $ cordova create tmplApp --template=cordova-plugin-toast/sample/media
     $ cd tmplApp
 
     # Beware of hidden file
