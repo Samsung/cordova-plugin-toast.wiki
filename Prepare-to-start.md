@@ -14,6 +14,9 @@ First, TOAST needs the followings. Please install these.
     $ npm install -g cordova
     $ npm install -g grunt-cli
     ```
+* We provide script files which can do automatic setting from 'git clone' to 'build and package' for TOAST. There will be more help with getting started with TOAST.
+    - [batch file](https://github.com/Samsung/cordova-plugin-toast/tree/master/script/batch)
+    - [shell file](https://github.com/Samsung/cordova-plugin-toast/tree/master/script/shell)
 
 ## git clone
 * For copying repositories, please `mkdir` a root directory.
