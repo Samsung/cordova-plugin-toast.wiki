@@ -6,7 +6,7 @@ You can get Toast app by platform as the following.
 * You should delete `config.xml` in your tizen project.
 
 * For making the `toast.js` `cordova.js`, Please refer the [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
-* For package the app, Please refer the [Build and Package](https://github.com/Samsung/cordova-plugin-toast/wiki/Build-and-Package)
+* For package the app, Please refer the [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-and-build)
 
 
     ```sh
