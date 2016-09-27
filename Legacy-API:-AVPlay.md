@@ -246,10 +246,10 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
 
 ```js
-    var media = toast.Media.getInstance();
+    var mediaIns = toast.Media.getInstance();
     var mediaPlugin = new toast.MediaPluginHLS();
-    media.resetPlugin();
-    media.attachPlugin(mediaPlugin);
+    mediaIns.resetPlugin();
+    mediaIns.attachPlugin(mediaPlugin);
     mediaIns.open('http://mydomain.com/video.m3u8');
 ```
  
