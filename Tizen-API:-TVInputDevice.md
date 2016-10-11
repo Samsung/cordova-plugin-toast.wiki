@@ -46,7 +46,7 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 * After
     
     ```js
-    var i, keyCode = {};
+    var i;
     toast.inputdevice.getSupportedKeys(function (supportedKeys) {
         console.log('Success');
         for(i = 0; i < supportedKeys.length; i++) {
