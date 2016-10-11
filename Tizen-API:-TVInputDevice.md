@@ -12,8 +12,8 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
 * After
 
     ```js
-    toast.inputdevice.registerKey(keyName,function(value) {
-        console.log('Success: ' + value);
+    toast.inputdevice.registerKey(keyName,function() {
+        console.log('Success');
     }, function(err) {
         console.log('Error: ' + err.message);
     });
