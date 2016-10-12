@@ -1,6 +1,6 @@
 For converting TVInputDevice API of tizen to TOAST API, please refer to the followings.
 
-If you want more information, plese refer to [toast.inputdevice](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
+If you want more information, please refer to [toast.inputdevice](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
 
 ####registerKey
 * Before
