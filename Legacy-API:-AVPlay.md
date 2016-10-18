@@ -361,6 +361,9 @@ pluginVideoObj.Play('url|DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STR
         USER_DATA : 'yourUserData',
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
+
+    // After above widevine settings, 'open' function has to be called.
+    media.open('url');
     ```
 
 ##### MediaPluginPlayReady
