@@ -56,10 +56,10 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
     var elContainer = media.getContainerElement();
     elContainer.style.position = 'fixed';
-    elContainer.style.left = 0;
-    elContainer.style.top = 0;
-    elContainer.style.width = 100;
-    elContainer.style.height = 100;
+    elContainer.style.left = 0 + 'px';
+    elContainer.style.top = 0 + 'px';
+    elContainer.style.width = 100 + 'px';
+    elContainer.style.height = 100 + 'px';
     document.body.appendChild(elContainer);
 
     media.play();
