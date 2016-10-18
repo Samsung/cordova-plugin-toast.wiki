@@ -20,7 +20,8 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * Before
 
     ```js
-    webapis.avplay.prepare()
+    webapis.avplay.prepare();
+    webapis.avplay.setDisplayRect(x, y, width, height);
     webapis.avplay.play();
     var status = webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_OFF;
     webapis.appcommon.setScreenSaver(status, function() {}, function() {});
@@ -29,6 +30,14 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 * After
     
     ```js
+    var elContainer = media.getContainerElement();
+    elContainer.style.position = 'fixed';
+    elContainer.style.left = 0 + 'px'; // 'x'
+    elContainer.style.top = 0 + 'px'; // 'y'
+    elContainer.style.width = 1920 + 'px'; // 'width'
+    elContainer.style.height = 1080 + 'px'; // 'height'
+    document.body.appendChild(elContainer);
+
     media.play();
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
