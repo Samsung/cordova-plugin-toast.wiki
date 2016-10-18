@@ -222,8 +222,12 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 * Before
 
     ```js
+    webapis.avplay.open('url');
+
     var wideVineData = 'DEVICE_ID=myDeviceId|DEVICET_TYPE_ID=myDeviceTypeId|STREAM_ID=myStreamId|DRM_URL=http://yourDrmUrl.com|I_SEEK=yourI\_SEEK|CUR_TIME=yourCurTime|PORTAL=yourPortal|USER_DATA=yourUserData'
     webapis.avplay.setStreamingProperty('WIDEVINE', wideVineData);
+
+    webapis.avplay.prepare();
     ```
 
 * After
@@ -240,6 +244,9 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         USER_DATA : 'yourUserData',
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
+
+    // After above widevine settings, 'open' function has to be called.
+    media.open('url');
     ```
 ##### setDrm
 ##### privilege
