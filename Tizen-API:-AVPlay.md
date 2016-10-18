@@ -243,7 +243,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         LicenseServer  : 'myLicenseServer',
         CustomData  : 'myCustomData'
     };
-    webapis.avplay.setDrm('PLAYREADY', 'SetProperties', playReadyData);
+    webapis.avplay.setDrm('PLAYREADY', 'SetProperties', JSON.stringify(playReadyData));
     ```
 
 * After
