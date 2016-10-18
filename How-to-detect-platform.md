@@ -9,7 +9,7 @@ When you need to realize by platform, You can use the following.
         var platform = cordova.require('cordova/platform'); 
         switch(platform.id) {
             case 'sectv-orsay':
-                var SEF = cordova.require('cordova-plugin-toast.SEF');
+                var SEF = cordova.require('cordova/plugin/SEF');
                 var sefNetwork = SEF.get('Network');
                 window.getMACAddr = function () {
                     return sefNetwork.Execute('GetMAC');
