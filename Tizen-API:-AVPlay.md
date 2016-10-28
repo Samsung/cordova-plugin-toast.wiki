@@ -180,7 +180,8 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
 
     var media= toast.Media.getInstance();
     var mediaPlugin = new toast.MediaPluginHLS();
-    media.resetPlugin();
+    // you do not need to call 'resetPlugin API' any more, because We process in advance.
+    // media.resetPlugin(); 
     media.attachPlugin(mediaPlugin);
     media.open('http://mydomain.com/video.m3u8');
 
