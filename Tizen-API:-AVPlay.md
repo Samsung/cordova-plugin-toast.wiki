@@ -245,6 +245,7 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
         USER_DATA : 'yourUserData',
     };
     var mediaPlugin = new toast.MediaPluginWideVine(wideVineData);
+    media.attachPlugin(mediaPlugin);
 
     // It is required to set widevine data, before calling "open" method.
     media.open('url');
