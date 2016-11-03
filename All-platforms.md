@@ -10,7 +10,7 @@
     <td colspan="2">WebOS LG Smart TV</td>
     <td rowspan="2">MEMO</td>
   </tr>
-  <tr align="center"><td>Emulator (ver 5.1)</td><td>Device ('12 - '14)</td><td>Emulator (ver 2.3.1)</td><td>Device ('15 - '16)</td><td>Emulator (ver 3.0.0)</td><td>Device ('14 - '16)</td></tr>
+  <tr align="center"><td>Emulator (ver 5.1)</td><td>Device ('12 - '14)</td><td>Emulator (ver 2.4.0)</td><td>Device ('15 - '16)</td><td>Emulator (ver 3.0.0)</td><td>Device ('14 - '16)</td></tr>
   <tr align="center"><td>IME</td><td></td><td>X</td><td>X</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>Cancel event is not supported on webos platform.<br>It has restrictions not to occur blur event when closing IME using return key.</td></tr>
   <tr align="center"><td rowspan="3">toast.application</td><td>exit</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
   <tr align="center"><td>launchApp</td><td>X</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td></td></tr>
