@@ -6,7 +6,7 @@
     <td rowspan="2">Method Name</td>
     <td colspan="2">Tizen Samsung Smart TV</td>
   </tr>
-  <tr align="center"><td>Emulator (ver 2.3.1)</td><td>Device ('15 - '16)</td></tr>
+  <tr align="center"><td>Emulator (ver 2.4.0)</td><td>Device ('15 - '16)</td></tr>
   <tr align="center"><td>IME</td><td></td><td>O</td><td>O</td></tr>
   <tr align="center"><td rowspan="3">toast.application</td><td>exit</td><td>O</td><td>O</td></tr>
   <tr align="center"><td>launchApp</td><td>O</td><td>O</td></tr>
