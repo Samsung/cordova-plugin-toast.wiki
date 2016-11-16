@@ -41,7 +41,11 @@
 * [Media](/Samsung/cordova-plugin-toast/tree/master/sample/media)
 * [DRMMedia](/Samsung/cordova-plugin-toast/tree/master/sample/drmmedia)
 * [IME](/Samsung/cordova-plugin-toast/tree/master/sample/ime)
+* [Preview](/Samsung/cordova-plugin-toast/tree/master/sample/Preview)
+* [TVChannel](/Samsung/cordova-plugin-toast/tree/master/sample/TVChannel)
 * [TVWindow](/Samsung/cordova-plugin-toast/tree/master/sample/tvwindow)
+* [Caller](/Samsung/cordova-plugin-toast/tree/master/sample/Caller)
+* [Callee](/Samsung/cordova-plugin-toast/tree/master/sample/Callee)
 * [DeviceInfo](/Samsung/cordova-plugin-toast/tree/master/sample/deviceinfo)
 
 **Contribution**
