@@ -39,6 +39,8 @@ When you need to realize by platform, You can use the following.
                     }
                 });
                 break;
+            case 'tv-webos':
+                break;
         }
     })(this);
     ```
