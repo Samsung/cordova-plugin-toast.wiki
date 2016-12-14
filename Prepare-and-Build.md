@@ -42,10 +42,18 @@
     ```
 * sectv-tizen
     - Set the path of environment variables
+        - Case 1. Tizen TV SDK 2.4 (previous version)
 
-        ```./
-        C:\tizen-sdk\tools\ide\bin
-        ```
+            ```./
+            C:\tizen-sdk\tools\ide\bin
+            ```
+
+        - Case 2. Tizen Studio (Recommend)
+
+            ```./
+            C:\tizen-studio\tools\ide\bin
+            ```
+
     - Modify Gruntfile.js
 
         ```js
