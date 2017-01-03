@@ -42,5 +42,6 @@ For converting IME of tizen to TOAST API, please refer to the followings.
     imeEle.focus();
     ```
 ---
-_If `e.preventDefault` method is called, the default action(Insert/delete text) of the input tag will not be triggered.
+**Check Point**
+* _If `e.preventDefault` method is called, the default action(Insert/delete text) of the input tag will not be triggered.
 So if you used `e.preventDefault` method on keydown handler, you should **remove** it._
