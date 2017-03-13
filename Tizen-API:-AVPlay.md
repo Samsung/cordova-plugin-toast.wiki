@@ -111,13 +111,13 @@ If you want more information, please refer to [toast.Media](https://github.com/S
             console.log('Buffering start.');
         },
         onbufferingprogress: function(percent) {
-            console.log('Buffering progress data : ' + data1);
+            console.log('Buffering progress data : ' + percent + '%');
         },
         onbufferingcomplete: function() {
             console.log('Buffering complete.');
         },
         oncurrentplaytime: function(currentTime) {
-            console.log('Current Playtime : ' + data1);
+            console.log('Current Playtime : ' + currentTime);
         },
         onbufferingcomplete: function() {
             console.log('Buffering complete.');
@@ -128,7 +128,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
         onerror: function(eventType) {
             console.log('event type error : ' + eventType);
         },
-        onsubtitlechange: function(duration, text, data3, data4) {
+        onsubtitlechange: function(duration, text, data1, data2) {
             console.log('Subtitle Changed.');
         },  
         ondrmevent: function(drmEvent, drmData) {
@@ -149,6 +149,13 @@ If you want more information, please refer to [toast.Media](https://github.com/S
             switch(evt.type) {
                 case 'STATE':
                     console.log('Media State changed: ' + evt.data.oldState + ' -> ' + evt.data.state);
+
+                    if(evt.data.oldState != 'STALLED' && evt.data.state == 'STALLED'){
+                        console.log('Buffering start.');
+                    }
+                    else if(evt.data.oldState == 'STALLED' && evt.data.state != 'STALLED'){
+                        console.log('Buffering complete.');
+                    }
                     break;
                 case 'DURATION':
                     console.log('Media duration updated: ' + evt.data.duration + 'ms');
@@ -158,9 +165,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
                     break;
                 case 'BUFFERINGPROGRESS':
                     console.log('Media buffering in progress: ' + evt.data.bufferingPercentage + '%');
-                    if(evt.data.bufferingPercentage >= 100) {
-                        console.log('Buffering completed');
-                    }
                     break;
                  case 'ENDED':
                     console.log('Media ended');
