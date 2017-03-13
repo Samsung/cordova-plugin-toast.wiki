@@ -217,6 +217,13 @@ If you want more information, please refer to [toast.Media](https://github.com/S
             switch(evt.type) {
                 case "STATE":
                     console.log("Media State changed: " + evt.data.oldState + " -> " + evt.data.state);
+
+                    if(evt.data.oldState != 'STALLED' && evt.data.state == 'STALLED'){
+                        console.log('Buffering start.');
+                    }
+                    else if(evt.data.oldState == 'STALLED' && evt.data.state != 'STALLED'){
+                        console.log('Buffering complete.');
+                    }
                     break;
                 case "DURATION":
                     console.log("Media duration updated: " + evt.data.duration + "ms");
@@ -226,9 +233,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
                     break;
                 case "BUFFERINGPROGRESS":
                     console.log("Media buffering in progress: " + evt.data.bufferingPercentage + "%");
-                    if(evt.data.bufferingPercentage >= 100) {
-                        console.log("Buffering completed");
-                    }
                     break;
                  case "ENDED":
                     console.log("Media ended");
