@@ -48,13 +48,20 @@
             C:\tizen-sdk\tools\ide\bin
             ```
 
-        - Case 2. Tizen Studio (Recommend)
+        - Case 2. Tizen Studio (Recommended)
 
             ```./
             C:\tizen-studio\tools\ide\bin
             ```
 
     - Modify Gruntfile.js
+        - Check your profilePath
+            : '/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml'
+        - Check your profileName
+            : Case 1. Tizen TV SDK 2.4 (previous version)
+                => window > Preferences > Tizen SDK > Security Profiles
+            : Case 2. Tizen Studio (Recommended)
+                => Tools > Certificate Manager > Certificate Profile (Actived one)
 
         ```js
         // Fill out your 'profilePath' and 'profileName'
@@ -65,8 +72,6 @@
             dest: 'platforms/sectv-tizen/build'
         }
         ```
-    - Refer profileName in your SDK IDE
-        - window > Preferences > Tizen SDK > Security Profiles
     - For more details
         - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-build-and-package-the-application-by-platforms)
 
