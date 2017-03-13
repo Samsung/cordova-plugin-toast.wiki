@@ -56,7 +56,10 @@
 
     - Modify Gruntfile.js
         - Check your profilePath
-            * '/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml'
+
+```./
+/<yourWorkspace>/.metadata/.plugins/org.tizen.common.sign/profiles.xml
+```
         - Check your profileName
             * Case 1. Tizen TV SDK 2.4 (previous version)
                 => window > Preferences > Tizen SDK > Security Profiles
@@ -75,23 +78,24 @@
     - For more details
         - please refer the [tizen package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-build-and-package-the-application-by-platforms)
 
-    ```sh
-    # Test on sectv-tizen platform
-    $ grunt sectv-build:sectv-tizen
-    # Run the application on target by using SDK
-    ```
+```sh
+# Test on sectv-tizen platform
+$ grunt sectv-build:sectv-tizen
+# Run the application on target by using SDK
+```
 * tv-webos
     - Set the path of environment variables
 
-        ```./
-        C:\webOS_TV_SDK\CLI
-        ```
+```./
+C:\webOS_TV_SDK\CLI
+```
     - For more details
         - please refer the [webos package](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md#how-to-build-and-package-the-application-by-platforms)
-    ```sh
-    # Test on tv-webos platform
-    $ grunt sectv-build:tv-webos
-    # Run the application on target by using SDK
-    ```
+
+```sh
+# Test on tv-webos platform
+$ grunt sectv-build:tv-webos
+# Run the application on target by using SDK
+```
 
 * For more details, please refer the [README.md](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md)
