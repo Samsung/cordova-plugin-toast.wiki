@@ -1,5 +1,5 @@
 **Getting Started**
-* [Prepare to start](/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
+* [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * [Create Project](/Samsung/cordova-plugin-toast/wiki/Create-Project)
 * [Prepare and Build](/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
 
