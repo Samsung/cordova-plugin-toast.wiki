@@ -5,9 +5,9 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
 
 ####privilege
 Please add following privilege in the config.xml
-```xml
-<tizen:privilege name="http://developer.samsung.com/privilege/productinfo"/>
-```
+    ```xml
+    <tizen:privilege name="http://developer.samsung.com/privilege/productinfo"/>
+    ```
 
 ####get ModelCode
 * Before
