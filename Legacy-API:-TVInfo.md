@@ -83,7 +83,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
     var version = device.version;
     ```
 
-####getDuid
+####get Duid
 * Before
 
     ```js
