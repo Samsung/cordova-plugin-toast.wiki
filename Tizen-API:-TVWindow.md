@@ -5,7 +5,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
 #### setSource
 * Before
 
-    ```js
+    ```javascript
     tizen.systeminfo.getPropertyValue('VIDEOSOURCE', function(videoSource) {
         connectedVideoSources = videoSource.connected;
         for(var i = 0; i < connectedVideoSources.length; i++) {
