@@ -1,18 +1,19 @@
 **Getting Started**
-* [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
-* [Create Project](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Create-Project)
-* [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
+* [Prepare to start](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
+* [Create Project](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Create-Project)
+* [Prepare and Build](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
 
 **Converting Tizen to Toast**
-* [Prepare to convert](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Tizen)
-* [Tizen API: AVPlay](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: AVPlay)
-* [Tizen API: DrmInfo](https://github.com/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: DrmInfo)
+* [Prepare to convert](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Tizen)
+* [Tizen API: AVPlay](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: AVPlay)
+* [Tizen API: DrmInfo](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: DrmInfo)
 * [Tizen API: Application](/Samsung/cordova-plugin-toast/wiki/Tizen API: Application)
 * [Tizen API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVInputDevice)
 * [Tizen API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVAudioControl)
 * [Tizen API: TVWindow](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVWindow)
 * [Tizen API: TVChannel](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVChannel)
 * [Tizen API: IME](/Samsung/cordova-plugin-toast/wiki/Tizen API: IME)
+* [Tizen API: ProductInfo](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-ProductInfo)
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **Converting Legacy to Toast**
