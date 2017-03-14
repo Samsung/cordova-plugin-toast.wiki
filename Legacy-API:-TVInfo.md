@@ -61,7 +61,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
 * Before
 
     ```js
-    var model = webapis.productinfo.getModelCode();
+    var model = webapis.tv.info.getModel();
     ```
 
 * After
@@ -74,7 +74,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
 * Before
 
     ```js
-    var version = webapis.productinfo.getFirmware();
+    var version = webapis.tv.info.getFirmware();
     ```
 
 * After
@@ -87,7 +87,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
 * Before
 
     ```js
-    var duid = webapis.productinfo.getDuid();
+    var duid = webapis.tv.info.getDeviceID();
     ```
 
 * After
