@@ -2,7 +2,7 @@ For converting TVWindow API of Legacy to TOAST API, please refer to the followin
 
 If you want more information, please refer to [toast.tvwindow](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 
-####setSource
+### setSource
 * Before
 
     ```js
@@ -28,7 +28,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     }, function() {}, function() {});
     ```
 
-####getSource
+### getSource
 * Before
 
     ```js
@@ -46,7 +46,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     toast.tvwindow.getSource(function() {}, function() {});  
     ```
 
-####show
+### show
 
 * Before
 
@@ -75,7 +75,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     toast.tvwindow.show([0, 0, 960, 540], function() {}, function() {});   
     ```
 
-####hide
+### hide
 * Before
 
     ```js
@@ -98,7 +98,7 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     toast.tvwindow.hide(function() {}, function() {});
     ```
 
-####getRect
+### getRect
 * Before
 
     ```js
