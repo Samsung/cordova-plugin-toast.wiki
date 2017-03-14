@@ -2,7 +2,7 @@ For converting TVChannel API of Legacy to TOAST API, please refer to the followi
 
 If you want more information, please refer to [toast.tvchannel](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
-####turn
+### turn
 * Before
 
     ```js
@@ -32,7 +32,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     }, function() {});
     ```
 
-####tuneUp
+### tuneUp
 * Before
 
     ```js
@@ -54,7 +54,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     }, function() {});
     ```
 
-####tuneDown
+### tuneDown
 
 * Before
 
@@ -78,7 +78,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     });   
     ```
 
-####findChannel
+### findChannel
 * Before
 
     ```js
@@ -99,7 +99,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.findChannel(7, 1, function() {}, function() {});
     ```
 
-####getChannelList
+### getChannelList
 * Before
 
     ```js
@@ -122,7 +122,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.getChannelList(function() {}, function() {}, 'ALL', 0, 10);
     ```
 
-####getCurrentChannel
+### getCurrentChannel
 * Before
 
     ```js
@@ -142,7 +142,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.getCurrentChannel(function() {}, function() {});
     ```
 
-####getProgramList
+### getProgramList
 * Before
 
     ```js
@@ -175,7 +175,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     }, function() {});
     ```
 
-####getCurrentProgram
+### getCurrentProgram
 * Before
 
     ```js
@@ -197,7 +197,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.getCurrentProgram(function() {}, function() {});
     ```
 
-####addChannelChangeListener
+### addChannelChangeListener
 * Before
 
     ```js
@@ -211,7 +211,7 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.addChannelChangeListener(testFunc);   
     ```
 
-####removeChannelChangeListener
+### removeChannelChangeListener
 * Before
 
     ```js
