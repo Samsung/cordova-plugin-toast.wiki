@@ -5,11 +5,11 @@
 
 **Converting Tizen to Toast**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Tizen)
-* [Tizen API: AVPlay](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: AVPlay)
-* [Tizen API: DrmInfo](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen API: DrmInfo)
-* [Tizen API: Application](/Samsung/cordova-plugin-toast/wiki/Tizen API: Application)
-* [Tizen API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVInputDevice)
-* [Tizen API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVAudioControl)
+* [Tizen API: AVPlay](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen-API:-AVPlay)
+* [Tizen API: DrmInfo](/Samsung/cordova-plugin-toast/Samsung/cordova-plugin-toast/wiki/Tizen-API:-DrmInfo)
+* [Tizen API: Application](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-Application)
+* [Tizen API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/Tizen API:-TVInputDevice)
+* [Tizen API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/Tizen API:-TVAudioControl)
 * [Tizen API: TVWindow](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVWindow)
 * [Tizen API: TVChannel](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVChannel)
 * [Tizen API: IME](/Samsung/cordova-plugin-toast/wiki/Tizen API: IME)
