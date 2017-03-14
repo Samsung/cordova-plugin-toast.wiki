@@ -15,6 +15,7 @@
 * [Tizen API: TVWindow](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVWindow)
 * [Tizen API: TVChannel](/Samsung/cordova-plugin-toast/wiki/Tizen API: TVChannel)
 * [Tizen API: IME](/Samsung/cordova-plugin-toast/wiki/Tizen API: IME)
+* [Tizen API: ProductInfo](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-ProductInfo)
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **Converting Legacy to Toast**
