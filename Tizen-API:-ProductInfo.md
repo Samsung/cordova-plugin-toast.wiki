@@ -4,13 +4,13 @@ For converting ProductInfo API of tizen to TOAST API, please refer to the follow
 Please note that device plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-device](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-device/index.html)
 
-####privilege
+### privilege
 Please add following privilege in the config.xml
 ```xml
 <tizen:privilege name="http://developer.samsung.com/privilege/productinfo"/>
 ```
 
-####get ModelCode
+### get ModelCode
 * Before
 
     ```js
@@ -23,7 +23,7 @@ Please add following privilege in the config.xml
     var model = device.model;
     ```
 
-####get Firmware Version
+### get Firmware Version
 * Before
 
     ```js
@@ -36,7 +36,7 @@ Please add following privilege in the config.xml
     var version = device.version;
     ```
 
-####get Duid (Device unique id)
+### get Duid (Device unique id)
 * Before
 
     ```js
@@ -53,7 +53,7 @@ Please add following privilege in the config.xml
 Please note that globalization plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-globalization](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-globalization/index.html)
 
-####get countryCode
+### get countryCode
 * Before
 
     ```js
