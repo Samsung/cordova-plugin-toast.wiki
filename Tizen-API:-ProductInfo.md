@@ -1,3 +1,4 @@
+## cordova spec (cordova-plugin-device)
 For converting ProductInfo API of tizen to TOAST API, please refer to the followings.
 Please note that device plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-device](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-device/index.html)
