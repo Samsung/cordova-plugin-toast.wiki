@@ -33,3 +33,16 @@ Please add following privilege in the config.xml
     ```js
     var version = device.version;
     ```
+
+####getDuid
+* Before
+
+    ```js
+    var duid = webapis.productinfo.getDuid();
+    ```
+
+* After
+    
+    ```js
+    var duid = device.uuid;
+    ```
