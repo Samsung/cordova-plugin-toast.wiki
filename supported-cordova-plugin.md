@@ -25,12 +25,12 @@ function onDeviceReady() {
 ```
 
 #### Properties
-device.cordova
-device.platform
-device.model
-device.version
-device.uuid
-device.manufacturer
+- device.cordova
+- device.platform
+- device.model
+- device.version
+- device.uuid
+- device.manufacturer
 
 ## cordova-plugin-network-information
 Please note that network-information plugin is based on cordova spec.
