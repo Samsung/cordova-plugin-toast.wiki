@@ -7,8 +7,8 @@
 # Supported cordova plugins
 There are 3 cordova plugins which are supported on TOAST
 * cordova-plugin-device
-* cordova-plugin-network-information
 * cordova-plugin-globalization
+* cordova-plugin-network-information
 
 ## cordova-plugin-device
 Please note that device plugin is based on cordova spec.
@@ -38,13 +38,47 @@ function onDeviceReady() {
 - device.manufacturer
   * 'Samsung Tizen TV', 'Samsung Orsay TV', 'LG Webos TV'
 
-## cordova-plugin-network-information
-Please note that network-information plugin is based on cordova spec.
-If you want get more details for usage, refer [cordova-plugin-network-information](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-network-information/index.html)
-
 ## cordova-plugin-globalization
 Please note that globalization plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-globalization](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-globalization/index.html)
+
+### navigator.globalization
+
+#### navigator.globalization.getPreferredLanguage(successCallback, errorCallback);
+This function retrieves language.
+  - Parameters
+    * successCallback: The method to call when a list of supported keys are retrieved successfully.
+    * errorCallback: The method to invoke when an error occurs.
+  - Return value N/A
+  - Examples
+
+    ```js
+    navigator.globalization.getPreferredLanguage(function (language) {
+        console.log('language : ' + language.value);
+    }, function (e) {
+        console.log('Error getting locale : ' + e.message);}
+    );
+    ```
+
+#### navigator.globalization.getLocaleName(successCallback, errorCallback);
+This function retrieves locale name.
+  - Parameters
+    * successCallback: The method to call when a list of supported keys are retrieved successfully.
+    * errorCallback: The method to invoke when an error occurs.
+  - Return value N/A
+  - Examples
+
+    ```js
+    navigator.globalization.getLocaleName(function (locale) {
+        console.log('locale: ' + locale.value);
+    }, function (e) {
+        console.log('Error getting locale : ' + e.message);}
+    );
+    ```
+
+## cordova-plugin-network-information
+Please note that network-information plugin is based on cordova spec.
+If you want get more details for usage, refer [cordova-plugin-network-information](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-network-information/index.html)
 
 ## See others
 None
