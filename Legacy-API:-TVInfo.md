@@ -57,7 +57,7 @@ For converting tv.info API of Legacy platform to TOAST API, please refer to the 
 Please note that device plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-device](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-device/index.html)
 
-####get ModelCode
+### get ModelCode
 * Before
 
     ```js
@@ -70,7 +70,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
     var model = device.model;
     ```
 
-####get Firmware Version
+### get Firmware Version
 * Before
 
     ```js
@@ -83,7 +83,7 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
     var version = device.version;
     ```
 
-####get Duid
+### get Duid
 * Before
 
     ```js
