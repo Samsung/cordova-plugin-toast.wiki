@@ -10,11 +10,11 @@ There are 3 cordova plugins which are supported on TOAST
 * cordova-plugin-globalization
 * cordova-plugin-network-information
 
-## cordova-plugin-device
+# cordova-plugin-device
 Please note that device plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-device](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-device/index.html)
 
-### device
+## device
 This plugin defines a global `device` object, which describes the device's hardware and software. Although the object is in the global scope, it is not available until after the `deviceready` event.
 
 ```js
@@ -24,7 +24,7 @@ function onDeviceReady() {
 }
 ```
 
-#### Properties
+### Properties
 - device.cordova
   * Cordova version
 - device.platform
@@ -38,13 +38,13 @@ function onDeviceReady() {
 - device.manufacturer
   * 'Samsung Tizen TV', 'Samsung Orsay TV', 'LG Webos TV'
 
-## cordova-plugin-globalization
+# cordova-plugin-globalization
 Please note that globalization plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-globalization](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-globalization/index.html)
 
-### navigator.globalization
+## navigator.globalization
 
-#### navigator.globalization.getPreferredLanguage(successCallback, errorCallback);
+### navigator.globalization.getPreferredLanguage(successCallback, errorCallback);
 This function retrieves language.
   - Parameters
     * successCallback: The method to call when a list of supported keys are retrieved successfully.
@@ -60,7 +60,7 @@ This function retrieves language.
     );
     ```
 
-#### navigator.globalization.getLocaleName(successCallback, errorCallback);
+### navigator.globalization.getLocaleName(successCallback, errorCallback);
 This function retrieves locale name.
   - Parameters
     * successCallback: The method to call when a list of supported keys are retrieved successfully.
@@ -76,9 +76,9 @@ This function retrieves locale name.
     );
     ```
 
-## cordova-plugin-network-information
+# cordova-plugin-network-information
 Please note that network-information plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-network-information](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-network-information/index.html)
 
-## See others
+# See others
 None
