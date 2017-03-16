@@ -3,7 +3,7 @@ For converting TVInfo API of Legacy to TOAST API, please refer to the followings
 ## toast.drminfo
 If you want more information, please refer to [toast.drminfo](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 
-####getEsn
+### getEsn
 * Before
 
     ```js
@@ -28,7 +28,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     });
     ```
 
-####getSdi
+### getSdi
 * Before
 
     ```js
