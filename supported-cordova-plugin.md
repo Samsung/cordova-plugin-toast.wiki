@@ -26,11 +26,17 @@ function onDeviceReady() {
 
 #### Properties
 - device.cordova
+  * Cordova version
 - device.platform
+  * 'sectv-tizen', 'sectv-orsay', 'tv-webos'
 - device.model
+  * Device modelCode
 - device.version
+  * Firmware version
 - device.uuid
+  * device unique id
 - device.manufacturer
+  * 'Samsung Tizen TV', 'Samsung Orsay TV', 'LG Webos TV'
 
 ## cordova-plugin-network-information
 Please note that network-information plugin is based on cordova spec.
