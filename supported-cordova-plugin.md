@@ -1,14 +1,13 @@
-# supported cordova plugin on TOAST
-There are 3 cordova plugins which are supported on TOAST
-* cordova-plugin-device
-* cordova-plugin-network-information
-* cordova-plugin-globalization
-
-## Supported platforms
+# Supported platforms
 * browser
 * sectv-orsay (sectv-orsay)
 * sectv-tizen (sectv-tizen)
 * tv-webos (tv-webos)
+
+There are 3 cordova plugins which are supported on TOAST
+* cordova-plugin-device
+* cordova-plugin-network-information
+* cordova-plugin-globalization
 
 ## cordova-plugin-device
 Please note that device plugin is based on cordova spec.
