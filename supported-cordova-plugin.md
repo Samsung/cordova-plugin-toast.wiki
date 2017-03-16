@@ -4,11 +4,13 @@ There are 3 cordova plugins which are supported on TOAST
 * cordova-plugin-network-information
 * cordova-plugin-globalization
 
-## Supported platforms
+** Supported platforms **
 * browser
 * sectv-orsay (sectv-orsay)
 * sectv-tizen (sectv-tizen)
 * tv-webos (tv-webos)
+
+## cordova-plugin-device
 
 <table>
   <tr align="center">
