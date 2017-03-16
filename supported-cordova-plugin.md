@@ -1,5 +1,5 @@
 # supported cordova plugin on TOAST
-Followings are 3 cordova plugins which are supported on TOAST
+There are 3 cordova plugins which are supported on TOAST
 * cordova-plugin-device
 * cordova-plugin-network-information
 * cordova-plugin-globalization
@@ -8,7 +8,6 @@ Followings are 3 cordova plugins which are supported on TOAST
 * browser
 * sectv-orsay (sectv-orsay)
 * sectv-tizen (sectv-tizen)
-    - Privilege `<tizen:privilege name="http://tizen.org/privilege/tv.audio"/>` must be declared in the config.xml of tizen package.
 * tv-webos (tv-webos)
 
 <table>
