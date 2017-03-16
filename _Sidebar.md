@@ -32,6 +32,7 @@
 * [How to detect platform](/Samsung/cordova-plugin-toast/wiki/How-to-detect-platform)
 
 **API Reference**
+* [supported cordova plugin](/Samsung/cordova-plugin-toast/wiki/supported-cordova-plugin)
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
 * [toast.MediaPlugin](/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
 * [toast.drminfo](/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
