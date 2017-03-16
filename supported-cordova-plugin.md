@@ -56,7 +56,7 @@ This function retrieves language.
     navigator.globalization.getPreferredLanguage(function (language) {
         console.log('language : ' + language.value);
     }, function (e) {
-        console.log('Error getting locale : ' + e.message);}
+        console.log('Error getting language : ' + e.message);}
     );
     ```
 
@@ -79,6 +79,51 @@ This function retrieves locale name.
 # cordova-plugin-network-information
 Please note that network-information plugin is based on cordova spec.
 If you want get more details for usage, refer [cordova-plugin-network-information](http://cordova.apache.org/docs/en/6.x/reference/cordova-plugin-network-information/index.html)
+
+## navigator.connection
+
+### Properties
+- connection.type
+
+### Constants
+- Connection.UNKNOWN
+- Connection.ETHERNET
+- Connection.WIFI
+- Connection.CELL_2G
+- Connection.CELL_3G
+- Connection.CELL_4G
+- Connection.CELL
+- Connection.NONE
+
+### document.addEventListener("online", yourCallbackFunction, false);
+This event fires when an application goes online, and the device becomes connected to the Internet.
+  - Examples
+
+    ```js
+    document.addEventListener("online", onOnline, false);
+
+    function onOnline() {
+        // Handle the online event
+        var networkState = navigator.connection.type;
+
+        if (networkState !== Connection.NONE) {
+            // TODO
+        }
+        console.log('Connection type: ' + networkState);
+    }
+    ```
+
+### document.addEventListener("offline", yourCallbackFunction, false);
+The event fires when an application goes offline, and the device is not connected to the Internet.
+  - Examples
+
+    ```js
+    document.addEventListener("offline", onOffline, false);
+
+    function onOffline() {
+        // Handle the offline event
+    }
+    ```
 
 # See others
 None
