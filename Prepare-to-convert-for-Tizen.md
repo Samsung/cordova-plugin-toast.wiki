@@ -8,31 +8,30 @@ You can get Toast app by platform as the following.
 * For making the `toast.js` `cordova.js`, Please refer the [Prepare to start](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-to-start)
 * For package the app, Please refer the [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-and-build)
 
-* If you want to use preexisting code to jumpstart your project, you must create your tizen project to template before you create cordova application for using this option, ```--template```.
+* If you want to use preexisting code to jumpstart your project, you must create your tizen project to template before you create cordova application for using this option, `--template`
 
-The reference url : [Cordova app templates](http://cordova.apache.org/docs/en/6.x/guide/cli/template.html#create-a-template) / [Toast sample app](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample) / [Toast issue #19](https://github.com/Samsung/cordova-plugin-toast/issues/19)
+The reference url : [Cordova app templates](http://cordova.apache.org/docs/en/6.x/guide/cli/template.html#create-a-template) / [Toast sample app](https://github.com/Samsung/cordova-plugin-toast/tree/master/sample) / [Toast issue #19](https://github.com/Samsung/cordova-plugin-toast/issues/19).
 
+```sh
+# Create TOASTApp cordova application using your tizen project
+cordova create MyTOASTApp --template=../../MyTizenApp
+cd MyTOASTApp 
+npm install ../grunt-cordova-sectv
+cp -rf ../grunt-cordova-sectv/sample/* ./
+npm install
+cordova platform add browser
+cordova plugin add ../cordova-plugin-toast
 
-    ```sh
-    # Create TOASTApp cordova application using your tizen project
-    cordova create MyTOASTApp --template=../../MyTizenApp
-    cd MyTOASTApp 
-    npm install ../grunt-cordova-sectv
-    cp -rf ../grunt-cordova-sectv/sample/* ./
-    npm install
-    cordova platform add browser
-    cordova plugin add ../cordova-plugin-toast
+# Run on browser platform
+cordova build browser
+cordova emulate browser
 
-    # Run on browser platform
-    cordova build browser
-    cordova emulate browser
+# Prepare for sectv-orsay platform
+grunt sectv-prepare:sectv-orsay
 
-    # Prepare for sectv-orsay platform
-    grunt sectv-prepare:sectv-orsay
-
-    # Prepare for sectv-tizen platform
-    grunt sectv-prepare:sectv-tizen
-    ```
+# Prepare for sectv-tizen platform
+grunt sectv-prepare:sectv-tizen
+```
 
 ## Precondition
 First, Include `toast.js` `cordova.js`.
