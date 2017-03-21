@@ -28,6 +28,8 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     });
     ```
 
+---
+
 ### getSdi
 * Before
 
@@ -52,6 +54,8 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     });
     ```
 
+---
+
 ## cordova spec (cordova-plugin-device)
 For converting tv.info API of Legacy platform to TOAST API, please refer to the followings.
 Please note that device plugin is based on cordova spec.
@@ -70,6 +74,8 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
     var model = device.model;
     ```
 
+---
+
 ### get Firmware Version
 * Before
 
@@ -82,6 +88,8 @@ If you want get more details for usage, refer [cordova-plugin-device](http://cor
     ```js
     var version = device.version;
     ```
+
+---
 
 ### get Duid
 * Before
