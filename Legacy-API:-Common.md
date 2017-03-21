@@ -2,7 +2,7 @@ For converting Application API of Legacy to TOAST API, please refer to the follo
 
 If you want more information, please refer to [toast.application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 
-####exit
+#### exit
 * Before
 
     ```js
@@ -20,7 +20,9 @@ If you want more information, please refer to [toast.application](https://github
     toast.application.exit();
     ```
 
-####launchApp
+---
+
+#### launchApp
 * Before
 
     ```js
@@ -42,7 +44,9 @@ If you want more information, please refer to [toast.application](https://github
     });
     ```
 
-####getRequestedAppInfo
+---
+
+#### getRequestedAppInfo
 * Before
 
     ```js
