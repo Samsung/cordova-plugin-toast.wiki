@@ -2,7 +2,7 @@ For converting AVPlay API of tizen to TOAST API, please refer to the followings.
 
 If you want more information, please refer to [toast.Media](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md) and [toast.MediaPlugin](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
 
-####open
+#### open
 * Before
 
     ```js
@@ -16,7 +16,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.open('url');
     ```
 
-####play
+#### play
 * Before
 
     ```js
@@ -42,7 +42,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
-####stop
+#### stop
 * Before
 
     ```js
@@ -58,7 +58,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
-####pause
+#### pause
 * Before
 
     ```js
@@ -74,7 +74,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
-####jumpForward
+#### jumpForward
 * Before
 
     ```js
@@ -88,7 +88,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.seekTo(curPos + 10000); //The position to seek in milliseconds
     ```
 
-####jumpBackward
+#### jumpBackward
 * Before
 
     ```js
@@ -102,7 +102,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     media.seekTo(curPos - 10000); //The position to seek in milliseconds
     ```
 
-####listener
+#### listener
 * Before
 
     ```js
@@ -177,7 +177,7 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     });
     ```
 
-####Playback special content(setStreaming / setDRM)
+#### Playback special content(setStreaming / setDRM)
 toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
 
 ```js
