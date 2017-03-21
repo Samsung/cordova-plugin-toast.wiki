@@ -32,6 +32,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     }, function() {});
     ```
 
+---
+
 ### tuneUp
 * Before
 
@@ -53,6 +55,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
         onprograminforeceived: function() {}
     }, function() {});
     ```
+
+---
 
 ### tuneDown
 
@@ -78,6 +82,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     });   
     ```
 
+---
+
 ### findChannel
 * Before
 
@@ -98,6 +104,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```js
     toast.tvchannel.findChannel(7, 1, function() {}, function() {});
     ```
+
+---
 
 ### getChannelList
 * Before
@@ -122,6 +130,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.getChannelList(function() {}, function() {}, 'ALL', 0, 10);
     ```
 
+---
+
 ### getCurrentChannel
 * Before
 
@@ -141,6 +151,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     ```js
     toast.tvchannel.getCurrentChannel(function() {}, function() {});
     ```
+
+---
 
 ### getProgramList
 * Before
@@ -175,6 +187,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     }, function() {});
     ```
 
+---
+
 ### getCurrentProgram
 * Before
 
@@ -197,6 +211,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     toast.tvchannel.getCurrentProgram(function() {}, function() {});
     ```
 
+---
+
 ### addChannelChangeListener
 * Before
 
@@ -210,6 +226,8 @@ If you want more information, please refer to [toast.tvchannel](https://github.c
     var testFunc = function() {};
     toast.tvchannel.addChannelChangeListener(testFunc);   
     ```
+
+---
 
 ### removeChannelChangeListener
 * Before
