@@ -9,7 +9,7 @@
      |-cordova-sectv-orsay/ ...
      |-cordova-sectv-tizen/ ...
      |-cordova-tv-webos/ ......
-     `-grunt-cordova-sectv/ ...
+     |-grunt-cordova-sectv/ ...
    ```
 
 * create empty project
@@ -68,12 +68,12 @@
 
 * www/index.html
 
-    ```HTML
-<!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
--->
+    ```html
+    <!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
+    -->
 
-<!-- Please add below script tags to body tag (not head tag) -->
+    <!-- Please add below script tags to body tag (not head tag) -->
     <body>
         ...
         <script type="text/javascript" src="cordova.js"></script>
