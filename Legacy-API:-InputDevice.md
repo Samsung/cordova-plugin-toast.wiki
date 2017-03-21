@@ -2,7 +2,7 @@ For converting TVInputDevice API of Legacy to TOAST API, please refer to the fol
 
 If you want more information, plese refer to [toast.inputdevice](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
 
-####registerKey
+#### registerKey
 * Before
 
     ```js
@@ -27,7 +27,9 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
     });
     ```
 
-####unregisterKey
+---
+
+#### unregisterKey
 * Before
 
     ```js
@@ -49,7 +51,9 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
     });
     ```
 
-####getSupportedKeys
+---
+
+#### getSupportedKeys
 * Before
 
     ```js
@@ -70,7 +74,9 @@ If you want more information, plese refer to [toast.inputdevice](https://github.
     });
     ```
 
-####getKey
+---
+
+#### getKey
 * Before
 
     ```js
