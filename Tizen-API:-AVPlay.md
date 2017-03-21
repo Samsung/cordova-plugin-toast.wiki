@@ -4,21 +4,20 @@ If you want more information, please refer to [toast.Media](https://github.com/S
 
 #### open
 * Before
-
     ```js
     webapis.avplay.open('url');
     ```
 
 * After
-    
     ```js
     var media = toast.Media.getInstance();
     media.open('url');
     ```
 
+---
+
 #### play
 * Before
-
     ```js
     webapis.avplay.prepare();
     webapis.avplay.setDisplayRect(x, y, width, height);
@@ -28,7 +27,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
 
 * After
-    
     ```js
     var elContainer = media.getContainerElement();
     elContainer.style.position = 'fixed';
@@ -42,9 +40,10 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
+---
+
 #### stop
 * Before
-
     ```js
     webapis.avplay.stop();
     var status = webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_ON;
@@ -52,15 +51,15 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
 
 * After
-    
     ```js
     media.stop();
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
+---
+
 #### pause
 * Before
-
     ```js
     webapis.avplay.pause();
     var status = webapis.appcommon.AppCommonScreenSaverState.SCREEN_SAVER_ON;
@@ -68,43 +67,43 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
 
 * After
-    
     ```js
     media.pause();
     //You don't have to call setScreenSaver Method. It is configurated by toast.avplay.
     ```
 
+---
+
 #### jumpForward
 * Before
-
     ```js
     webapis.avplay.jumpForward(10000); //The number of milliseconds to be forwarded
     ```
 
 * After
-    
     ```js
     var curPos = media.getCurrentPosition();
     media.seekTo(curPos + 10000); //The position to seek in milliseconds
     ```
 
+---
+
 #### jumpBackward
 * Before
-
     ```js
     webapis.avplay.jumpBackward(10000); //The number of milliseconds to be backwarded
     ```
 
 * After
-    
     ```js
     var curPos = media.getCurrentPosition();
     media.seekTo(curPos - 10000); //The position to seek in milliseconds
     ```
 
+---
+
 #### listener
 * Before
-
     ```js
     var listener = {
         onbufferingstart: function() {
@@ -142,7 +141,6 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     ```
 
 * After
-    
     ```js
      media.setListener({
         onevent: function (evt) {
@@ -177,29 +175,27 @@ If you want more information, please refer to [toast.Media](https://github.com/S
     });
     ```
 
+---
+
 #### Playback special content(setStreaming / setDRM)
 toast MediaPlugin constructor bind to toast.media with option data to be able to playback special content.
 
 ```js
-
     var media= toast.Media.getInstance();
     var mediaPlugin = new toast.MediaPluginHLS();
     media.resetPlugin(); 
     media.attachPlugin(mediaPlugin);
     media.open('http://mydomain.com/video.m3u8');
-
 ```
  
 ##### setStreamingProperty
 ##### MediaPluginHLS
 * Before
-
     ```js
     webapis.avplay.setStreamingProperty('ADAPTIVE_INFO', 'BITRATES=yourBitRates|STARTBITRATE=yourStartBitRate|SKIPBITRATE=yourSkipBitRate');
     ```
 
 * After
-
     ```js
     var HLSData = {
         BITRATES : 'yourBitRates',
@@ -209,22 +205,23 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     var mediaPlugin = new toast.MediaPluginHLS(HLSData); 
     ```
 
+---
+
 ##### MediaPluginUHD
 * Before
-
     ```js
     webapis.avplay.setStreamingProperty('SET_MODE_4K', 'TRUE');
     ```
 
 * After
-
     ```js
     var mediaPlugin = new toast.MediaPluginUHD();
     ```
 
+---
+
 ##### MediaPluginWideVine
 * Before
-
     ```js
     webapis.avplay.open('url');
 
@@ -235,7 +232,6 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
 
 * After
-
     ```js
     var wideVineData = {
         DEVICE_ID : 'yourDeviceId', 
@@ -253,12 +249,17 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     // It is required to set widevine data, before calling "open" method.
     media.open('url');
     ```
+
+---
+
 ##### setDrm
 ##### privilege
 `<tizen:privilege name="http://developer.samsung.com/privilege/drmplay"/>`
+
+---
+
 ##### MediaPluginPlayReady
 * Before
-
     ```js
     var playReadyData = {
         LicenseServer  : 'myLicenseServer',
@@ -268,7 +269,6 @@ toast MediaPlugin constructor bind to toast.media with option data to be able to
     ```
 
 * After
-
     ```js
     var playReadyData = {
         LicenseServer  : 'myLicenseServer',
