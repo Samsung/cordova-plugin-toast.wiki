@@ -2,7 +2,7 @@ For converting TVAudioControl API of tizen to TOAST API, please refer to the fol
 
 If you want more information, please refer to [toast.tvaudiocontrol](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
 
-####setMute
+#### setMute
 * Before
 
     ```js
@@ -23,9 +23,11 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     }, function(err) {
         console.log('Error: ' + err.message);
     });
-    ```    
+    ``` 
 
-####isMute
+---   
+
+#### isMute
 * Before
 
     ```js
@@ -43,7 +45,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####setVolume
+---
+
+#### setVolume
 * Before
 
     ```js
@@ -62,7 +66,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####setVolumeUp
+---
+
+#### setVolumeUp
 * Before
 
     ```js
@@ -79,7 +85,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####setVolumeDown
+---
+
+#### setVolumeDown
 * Before
 
     ```js
@@ -96,7 +104,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####getVolume
+---
+
+#### getVolume
 * Before
 
     ```js
@@ -114,7 +124,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####setVolumeChangeListener
+---
+
+#### setVolumeChangeListener
 * Before
 
     ```js
@@ -137,7 +149,9 @@ If you want more information, please refer to [toast.tvaudiocontrol](https://git
     });
     ```
 
-####unsetVolumeChangeListener
+---
+
+#### unsetVolumeChangeListener
 * Before
 
     ```js
