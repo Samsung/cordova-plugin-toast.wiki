@@ -4,20 +4,19 @@ If you want more information, please refer to [toast.application](https://github
 
 #### exit
 * Before
-
     ```js
     tizen.application.getCurrentApplication().exit();
     ```
 
 * After
-    
     ```js
     toast.application.exit();
     ```
 
+---
+
 #### launchApp
 * Before
-
     ```js
     var appControl = new tizen.ApplicationControl(
           'http://tizen.org/appcontrol/operation/pick',
@@ -34,7 +33,6 @@ If you want more information, please refer to [toast.application](https://github
     ```
 
 * After
-    
     ```js
     toast.application.launchApp({appId: 'xxxxxxx', data: {url: 'http://...', info: 'This is video url.'}}, function() {
         console.log('success');
@@ -43,9 +41,10 @@ If you want more information, please refer to [toast.application](https://github
     });
     ```
 
+---
+
 #### getRequestedAppInfo
 * Before
-
     ```js
     var reqAppControl = tizen.application.getCurrentApplication().getRequestedAppControl();
     if (reqAppControl) {
@@ -60,7 +59,6 @@ If you want more information, please refer to [toast.application](https://github
     ```
 
 * After
-    
     ```js
     toast.application.getRequestedAppInfo(function(reqAppInfo) {
         console.log('success' + reqAppInfo.callerAppId + ' ' + JSON.stringify(reqAppInfo.data));
