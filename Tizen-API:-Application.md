@@ -2,7 +2,7 @@ For converting Application API of tizen to TOAST API, please refer to the follow
 
 If you want more information, please refer to [toast.application](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 
-####exit
+#### exit
 * Before
 
     ```js
@@ -15,22 +15,22 @@ If you want more information, please refer to [toast.application](https://github
     toast.application.exit();
     ```
 
-####launchApp
+#### launchApp
 * Before
 
     ```js
-      var appControl = new tizen.ApplicationControl(
-            'http://tizen.org/appcontrol/operation/pick',
-            null,
-            'image/jpeg',
-            null);
+    var appControl = new tizen.ApplicationControl(
+          'http://tizen.org/appcontrol/operation/pick',
+          null,
+          'image/jpeg',
+          null);
 
-      tizen.application.launchAppControl(
-            appControl,
-            null,
-            function() {console.log('launch application control succeed'); },
-            function(e) {console.log('launch application control failed. reason: ' + e.message); },
-            null);
+    tizen.application.launchAppControl(
+          appControl,
+          null,
+          function() {console.log('launch application control succeed'); },
+          function(e) {console.log('launch application control failed. reason: ' + e.message); },
+          null);
     ```
 
 * After
@@ -43,7 +43,7 @@ If you want more information, please refer to [toast.application](https://github
     });
     ```
 
-####getRequestedAppInfo
+#### getRequestedAppInfo
 * Before
 
     ```js
