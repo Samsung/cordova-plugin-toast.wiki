@@ -5,15 +5,15 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 #### privilege
 `<tizen:privilege name="http://developer.samsung.com/privilege/drminfo"/>`
 
+---
+
 #### getEsn
 * Before
-
     ```js
     webapis.drminfo.getEsn(name of component);
     ```
 
 * After
-    
     ```js
     toast.drminfo.getEsn(name of component, function(value) {
         // value : Esn data of given component name
@@ -23,15 +23,15 @@ If you want more information, please refer to [toast.drminfo](https://github.com
     });
     ```
 
+---
+
 #### getSdi
 * Before
-
     ```js
     webapis.drminfo.getSdiId();
     ```
 
 * After
-    
     ```js
     toast.drminfo.getSdi(function(value) {
         // value : SDI (Samsung Device Identifier)
