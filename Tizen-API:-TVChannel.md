@@ -2,7 +2,7 @@ For converting TVChannel API of tizen to TOAST API, please refer to the followin
 
 If you want more information, please refer to [toast.tvchannel](https://github.com/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
 
-### turn
+### tune
 * Before
     ```js
     tizen.tvchannel.tune({
