@@ -28,6 +28,8 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     }, function() {}, function() {});
     ```
 
+---
+
 ### getSource
 * Before
 
@@ -45,6 +47,8 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```js
     toast.tvwindow.getSource(function() {}, function() {});  
     ```
+
+---
 
 ### show
 
@@ -75,6 +79,8 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     toast.tvwindow.show([0, 0, 960, 540], function() {}, function() {});   
     ```
 
+---
+
 ### hide
 * Before
 
@@ -97,6 +103,8 @@ If you want more information, please refer to [toast.tvwindow](https://github.co
     ```js
     toast.tvwindow.hide(function() {}, function() {});
     ```
+
+---
 
 ### getRect
 * Before
