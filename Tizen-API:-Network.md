@@ -10,6 +10,8 @@ Please add following privilege in the config.xml
 <tizen:privilege name="http://developer.samsung.com/privilege/network.public"/>
 ```
 
+---
+
 ### getActiveConnectionType
 * Before
 
