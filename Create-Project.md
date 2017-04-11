@@ -67,6 +67,7 @@
     ```
 
 * www/index.html
+Please note that `cordova.js`, `toast.js` should be placed bottom of body tag. (If placed to head tag, It causes timing issue.)
 
     ```html
     <!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
