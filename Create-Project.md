@@ -66,7 +66,7 @@ $ cordova plugin add ../cordova-plugin-toast
 ```
 
 ### www/index.html
-- Please note that `cordova.js`, `toast.js` should be placed bottom of body tag. (If placed to head tag, It causes timing issue.)
+- Please note that `cordova.js`, `toast.js` have to be placed bottom of <body> tag. (If placed to <head> tag, It causes timing issue.)
 ```html
 <!-- REMOVE meta tag for setting CSP(Content-Security-Policy)
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *">
