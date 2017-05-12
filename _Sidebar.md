@@ -41,6 +41,7 @@
 * [toast.tvaudiocontrol](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
 * [toast.tvwindow](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvwindow.md)
 * [toast.tvchannel](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvchannel.md)
+* [toast.billing](/Samsung/cordova-plugin-toast/blob/master/docs/toast.billing.md)
 
 **Supported platforms**
 * [All platforms](/Samsung/cordova-plugin-toast/wiki/All-platforms)
