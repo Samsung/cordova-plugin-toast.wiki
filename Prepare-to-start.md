@@ -3,7 +3,7 @@ For using all of TOAST, please refer to the followings.
 ## Precondition
 First, TOAST needs the followings. Please install these.
 
-* [nodejs](https://nodejs.org/)
+* [nodejs](https://nodejs.org/) (Optimized Version v7.10.0)
 * [git](https://git-scm.com/)
 * [Chrome Browser](https://www.google.co.kr/chrome/browser/desktop/)
 * [Samsung Tizen SDK](http://developer.samsung.com/tv) (It is only for Tizen packaging, please refer to [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv/blob/master/README.md), [Prepare and Build](https://github.com/Samsung/cordova-plugin-toast/wiki/Prepare-and-Build)
