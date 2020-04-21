@@ -1,7 +1,8 @@
 ## How to support the other platforms
 If you have an idea to contribute other platforms to TOAST, there are several things to do.
 
-### 1. Wrapping each device APIs to TOAST APIs (It will be `toast.js`, when user builds)
+### 1. Wrapping each device APIs to TOAST APIs
+**It will be `toast.js`, when user builds**
 
 **Related repository**
 - [cordova-plugin-toast](https://github.com/Samsung/cordova-plugin-toast)
@@ -31,7 +32,8 @@ Please refer one of the platforms there, create your own platform directory, and
 After you complete implementing and testing, please `pull-request` your project.
 And then we will review it and merge it.
 
-### 3. Porting new platform APIs to be a Cordova plugin (It will be `cordova.js`, when user builds)
+### 3. Porting new platform APIs to be a Cordova plugin
+**It will be `cordova.js`, when user builds**
 
 **Related repository**
 - [cordova-sectv-tizen](https://github.com/Samsung/cordova-sectv-tizen)
