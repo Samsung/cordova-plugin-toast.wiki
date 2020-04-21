@@ -48,9 +48,15 @@ However unfortunately, we can't support to create new repositories for external 
 - External developers
   : Create your own repository.
 
-And then create plugin for supporting Cordova typed APIs, for that you can refer one of the repositories which we are supporting. (ex. cordova-sectv-tizen, cordova-sectv-orsay, cordova-tv-webos)
-You can refer which cordova plugins TOAST supports.
+And then create plugin for supporting Cordova typed APIs, for that you can refer one of the repositories which we are supporting. 
+(ex. cordova-sectv-tizen, cordova-sectv-orsay, cordova-tv-webos)
+
+You can refer which Cordova plugins TOAST supports.
 [supported-cordova-plugin](https://github.com/Samsung/cordova-plugin-toast/wiki/supported-cordova-plugin)
+
+### 4. Update README.md
+You need to offer a guide for added platforms.
+You can update some information for your platform to the README.md of `cordova-plugin-toast` and `grunt-cordova-sectv`.
 
 ## Report a bug
 If you find a bug, Please report it by making an issue on GitHub issues of each projects. It will be discussed and fixed by our contributors. If you want, you can fix the bug by making a Pull Request with your patch.
