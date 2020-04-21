@@ -1,3 +1,55 @@
+## How to support the other platforms
+If you have an idea to contribute other platforms to TOAST, there are several things to do.
+
+### 1. Wrapping each device APIs to TOAST APIs (It will be `toast.js`, when user builds)
+
+**Related repository**
+- [cordova-plugin-toast](https://github.com/Samsung/cordova-plugin-toast)
+
+You can folk above repository, and move to `src` directory.
+And then you can figure out all platforms which TOAST supports.
+Please refer one of the platforms there, create your own platform directory, and fill out the wrappers of device APIs of your platform.
+
+**Naming rule**
+- **tv-{platformName}**
+
+After you complete implementing and testing, please `pull-request` your project.
+And then we will review it and merge it.
+
+### 2. Support packaging and building way of new platform to run TOAST application
+
+**Related repository**
+- [grunt-cordova-sectv](https://github.com/Samsung/grunt-cordova-sectv)
+
+You can folk above repository, and move to `tasks/packager`
+And then you can figure out all platforms which TOAST supports.
+Please refer one of the platforms there, create your own platform directory, and fill out `prepare` and `build` function.
+
+**Naming rule**
+- **tv-{platformName}**
+
+After you complete implementing and testing, please `pull-request` your project.
+And then we will review it and merge it.
+
+### 3. Porting new platform APIs to be a Cordova plugin (It will be `cordova.js`, when user builds)
+
+**Related repository**
+- [cordova-sectv-tizen](https://github.com/Samsung/cordova-sectv-tizen)
+- [cordova-sectv-orsay](https://github.com/Samsung/cordova-sectv-orsay)
+- [cordova-tv-webos](https://github.com/Samsung/cordova-tv-webos)
+
+Platforms by Samsung developers are allowed to add "Samsung" Organization, 
+However unfortunately, we can't support to create new repositories for external developers who want to make additional platforms to "Samsung" Organization.
+
+- Samsung developers
+  : Add repository to "Samsung" Organization.
+- External developers
+  : Create your own repository.
+
+And then create plugin for supporting Cordova typed APIs, for that you can refer one of the repositories which we are supporting. (ex. cordova-sectv-tizen, cordova-sectv-orsay, cordova-tv-webos)
+You can refer which cordova plugins TOAST supports.
+[supported-cordova-plugin](https://github.com/Samsung/cordova-plugin-toast/wiki/supported-cordova-plugin)
+
 ## Report a bug
 If you find a bug, Please report it by making an issue on GitHub issues of each projects. It will be discussed and fixed by our contributors. If you want, you can fix the bug by making a Pull Request with your patch.
 
