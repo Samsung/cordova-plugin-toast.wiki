@@ -8,6 +8,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 ---
 
 #### getEsn
+[Deprecated]
 * Before
     ```js
     webapis.drminfo.getEsn(name of component);
@@ -26,6 +27,7 @@ If you want more information, please refer to [toast.drminfo](https://github.com
 ---
 
 #### getSdi
+[Deprecated]
 * Before
     ```js
     webapis.drminfo.getSdiId();
