@@ -8,7 +8,7 @@
 **Converting Tizen to Toast**
 * [Prepare to convert](/Samsung/cordova-plugin-toast/wiki/Prepare-to-convert-for-Tizen)
 * [Tizen API: AVPlay](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-AVPlay)
-* [Tizen API: DrmInfo][Deprecated](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-DrmInfo)
+* [Tizen API: DrmInfo(Deprecated)](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-DrmInfo)
 * [Tizen API: Application](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-Application)
 * [Tizen API: TVInputDevice](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-TVInputDevice)
 * [Tizen API: TVAudioControl](/Samsung/cordova-plugin-toast/wiki/Tizen-API:-TVAudioControl)
@@ -35,7 +35,7 @@
 * [supported cordova plugin](/Samsung/cordova-plugin-toast/wiki/supported-cordova-plugin)
 * [toast.Media](/Samsung/cordova-plugin-toast/blob/master/docs/toast.Media.md)
 * [toast.MediaPlugin](/Samsung/cordova-plugin-toast/blob/master/docs/toast.MediaPlugin.md)
-* [toast.drminfo](/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
+* [toast.drminfo(Deprecated)](/Samsung/cordova-plugin-toast/blob/master/docs/toast.drminfo.md)
 * [toast.application](/Samsung/cordova-plugin-toast/blob/master/docs/toast.application.md)
 * [toast.inputdevice](/Samsung/cordova-plugin-toast/blob/master/docs/toast.inputdevice.md)
 * [toast.tvaudiocontrol](/Samsung/cordova-plugin-toast/blob/master/docs/toast.tvaudiocontrol.md)
